@@ -1,0 +1,12 @@
+# PRD: "Vercel rebuilds on a schedule (daily)". Calls a Vercel Deploy Hook so the site re-reads the Google Sheet.
+name: Daily rebuild
+on:
+  schedule:
+    - cron: "0 9 * * *" # 5:00 AM New York (EDT) / 4:00 AM (EST)
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel deploy hook
+        run: curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK_URL }}"

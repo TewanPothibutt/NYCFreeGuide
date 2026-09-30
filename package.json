@@ -1,0 +1,29 @@
+{
+  "name": "nycfreeguide",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "python3 -m http.server 4173 --directory out",
+    "data": "python3 scripts/build_csv.py"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "leaflet": "^1.9.4",
+    "next": "^15.5.26",
+    "papaparse": "^5.7.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.22",
+    "@types/node": "^26.6.3",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19.3.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

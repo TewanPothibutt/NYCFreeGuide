@@ -1,0 +1,107 @@
+# NYCFreeGuide.com — Phase 1 launch guide
+
+Launch: **Saturday, October 10, 2026, 10:00 AM ET**. This file lists what's built, what the data check found, and the steps only Tewan can do.
+
+## What's built
+
+- **Home** (`/`): StreetEasy-style search. Filter bar on top, cards on the left (45%), a Leaflet + OpenStreetMap map on the right (55%). On phones, a floating **Map** button switches between list and map.
+  - F1 search (borough, neighborhood or name), F2 filters (borough, admission type, category, **Open now**, who qualifies), F3 sort (Featured then A–Z, or Nearest to me).
+  - F5 pins colored by admission type. Clicking a pin highlights its card and hovering a card highlights its pin. The list follows the map area (you can turn this off).
+  - F10 newsletter box after card 6 and in the footer.
+- **Museum pages** (`/museums/<slug>/`): photo with credit, full hours, admission details, who qualifies, map, subway, description, official link, directions, "last verified" date, **Report an error** link, schema.org `Museum` data, and nearby museums.
+- **Borough pages** (`/free-museums/<borough>/`): header art, intro, filtered list and map.
+- **Saved** (`/saved/`): hearts are stored on the visitor's device.
+- **About/disclaimer**, **Privacy policy**, **Report an error** form, `sitemap.xml`, `robots.txt`.
+- Unique title and description on every page, e.g. "Queens Museum – Pay What You Wish | NYCFreeGuide".
+- Brand art: text logo, hero illustration, 5 borough headers, 5 category placeholders (`public/img/`), a 1200×630 share image (`public/og.png`) and a favicon. **No AI or made-up image is used for any real museum.**
+
+## How the data works
+
+The site shows rows where `show_on_site = Yes` **and** `last_verified` is filled in. That enforces the PRD rule that no museum goes live until it's verified.
+
+- `data/museums.csv` has the same columns as the Google Sheet, now filled in (neighborhood, address, lat/long, subway, hours, description, photo, credit, last_verified).
+- **Hours format** (drives "Open now"): `Wed-Sun 11:00-18:00; Mon Closed; Fri 11:00-14:00, 16:00-20:00`. Any other text, like "By appointment", is shown as-is and the Open now tag is hidden, as the PRD requires.
+- The build reads the sheet from `SHEET_CSV_URL` when that's set; otherwise it uses `data/museums.csv`.
+
+## Data check results (September 30, 2026)
+
+**80 of 88 rows verified and live.** Each was checked on the museum's own website (address, admission, hours).
+
+### Needs your decision (not live yet)
+
+| id | Museum | Finding | Recommendation |
+|---|---|---|---|
+| M016 | Five Myles | Gallery has **closed**; its site describes it in the past tense | Set `show_on_site = No` |
+| M077 | Swiss Institute | St. Marks Place space **closed**; reopens at 250 Bowery in spring 2027 | `No` until it reopens |
+| M056 | Lenfest Center for the Arts | Duplicate: its public gallery is the Wallach Art Gallery (M081), already live | `No` |
+| M073 | Schomburg Center | nypl.org shows a CAPTCHA to automated visitors, so hours weren't checked | Check hours by hand, fill `hours` + `last_verified` |
+| M076 | NYPL Schwarzman Building | Same CAPTCHA issue | Same |
+| M071 | Rose Museum at Carnegie Hall | carnegiehall.org puts automated visitors in a waiting room | Same |
+| M096 | Art Lab (Snug Harbor) | No gallery hours on its website | Call or email, then fill in |
+| M085 | Flushing Town Hall Gallery | Site says Cool Culture members get "free gallery admission", which suggests the gallery may charge | Confirm by phone (718-463-7700) before listing as Always Free |
+
+### Corrected
+
+- **M101 Voelker Orth Museum** is in **Flushing, Queens**, not Staten Island (a DCLA error). Borough changed to Queens.
+- Admission notes now carry the fine print, e.g. Brooklyn Museum's pay-what-you-can is **at the Admissions Desk only**; MOCA requires **in-person proof of NYC residency**; Hispanic Society needs a **free timed ticket**.
+
+### Heads-up for launch week
+
+- **Closed for the season** (listed with seasonal hours; Open now hidden): Coney Island History Project (Memorial Day–Labor Day) and the LMCC Arts Center on Governors Island (mid-May–late September).
+- **Reopening just before launch**: Bronx Museum (Oct 9), American Folk Art Museum (Oct 9), Wallach Art Gallery (Oct 2), The Drawing Center (benefit show Oct 7–11).
+- The Skyscraper Museum's page still says free admission was "extended through December 2025" but lists admission as FREE. Worth a quick call.
+- Ukrainian Institute opens only during exhibitions. Its current show ends Oct 6.
+
+### The 9 "Review" rows (your call, per the PRD)
+
+M007 Van Cortlandt House (free for Bronx residents only), M013 Brooklyn Central Library, M017 Green-Wood Cemetery, M023 9/11 Memorial, M041 The Hort greenhouse, M058 NYPL Library for the Performing Arts, M083 Alley Pond Environmental Center, M094 Socrates Sculpture Park, M097 Fort Wadsworth.
+These aren't filled in yet. Tell me which should go live and I'll verify and add them.
+
+### Photos
+
+46 museums have Wikimedia Commons photos with the license credit shown on the image (`data/photos.json` keeps each file's source page). The other 34 use the branded category placeholder until your own photos replace them.
+
+## Your steps (Tewan)
+
+### 1. Update the Google Sheet (5 min)
+1. In the sheet: **File → Import → Upload** `data/museums.csv` → **Replace current sheet**.
+2. Make the decisions above (set `show_on_site`, fill `hours`/`last_verified` for the hand-checked rows).
+3. **File → Share → Publish to web** → choose the sheet → **Comma-separated values (.csv)** → Publish. Copy the link.
+
+### 2. Put the code on GitHub (10 min)
+```bash
+cd ~/Desktop/"Claude Code"/nycfreeguide
+git init && git add . && git commit -m "NYCFreeGuide Phase 1"
+```
+Create an empty repo on github.com, then follow its "push an existing repository" commands.
+
+### 3. Vercel (10 min)
+1. vercel.com → **Add New → Project** → import the GitHub repo. The framework is detected as Next.js; leave the defaults.
+2. **Environment Variables**:
+   - `SHEET_CSV_URL` = the published CSV link from step 1
+   - `NEXT_PUBLIC_SITE_URL` = `https://nycfreeguide.com`
+   - `NEXT_PUBLIC_CONTACT_EMAIL` = your contact address
+   - `NEXT_PUBLIC_BEEHIIV_FORM_ID` = from step 4
+3. Deploy, then **Analytics → Enable** (Web Analytics).
+4. **Settings → Git → Deploy Hooks** → create a hook named "daily" → copy the URL. In GitHub go to **Settings → Secrets → Actions** and add `VERCEL_DEPLOY_HOOK_URL`. The included workflow then rebuilds every morning.
+
+### 4. Beehiiv (10 min)
+Create the publication "Free in NYC this week" → **Grow → Subscribe Forms** → create a form → **Get embed code**. The ID is the part after `embeds.beehiiv.com/` in the iframe src. Put it in `NEXT_PUBLIC_BEEHIIV_FORM_ID` and redeploy.
+
+### 5. Domain (10 min)
+Vercel project → **Settings → Domains** → add `nycfreeguide.com` and `www.nycfreeguide.com`. Add the DNS records Vercel shows at your registrar (Cloudflare or Namecheap). For a free contact inbox, use **Cloudflare Email Routing** to forward `hello@` to your Gmail.
+
+### 6. Review (Oct 8–9)
+Open the Vercel preview link on your phone and a laptop and approve it.
+
+### 7. Launch day (Oct 10, 10:00 AM ET)
+1. Google Search Console → add `nycfreeguide.com` → **Sitemaps** → submit `https://nycfreeguide.com/sitemap.xml`.
+2. Post on Instagram and TikTok.
+
+## Running it locally
+```bash
+npm install
+npm run build
+npm run preview
+```
+Then open http://localhost:4173. After editing `scripts/enrich.py`, run `npm run data` to regenerate `data/museums.csv`.
