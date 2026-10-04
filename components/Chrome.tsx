@@ -5,8 +5,8 @@ import { useFavorites } from "./useFavorites";
 export function Logo() {
   return (
     <Link href="/" className="logo" aria-label="NYCFreeGuide home">
-      <span className="logo-dot">NYC</span>
-      <span><b>Free</b><span>Guide</span></span>
+      <span className="logo-mark" aria-hidden="true" />
+      <span>NYC<span className="dim">FreeGuide</span></span>
     </Link>
   );
 }

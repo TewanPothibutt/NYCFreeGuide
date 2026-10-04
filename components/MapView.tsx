@@ -17,11 +17,15 @@ type Props = {
   fitKey?: string;
   /** Leaflet needs a resize nudge when its container goes from hidden to shown (mobile toggle). */
   visible?: boolean;
+  /** Visitor's location: shows a "you are here" dot. */
+  user?: [number, number] | null;
+  /** When set, fits the map to these museums (plus the visitor) instead of all pins. */
+  focus?: Museum[] | null;
 };
 
 const NYC_CENTER: [number, number] = [40.7128, -73.95];
 
-export default function MapView({ museums, highlighted, onSelect, onBoundsChange, zoom, showLegend = true, label = "Map of museums", fitKey, visible = true }: Props) {
+export default function MapView({ museums, highlighted, onSelect, onBoundsChange, zoom, showLegend = true, label = "Map of museums", fitKey, visible = true, user, focus }: Props) {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<LMap | null>(null);
   const markers = useRef<Map<string, Marker>>(new Map());
@@ -30,6 +34,9 @@ export default function MapView({ museums, highlighted, onSelect, onBoundsChange
   cb.current = { onSelect, onBoundsChange };
   const latest = useRef(museums);
   latest.current = museums;
+  const focusRef = useRef({ focus, user });
+  focusRef.current = { focus, user };
+  const userMarker = useRef<import("leaflet").CircleMarker | null>(null);
 
   // Create the map once.
   useEffect(() => {
@@ -74,7 +81,7 @@ export default function MapView({ museums, highlighted, onSelect, onBoundsChange
     for (const x of list) {
       if (markers.current.has(x.slug)) continue;
       const kind = x.admissionType === "Always Free" ? "free" : "pwyw";
-      const icon = leaflet.divIcon({ className: "", html: `<div class="pin ${kind}" data-slug="${x.slug}"></div>`, iconSize: [26, 26], iconAnchor: [13, 26], popupAnchor: [0, -26] });
+      const icon = leaflet.divIcon({ className: "", html: `<div class="pin ${kind}" data-slug="${x.slug}"></div>`, iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -12] });
       const mk = leaflet.marker([x.lat, x.lng], { icon, title: x.name, alt: `${x.name}, ${x.admissionType}`, keyboard: true }).addTo(m);
       const popup = document.createElement("div");
       popup.className = "popup";
@@ -88,7 +95,12 @@ export default function MapView({ museums, highlighted, onSelect, onBoundsChange
       mk.on("click", () => cb.current.onSelect?.(x.slug));
       markers.current.set(x.slug, mk);
     }
-    if (fit && list.length) {
+    const f = focusRef.current;
+    if (fit && f.focus?.length) {
+      const pts: [number, number][] = f.focus.map((x) => [x.lat, x.lng]);
+      if (f.user) pts.push(f.user);
+      m.fitBounds(leaflet.latLngBounds(pts), { padding: [40, 40], maxZoom: 15 });
+    } else if (fit && list.length) {
       if (list.length === 1) m.setView([list[0].lat, list[0].lng], zoom ?? 15);
       else m.fitBounds(leaflet.latLngBounds(list.map((x) => [x.lat, x.lng])), { padding: [30, 30] });
     }
@@ -112,6 +124,16 @@ export default function MapView({ museums, highlighted, onSelect, onBoundsChange
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [visible]);
+
+  // "You are here" dot.
+  useEffect(() => {
+    const leaflet = L.current, m = map.current;
+    if (!leaflet || !m) return;
+    userMarker.current?.remove();
+    userMarker.current = user
+      ? leaflet.circleMarker(user, { radius: 8, color: "#fff", weight: 3, fillColor: "#2563eb", fillOpacity: 1 }).bindTooltip("You are here").addTo(m)
+      : null;
+  }, [user]);
 
   // Highlight the pin for the hovered / selected card.
   useEffect(() => {

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Explorer from "@/components/Explorer";
-import BoroughArt from "@/components/BoroughArt";
 import { getMuseums } from "@/lib/museums";
 import { BOROUGHS, BOROUGH_INTROS, SITE_URL } from "@/lib/site";
 
@@ -38,14 +37,14 @@ export default async function BoroughPage({ params }: Params) {
     <>
       <div className="page" style={{ paddingBottom: 8 }}>
         <nav className="crumbs" aria-label="Breadcrumb"><Link href="/">Free museums in NYC</Link> / <span aria-current="page">{b.name}</span></nav>
-        <div className="borough-banner">
-          <BoroughArt borough={b.name} />
+        <div className="borough-head">
           <h1>Free Museums in {display(b.name)}</h1>
+          <p className="lede">{BOROUGH_INTROS[b.name]}</p>
+          <div className="tags">
+            <span className="badge free">{free} always free</span>
+            <span className="badge pwyw">{museums.length - free} pay what you wish</span>
+          </div>
         </div>
-        <p className="prose" style={{ fontSize: 17, margin: "0 0 8px" }}>{BOROUGH_INTROS[b.name]}</p>
-        <p className="muted" style={{ marginBottom: 16 }}>
-          {free} always free · {museums.length - free} pay what you wish
-        </p>
         <nav className="borough-links" aria-label="Other boroughs">
           {BOROUGHS.map((x) => (
             <Link key={x.slug} href={`/free-museums/${x.slug}/`} aria-current={x.slug === b.slug ? "page" : undefined}>{x.name}</Link>

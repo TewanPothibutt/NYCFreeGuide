@@ -93,12 +93,12 @@ export default async function MuseumPage({ params }: Params) {
         <div className="museum-head">
           <span className={`badge ${badgeClass(m)}`}>{m.admissionType}</span>
           <h1>{m.name}</h1>
-          <p className="muted" style={{ fontSize: 16 }}>{place(m)}</p>
+          <p className="muted" style={{ fontSize: 15 }}>{place(m)}</p>
           <div className="tags" style={{ margin: "10px 0" }}>
             <span className="tag">{m.category}</span>
             <OpenTag hours={m.hours} />
           </div>
-          <p style={{ fontSize: 17 }}>{m.description}</p>
+          <p className="lede">{m.description}</p>
           <div className="actions">
             <a className="btn" href={directionsUrl(m)} target="_blank" rel="noopener noreferrer">Directions</a>
             <a className="btn ghost" href={m.website} target="_blank" rel="noopener noreferrer">Official site</a>

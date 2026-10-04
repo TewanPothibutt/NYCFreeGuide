@@ -5,15 +5,15 @@ Launch: **Saturday, October 10, 2026, 10:00 AM ET**. This file lists what's buil
 ## What's built
 
 - **Home** (`/`): StreetEasy-style search. Filter bar on top, cards on the left (45%), a Leaflet + OpenStreetMap map on the right (55%). On phones, a floating **Map** button switches between list and map.
-  - F1 search (borough, neighborhood or name), F2 filters (borough, admission type, category, **Open now**, who qualifies), F3 sort (Featured then A–Z, or Nearest to me).
+  - F1 search (borough, neighborhood or name), plus **plain-language search** such as "what's free today near me", "free this Friday night", "galleries open Saturday" or "pay what you wish this weekend". It runs in the browser with no AI service (`lib/query.ts`). Time searches skip museums without set hours and don't know about holiday closures. F2 filters (borough, admission type, category, **Open now**, who qualifies), F3 sort (Featured then A–Z, or Nearest to me).
   - F5 pins colored by admission type. Clicking a pin highlights its card and hovering a card highlights its pin. The list follows the map area (you can turn this off).
   - F10 newsletter box after card 6 and in the footer.
 - **Museum pages** (`/museums/<slug>/`): photo with credit, full hours, admission details, who qualifies, map, subway, description, official link, directions, "last verified" date, **Report an error** link, schema.org `Museum` data, and nearby museums.
-- **Borough pages** (`/free-museums/<borough>/`): header art, intro, filtered list and map.
+- **Borough pages** (`/free-museums/<borough>/`): headline, intro, counts, filtered list and map.
 - **Saved** (`/saved/`): hearts are stored on the visitor's device.
 - **About/disclaimer**, **Privacy policy**, **Report an error** form, `sitemap.xml`, `robots.txt`.
 - Unique title and description on every page, e.g. "Queens Museum – Pay What You Wish | NYCFreeGuide".
-- Brand art: text logo, hero illustration, 5 borough headers, 5 category placeholders (`public/img/`), a 1200×630 share image (`public/og.png`) and a favicon. **No AI or made-up image is used for any real museum.**
+- Minimal design: white and near-black, with subway yellow and orange only as accents (logo dot, pins, badge dots). The map uses grayscale tiles. Brand art: text logo, 5 line-icon category placeholders (`public/img/`), a 1200×630 share image (`public/og.png`) and a favicon. **No AI or made-up image is used for any real museum.**
 
 ## How the data works
 

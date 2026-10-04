@@ -1,18 +1,17 @@
+"""1200x630 share image in the minimal site style."""
 from PIL import Image, ImageDraw, ImageFont
-import random
-W,H=1200,630; YEL=(252,204,10); INK=(27,31,59); OR=(255,99,25); WH=(255,255,255); GRN=(0,122,51)
-F="/System/Library/Fonts/Supplemental/"
-AB=lambda s: ImageFont.truetype(F+"Arial Black.ttf",s); B=lambda s: ImageFont.truetype(F+"Arial Bold.ttf",s)
-im=Image.new("RGB",(W,H),YEL); d=ImageDraw.Draw(im)
-d.rounded_rectangle((60,110,400,390),26,fill=WH,outline=INK,width=8)
-for y in range(128,380,24): d.ellipse((292,y,306,y+12),fill=INK)
-d.text((92,150),"ADMIT",font=AB(28),fill=INK); d.text((88,190),"FREE",font=AB(64),fill=GRN)
-d.text((92,290),"PAY WHAT",font=AB(26),fill=INK); d.text((92,324),"YOU WISH",font=AB(26),fill=OR)
-d.polygon([(400,190),(470,160),(470,340),(400,310)],fill=OR,outline=INK,width=4); d.ellipse((428,238,450,260),fill=YEL,outline=INK,width=4)
-d.text((530,130),"Free museums.",font=AB(70),fill=INK); d.text((530,215),"Every borough.",font=AB(70),fill=INK)
-d.text((534,320),"Always-free & pay-what-you-wish",font=B(32),fill=INK); d.text((534,360),"museums, all on one map",font=B(32),fill=INK)
-d.rounded_rectangle((530,420,880,468),24,fill=INK); d.text((556,427),"NYCFreeGuide.com",font=AB(27),fill=YEL)
-random.seed(4); x=0
-while x<W:
-    w=random.randint(30,70); h=random.randint(30,100); d.rectangle((x,H-h,x+w,H),fill=INK); x+=w+random.randint(0,6)
-im.save("public/og.png",optimize=True)
+W, H = 1200, 630
+INK, GRAY, LINE, YEL, GRN, OR = (15, 17, 23), (138, 143, 156), (235, 235, 239), (252, 204, 10), (22, 163, 74), (255, 99, 25)
+F = "/System/Library/Fonts/Supplemental/"
+bold = lambda s: ImageFont.truetype(F + "Arial Bold.ttf", s)
+im = Image.new("RGB", (W, H), (255, 255, 255)); d = ImageDraw.Draw(im)
+d.ellipse((80, 84, 104, 108), fill=YEL)
+d.text((118, 78), "NYC", font=bold(30), fill=INK); d.text((118 + d.textlength("NYC", font=bold(30)), 78), "FreeGuide", font=bold(30), fill=GRAY)
+d.text((76, 210), "Free museums.", font=bold(100), fill=INK)
+d.text((76, 320), "Every borough.", font=bold(100), fill=GRAY)
+d.line((80, 490, 1120, 490), fill=LINE, width=2)
+x = 80
+for color, label in [(GRN, "Always free"), (OR, "Pay what you wish")]:
+    d.ellipse((x, 530, x + 16, 546), fill=color); d.text((x + 28, 522), label, font=bold(28), fill=INK); x += 28 + d.textlength(label, font=bold(28)) + 48
+d.text((W - 80 - d.textlength("nycfreeguide.com", font=bold(28)), 522), "nycfreeguide.com", font=bold(28), fill=GRAY)
+im.save("public/og.png", optimize=True)

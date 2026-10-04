@@ -12,6 +12,10 @@ type Props = {
   highlighted?: boolean;
   onHover?: (slug: string | null) => void;
   eager?: boolean;
+  /** Hours on the searched day, e.g. "Fri 10am–9pm" (plain-language search). */
+  when?: string | null;
+  /** Distance from the visitor, when sorting by nearest. */
+  miles?: number | null;
 };
 
 export function Heart({ saved, onClick, name }: { saved: boolean; onClick: () => void; name: string }) {
@@ -24,7 +28,7 @@ export function Heart({ saved, onClick, name }: { saved: boolean; onClick: () =>
   );
 }
 
-export default function MuseumCard({ m, saved, onToggleSave, highlighted, onHover, eager }: Props) {
+export default function MuseumCard({ m, saved, onToggleSave, highlighted, onHover, eager, when, miles }: Props) {
   const href = `/museums/${m.slug}/`;
   return (
     <article
@@ -54,10 +58,10 @@ export default function MuseumCard({ m, saved, onToggleSave, highlighted, onHove
           </h3>
           <span className={`badge ${badgeClass(m)}`}>{m.admissionType}</span>
         </div>
-        <p className="muted">{place(m)}</p>
+        <p className="muted">{place(m)}{miles != null && <span className="dist"> · {miles < 0.1 ? "< 0.1" : miles.toFixed(1)} mi</span>}</p>
         <div className="tags">
           <span className="tag">{m.category}</span>
-          <OpenTag hours={m.hours} />
+          {when ? <span className="tag open">{when}</span> : <OpenTag hours={m.hours} />}
         </div>
         <div className="note">{admissionLine(m)}</div>
         <p className="addr">{m.address}</p>
