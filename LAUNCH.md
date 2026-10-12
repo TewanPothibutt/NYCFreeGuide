@@ -133,3 +133,19 @@ Without a key, the reader service's free limit is shared with every other Google
 If a morning check still fails, the script tries again 2 hours later and only emails you if that also fails.
 
 To test any time: choose **dailyCheck** and click **Run**. To stop it: **Triggers** (clock icon) → delete the `dailyCheck` trigger. To send to another address, set `EMAIL_TO` at the top of the script.
+
+## Share links and analytics (added Oct 12)
+
+Use these short links when sharing. Vercel's free analytics doesn't show UTM data, but each `/go/...` path appears as its own row in **Analytics → Pages**, so you can see which channel sent visitors. Each link forwards to the home page with UTM tags (`utm_source`, `utm_medium`, `utm_campaign=launch`) for paid analytics or other tools later.
+
+| Where | Link |
+|---|---|
+| TikTok bio | https://nycfreeguide.com/go/tiktok |
+| Instagram bio | https://nycfreeguide.com/go/instagram |
+| Instagram story link sticker | https://nycfreeguide.com/go/ig-story |
+| Facebook | https://nycfreeguide.com/go/facebook |
+| Reddit | https://nycfreeguide.com/go/reddit |
+| Newsletter | https://nycfreeguide.com/go/newsletter |
+| QR codes / flyers | https://nycfreeguide.com/go/qr |
+
+**Don't count your own visits:** open https://nycfreeguide.com/?notrack=1 once on each phone, laptop and browser you use (a message confirms it). `?notrack=0` turns counting back on. Private windows start fresh, so they are counted unless you open the `?notrack=1` link in them too.

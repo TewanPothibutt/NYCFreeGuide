@@ -58,6 +58,18 @@ export default function Explorer({ museums, lockedBorough }: { museums: Museum[]
   const [hint, setHint] = useState(0);
   const [focused, setFocused] = useState(false);
 
+  // Searches started elsewhere on the page ("Near me", "See all open today") or from a link (?q=...).
+  useEffect(() => {
+    const fromUrl = new URLSearchParams(window.location.search).get("q");
+    if (fromUrl) setQ(fromUrl);
+    const on = (e: Event) => {
+      setQ(String((e as CustomEvent).detail || ""));
+      document.getElementById("results")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+    window.addEventListener("nycfg:search", on);
+    return () => window.removeEventListener("nycfg:search", on);
+  }, []);
+
   // Rotate the placeholder every 3s; pause while the box is focused or has text.
   useEffect(() => {
     if (focused || q) return;
@@ -147,7 +159,7 @@ export default function Explorer({ museums, lockedBorough }: { museums: Museum[]
 
   return (
     <>
-      <div className="filters">
+      <div className="filters" id="results">
         <div className="filters-inner" role="search">
           <div className="search">
             <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="#1b1f3b" strokeWidth="2.5" /><path d="M16 16l5.5 5.5" stroke="#1b1f3b" strokeWidth="2.5" strokeLinecap="round" /></svg>
