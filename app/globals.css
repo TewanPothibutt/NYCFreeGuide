@@ -15,6 +15,10 @@
   --pwyw: #ff6319;          /* Pay What You Wish pin/dot */
   --pwyw-ink: #a8430c;      /* on --pwyw-bg: 5.2:1 */
   --pwyw-bg: #fff1e8;
+  --lib: #0039a6;           /* library pin: subway A/C/E blue */
+  --lib-closed: #a7a9ac;    /* temporarily closed library */
+  --temp-ink: #8a5a00;
+  --temp-bg: #fff6dd;
   --radius: 16px;
   --radius-sm: 10px;
   --header-h: 64px;
@@ -262,7 +266,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* ---------- footer ---------- */
 .footer { border-top: 1px solid var(--line); margin-top: 72px; }
-.footer-inner { max-width: 1200px; margin: 0 auto; padding: 48px 20px 32px; display: grid; gap: 40px; grid-template-columns: 1.4fr 1fr 1fr; }
+.footer-inner { max-width: 1200px; margin: 0 auto; padding: 48px 20px 32px; display: grid; gap: 40px; grid-template-columns: 1.4fr 1fr 1fr 1fr; }
 .footer h2 { font-size: 13px; margin: 0 0 14px; color: var(--ink-3); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
 .footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .footer a { color: var(--ink-2); text-decoration: none; font-size: 14px; }
@@ -272,3 +276,39 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* ---------- toast ---------- */
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 100; background: var(--ink); color: #fff; font-size: 14px; padding: 10px 16px; border-radius: 999px; box-shadow: 0 8px 24px rgba(15, 17, 23, 0.25); max-width: calc(100vw - 32px); }
+
+/* ---------- libraries (Phase 2) ---------- */
+.pin.lib { background: var(--lib); }
+.pin.lib-closed { background: var(--lib-closed); width: 13px; height: 13px; }
+.tag.temp { border-color: transparent; background: var(--temp-bg); color: var(--temp-ink); }
+.badge.temp { background: var(--temp-bg); color: var(--temp-ink); }
+.sys { flex: 0 0 auto; display: inline-flex; align-items: center; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; border-radius: 6px; padding: 2px 7px; color: #fff; }
+.sys-nypl { background: #c8102e; }
+.sys-bpl { background: #1d1d1b; }
+.sys-qpl { background: #00609c; }
+.museum-head .sys { font-size: 12px; padding: 3px 9px; letter-spacing: 0.02em; }
+.lib-cards { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+.lib-card { border: 1px solid var(--line); padding: 14px 16px 12px; transition: border-color 0.15s, box-shadow 0.15s; }
+.lib-card .card-body { padding: 0; }
+.lib-card:hover { border-color: var(--line-2); box-shadow: 0 4px 16px rgba(15, 17, 23, 0.06); }
+.lib-card.hl { border-color: var(--ink); }
+.lib-card.is-closed { background: var(--surface); }
+.lib-card.is-closed .note { background: #fff; }
+.muted-inline { color: var(--ink-3); font-weight: 500; }
+.lib-status { margin: 12px 0 4px; border-radius: var(--radius-sm); padding: 12px 14px; background: var(--surface); display: grid; gap: 4px; font-size: 14px; color: var(--ink-2); }
+.lib-status strong { font-size: 16px; color: var(--ink); }
+.lib-status.open { background: var(--free-bg); }
+.lib-status.open strong { color: var(--free-ink); }
+.lib-status.temp { background: var(--temp-bg); }
+.lib-status.temp strong { color: var(--temp-ink); }
+.lib-status.skeleton { height: 48px; }
+.upcoming ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 14px; color: var(--ink-2); }
+.upcoming b { color: var(--ink); font-weight: 600; margin-right: 4px; }
+.home-libs { max-width: 1440px; margin: 0 auto; padding: 0 20px 22px; }
+.home-libs a { display: flex; align-items: center; gap: 14px; text-decoration: none; border: 1px solid var(--line-2); border-radius: var(--radius); padding: 14px 18px; transition: border-color 0.15s; }
+.home-libs a:hover { border-color: var(--ink); }
+.home-libs .new { font-size: 11px; font-weight: 700; background: var(--yellow); border-radius: 999px; padding: 2px 8px; }
+.home-libs strong { font-size: 15px; }
+.home-libs span.sub { color: var(--ink-2); font-size: 14px; }
+.home-libs .arrow { margin-left: auto; font-weight: 600; }
+@media (max-width: 640px) { .home-libs { padding: 0 16px 18px; } .home-libs a { flex-wrap: wrap; gap: 6px 10px; } .home-libs .arrow { display: none; } }

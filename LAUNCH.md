@@ -149,3 +149,46 @@ Use these short links when sharing. Vercel's free analytics doesn't show UTM dat
 | QR codes / flyers | https://nycfreeguide.com/go/qr |
 
 **Don't count your own visits:** open https://nycfreeguide.com/?notrack=1 once on each phone, laptop and browser you use (a message confirms it). `?notrack=0` turns counting back on. Private windows start fresh, so they are counted unless you open the `?notrack=1` link in them too.
+
+## Phase 2: Public libraries (added Oct 12)
+
+**What's new on the site**
+- `/libraries/`: all 218 public library branches in NYC on one map and list (91 NYPL in Manhattan, the Bronx and Staten Island; 61 Brooklyn Public Library; 66 Queens Public Library). Filters: borough, library system, **Open now**, **Hide closed for renovation**, sort A–Z or nearest.
+- `/libraries/<branch>/`: status banner (Open now / Closed today / Temporarily closed with the library's own notice and reopening date), weekly hours, upcoming closings, address, phone, subway lines, map, nearby open branches.
+- `/free-libraries/<borough>/`: one page per borough.
+- Header now has **Museums** and **Libraries**; the home page has a "New: all 218 public libraries" link; footer, sitemap, About and Report-an-error include libraries.
+- Status is worked out in the visitor's browser in New York time, so "Closed today" for holidays and reopen dates switch over on their own between rebuilds.
+
+**Where the data comes from** (`scripts/libraries.py` → `data/libraries.json`)
+| System | Source | Notes |
+|---|---|---|
+| NYPL | `drupal.nypl.org/jsonapi/node/library` (the data behind nypl.org/locations) | nypl.org itself blocks scripts. Gives regular hours, this week's hours (holidays) and dated closings. |
+| BPL | each `bklynlibrary.org/locations/<branch>` page + `/locations/closings` | Under Renovation / Temporary Closing lists and the published holiday dates through 2027. Learning centers (inside branches) are left out. |
+| QPL | each `queenslibrary.org/about-us/locations/<branch>` page + `/special-alerts` | QPL shows **this week's** hours, so on a holiday week every branch shows that day as Closed. The script carries over that weekday's regular hours from the last good run; if there is none, the site says "Check branch page" for that day instead of a false "Closed". |
+
+Coordinates: NYPL and QPL give them; Brooklyn addresses are geocoded with NYC GeoSearch (`data/library_geocode_cache.json`). Subway lines: BPL and QPL list them; for NYPL they're the lines at MTA stations within ~0.45 mi.
+
+**Update the site with today's library data** (about 4 minutes):
+```bash
+cd ~/Desktop/"Claude Code"/nycfreeguide
+npm run libraries
+npm run build
+npx vercel@63 deploy --prod --yes
+```
+
+### Daily library check (separate email at ~8 AM)
+
+`apps-script/library-monitor.gs` runs in the same Apps Script project as the DCLA check, with its own trigger and its own email: "NYCFreeGuide libraries: N changes today". It reads all three systems, compares with yesterday (hidden tab **Library snapshot**, log in **Library log**) and reports:
+- system-wide notices (e.g. "All QPL locations closed October 12", BPL's site banner, BPL holidays),
+- branches newly closed or reopened, closure notices that changed, hours changes, new or removed branches,
+- branches closed for today only (NYPL),
+- and, at the bottom, every branch that's closed right now.
+If one library site can't be read (for example Queens' firewall refusing Google's servers), the email says so and keeps yesterday's data for that system; the other two are still checked. It never changes the website: run the 3 commands above to publish.
+
+**Install (3 minutes, once)**
+1. Open the museums Google Sheet → **Extensions → Apps Script**.
+2. Next to **Files** click **+ → Script**, name it `library-monitor`, delete the sample code, paste the whole contents of `apps-script/library-monitor.gs`, click **Save**.
+3. Choose the function **librarySetup** in the toolbar and click **Run**. Google asks for permission again because the script now reads more websites: **Review permissions → your account → Advanced → Go to project → Allow**.
+4. You'll get "NYCFreeGuide: daily library check is on" with today's closed branches. From tomorrow you get the library email every morning after the DCLA email.
+
+To test any time: choose **libraryDailyCheck** → **Run**. To stop: **Triggers** (clock icon) → delete the `libraryDailyCheck` trigger.

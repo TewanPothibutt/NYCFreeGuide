@@ -28,6 +28,11 @@ export default async function About() {
         Our starting list is the NYC Department of Cultural Affairs (DCLA) list of museums with free and suggested admission (last updated July 2026).
         Before any museum goes live, we check its admission policy, address and hours on the museum&apos;s own website and record the date. Every museum is re-checked monthly.
       </p>
+      <p>
+        <strong>Public libraries</strong> (<Link href="/libraries/">see the map</Link>) come from the three library systems&apos; own websites: the New York Public Library
+        (Manhattan, the Bronx and Staten Island), Brooklyn Public Library and Queens Public Library. Hours, renovation closures and holiday closings are checked every day.
+        Neighborhood names come from NYC Planning&apos;s GeoSearch and subway lines from the MTA&apos;s station list.
+      </p>
       <p>Map data &copy; OpenStreetMap contributors. Photos come from Wikimedia Commons and are credited on each image under their licenses.</p>
 
       <h2>Confirm before you go</h2>

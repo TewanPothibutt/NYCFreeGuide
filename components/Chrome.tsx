@@ -19,7 +19,8 @@ export function Header() {
       <div className="header-inner">
         <Logo />
         <nav className="nav" aria-label="Main">
-          <Link href="/free-museums/manhattan/" className="hide-sm">Boroughs</Link>
+          <Link href="/" className="hide-sm">Museums</Link>
+          <Link href="/libraries/">Libraries</Link>
           <Link href="/about/" className="hide-sm">About</Link>
           <Link href="/saved/" className="nav-saved">
             Saved {ids.length > 0 && <span className="count" aria-label={`${ids.length} saved`}>{ids.length}</span>}

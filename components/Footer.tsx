@@ -18,6 +18,15 @@ export default function Footer() {
           </ul>
         </div>
         <div>
+          <h2>Public libraries by borough</h2>
+          <ul>
+            <li><Link href="/libraries/">All NYC libraries (map)</Link></li>
+            {BOROUGHS.map((b) => (
+              <li key={b.slug}><Link href={`/free-libraries/${b.slug}/`}>Libraries in {b.name === "Bronx" ? "the Bronx" : b.name}</Link></li>
+            ))}
+          </ul>
+        </div>
+        <div>
           <h2>NYCFreeGuide</h2>
           <ul>
             <li><Link href="/about/">About &amp; data sources</Link></li>
@@ -29,6 +38,7 @@ export default function Footer() {
       </div>
       <div className="footer-legal">
         Museum list based on the NYC Department of Cultural Affairs&apos; Free and Suggested Admission list, checked against each museum&apos;s own website.
+        Library hours and closures come from the New York Public Library, Brooklyn Public Library and Queens Public Library websites, checked daily.
         Policies and hours change, so confirm with the museum before you go. Featured listings are paid placements and are always labeled.
       </div>
     </footer>

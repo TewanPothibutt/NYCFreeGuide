@@ -3,20 +3,21 @@ import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { CONTACT_EMAIL } from "@/lib/site";
 
-const PROBLEMS = ["Hours are wrong", "Admission / price is wrong", "Address or map pin is wrong", "Museum is closed", "Photo problem", "Something else", "Featured listing or sponsorship inquiry"];
+const PROBLEMS = ["Hours are wrong", "Admission / price is wrong", "Address or map pin is wrong", "Museum or library is closed", "Photo problem", "Something else", "Featured listing or sponsorship inquiry"];
 
-export default function ReportForm({ museums }: { museums: { slug: string; name: string }[] }) {
+export default function ReportForm({ museums }: { museums: { slug: string; name: string; path: string }[] }) {
   const params = useSearchParams();
   const [museum, setMuseum] = useState(params.get("museum") ?? "");
   const [problem, setProblem] = useState(PROBLEMS[0]);
   const [details, setDetails] = useState("");
   const [sent, setSent] = useState(false);
-  const name = museums.find((m) => m.slug === museum)?.name ?? "General";
+  const picked = museums.find((m) => m.slug === museum);
+  const name = picked?.name ?? "General";
 
   function submit(e: React.FormEvent) {
     e.preventDefault();
     const subject = `[NYCFreeGuide] ${problem}: ${name}`;
-    const body = `Museum: ${name}${museum ? ` (/museums/${museum}/)` : ""}\nProblem: ${problem}\n\nDetails:\n${details}\n`;
+    const body = `Place: ${name}${picked ? ` (${picked.path})` : ""}\nProblem: ${problem}\n\nDetails:\n${details}\n`;
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setSent(true);
   }
@@ -24,9 +25,9 @@ export default function ReportForm({ museums }: { museums: { slug: string; name:
   return (
     <form className="form" onSubmit={submit}>
       <label>
-        Museum
+        Museum or library
         <select value={museum} onChange={(e) => setMuseum(e.target.value)}>
-          <option value="">General / not about one museum</option>
+          <option value="">General / not about one place</option>
           {museums.map((m) => <option key={m.slug} value={m.slug}>{m.name}</option>)}
         </select>
       </label>

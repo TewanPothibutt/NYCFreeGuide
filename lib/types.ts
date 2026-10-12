@@ -22,3 +22,39 @@ export type Museum = {
   featured: boolean;
   lastVerified: string;
 };
+
+export type LibrarySystem = "NYPL" | "BPL" | "QPL";
+
+export type DatedNote = { start: string; end: string; note: string };
+
+export type Library = {
+  id: string;
+  slug: string;
+  system: LibrarySystem;
+  name: string;
+  borough: string;
+  neighborhood: string;
+  address: string;
+  crossStreet: string;
+  lat: number;
+  lng: number;
+  phone: string;
+  website: string;
+  type: string;
+  accessibility: string;
+  /** Same format as museum hours (lib/hours.ts). */
+  hours: string;
+  /** "closed" = temporarily closed (renovation, repairs); see statusNote. */
+  status: "open" | "closed";
+  statusNote: string;
+  /** Reopening date (YYYY-MM-DD) when the library has announced one. */
+  closedUntil: string;
+  /** Dated closures (holidays, one-off closings). */
+  closures: DatedNote[];
+  /** Dated notices that aren't closures (e.g. a late opening). */
+  notices: DatedNote[];
+  /** Weekdays ("Mon") whose regular hours couldn't be confirmed this week (holiday week on the library's site). */
+  unconfirmedDays: string[];
+  subwayLines: string[];
+  lastChecked: string;
+};

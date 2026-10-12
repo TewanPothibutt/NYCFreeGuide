@@ -3,10 +3,12 @@ import Explorer from "@/components/Explorer";
 import NearMeButton from "@/components/NearMeButton";
 import TodayStrip from "@/components/TodayStrip";
 import { getMuseums } from "@/lib/museums";
+import { getLibraries } from "@/lib/libraries";
 import { BOROUGHS, SITE_URL } from "@/lib/site";
 
 export default async function Home() {
   const museums = await getMuseums();
+  const libraryCount = (await getLibraries()).length;
   const counts = Object.fromEntries(BOROUGHS.map((b) => [b.name, museums.filter((m) => m.borough === b.name).length]));
   const jsonLd = {
     "@context": "https://schema.org",
@@ -32,6 +34,14 @@ export default async function Home() {
           </nav>
         </div>
         <TodayStrip museums={museums} />
+        <div className="home-libs">
+          <Link href="/libraries/">
+            <span className="new">New</span>
+            <strong>All {libraryCount} public libraries</strong>
+            <span className="sub">NYPL, Brooklyn and Queens branches on one map, with today&apos;s hours and closures.</span>
+            <span className="arrow">See libraries →</span>
+          </Link>
+        </div>
       </section>
       <Explorer museums={museums} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />

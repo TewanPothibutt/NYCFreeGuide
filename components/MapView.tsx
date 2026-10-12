@@ -4,8 +4,17 @@ import { useEffect, useRef } from "react";
 import type { Map as LMap, Marker, LatLngBounds } from "leaflet";
 import type { Museum } from "@/lib/types";
 
-type Props = {
-  museums: Museum[];
+/** Anything with a place on the map. Museums use the defaults; libraries pass their own pin kind, subtitle and link. */
+export type MapItem = Pick<Museum, "slug" | "name" | "lat" | "lng" | "borough" | "neighborhood"> & { admissionType?: string };
+type Opts = {
+  hrefBase?: string;
+  kindOf?: (x: MapItem) => string;
+  subtitleOf?: (x: MapItem) => string;
+  legend?: { label: string; color: string }[];
+};
+
+type Props = Opts & {
+  museums: MapItem[];
   highlighted?: string | null;
   onSelect?: (slug: string) => void;
   onBoundsChange?: (b: LatLngBounds) => void;
@@ -20,12 +29,19 @@ type Props = {
   /** Visitor's location: shows a "you are here" dot. */
   user?: [number, number] | null;
   /** When set, fits the map to these museums (plus the visitor) instead of all pins. */
-  focus?: Museum[] | null;
+  focus?: MapItem[] | null;
 };
 
 const NYC_CENTER: [number, number] = [40.7128, -73.95];
 
-export default function MapView({ museums, highlighted, onSelect, onBoundsChange, zoom, showLegend = true, label = "Map of museums", fitKey, visible = true, user, focus }: Props) {
+const museumKind = (x: MapItem) => (x.admissionType === "Always Free" ? "free" : "pwyw");
+const museumSubtitle = (x: MapItem) => `${x.admissionType} · ${x.neighborhood || x.borough}`;
+const MUSEUM_LEGEND = [{ label: "Always Free", color: "var(--free)" }, { label: "Pay What You Wish", color: "var(--pwyw)" }];
+
+export default function MapView({ museums, highlighted, onSelect, onBoundsChange, zoom, showLegend = true, label = "Map of museums", fitKey, visible = true, user, focus,
+  hrefBase = "/museums/", kindOf = museumKind, subtitleOf = museumSubtitle, legend = MUSEUM_LEGEND }: Props) {
+  const opts = useRef({ hrefBase, kindOf, subtitleOf });
+  opts.current = { hrefBase, kindOf, subtitleOf };
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<LMap | null>(null);
   const markers = useRef<Map<string, Marker>>(new Map());
@@ -73,24 +89,24 @@ export default function MapView({ museums, highlighted, onSelect, onBoundsChange
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  function drawMarkers(list: Museum[], fit: boolean) {
+  function drawMarkers(list: MapItem[], fit: boolean) {
     const leaflet = L.current, m = map.current;
     if (!leaflet || !m) return;
     const keep = new Set(list.map((x) => x.slug));
     for (const [slug, mk] of markers.current) if (!keep.has(slug)) { mk.remove(); markers.current.delete(slug); }
     for (const x of list) {
       if (markers.current.has(x.slug)) continue;
-      const kind = x.admissionType === "Always Free" ? "free" : "pwyw";
+      const kind = opts.current.kindOf(x);
       const icon = leaflet.divIcon({ className: "", html: `<div class="pin ${kind}" data-slug="${x.slug}"></div>`, iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -12] });
-      const mk = leaflet.marker([x.lat, x.lng], { icon, title: x.name, alt: `${x.name}, ${x.admissionType}`, keyboard: true }).addTo(m);
+      const mk = leaflet.marker([x.lat, x.lng], { icon, title: x.name, alt: `${x.name}, ${opts.current.subtitleOf(x)}`, keyboard: true }).addTo(m);
       const popup = document.createElement("div");
       popup.className = "popup";
       const b = document.createElement("b");
       b.textContent = x.name;
       const a = document.createElement("a");
-      a.href = `/museums/${x.slug}/`;
+      a.href = `${opts.current.hrefBase}${x.slug}/`;
       a.textContent = "View details →";
-      popup.append(b, document.createTextNode(`${x.admissionType} · ${x.neighborhood || x.borough}`), document.createElement("br"), a);
+      popup.append(b, document.createTextNode(opts.current.subtitleOf(x)), document.createElement("br"), a);
       mk.bindPopup(popup);
       mk.on("click", () => cb.current.onSelect?.(x.slug));
       markers.current.set(x.slug, mk);
@@ -150,8 +166,7 @@ export default function MapView({ museums, highlighted, onSelect, onBoundsChange
       <div ref={el} className="map" role="region" aria-label={label} />
       {showLegend && (
         <div className="map-legend" aria-hidden="true">
-          <span><i style={{ background: "var(--free)" }} />Always Free</span>
-          <span><i style={{ background: "var(--pwyw)" }} />Pay What You Wish</span>
+          {legend.map((l) => <span key={l.label}><i style={{ background: l.color }} />{l.label}</span>)}
         </div>
       )}
     </div>
