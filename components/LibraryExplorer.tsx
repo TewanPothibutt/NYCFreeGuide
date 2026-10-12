@@ -167,8 +167,8 @@ export default function LibraryExplorer({ libraries, lockedBorough }: { librarie
             </div>
           ) : (
             <div className="cards lib-cards">
-              {listed.map((l) => (
-                <LibraryCard key={l.slug} l={l} highlighted={hl === l.slug} onHover={setHl}
+              {listed.map((l, i) => (
+                <LibraryCard key={l.slug} l={l} highlighted={hl === l.slug} onHover={setHl} eager={i < 2}
                   miles={byDistance && loc ? km(loc, [l.lat, l.lng]) * 0.621371 : null} />
               ))}
             </div>

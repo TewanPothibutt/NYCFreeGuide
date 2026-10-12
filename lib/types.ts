@@ -56,5 +56,9 @@ export type Library = {
   /** Weekdays ("Mon") whose regular hours couldn't be confirmed this week (holiday week on the library's site). */
   unconfirmedDays: string[];
   subwayLines: string[];
+  /** One or two sentences from the library's own page ("" when it has none). */
+  description: string;
+  /** Short amenity labels, most useful first (e.g. "Laptop loans", "Free Wi-Fi"). */
+  amenities: string[];
   lastChecked: string;
 };

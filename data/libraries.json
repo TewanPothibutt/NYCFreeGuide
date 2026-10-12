@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-10-12T11:24",
+ "generatedAt": "2026-10-12T11:41",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -169,6 +169,14 @@
     "5",
     "6"
    ],
+   "description": "The 125th Street branch of The New York Public Library has served East Harlem since 1904. Reflecting the cultural diversity of the neighborhood, the library now offers books and magazines in English and Spanish and a strong African-American heritage collection.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Scanners"
+   ],
    "neighborhood": "Spanish Harlem",
    "slug": "125th-street-library",
    "unconfirmedDays": [],
@@ -213,6 +221,14 @@
     "R",
     "W"
    ],
+   "description": "The 53rd Street branch of The New York Public Library is a bright, inviting oasis of books and learning in the center of Midtown Manhattan.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Midtown West",
    "slug": "53rd-street-library",
    "unconfirmedDays": [],
@@ -256,6 +272,17 @@
     "R",
     "W"
    ],
+   "description": "The 58th Street branch of The New York Public Library opened on May 10, 1907. Once housed in a Carnegie building, it now occupies part of two floors of an office tower.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners",
+    "Braille & talking books",
+    "Bike rack"
+   ],
    "neighborhood": "Midtown East",
    "slug": "58th-street-library",
    "unconfirmedDays": [],
@@ -295,6 +322,14 @@
     "R",
     "W"
    ],
+   "description": "The 67th Street branch of The New York Public Library dates to 1905 and was built to resemble the Yorkville branch. More than 100 years later, it continues to serve Manhattan’s bustling Upper East Side.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Upper East Side",
    "slug": "67th-street-library",
    "unconfirmedDays": [],
@@ -330,6 +365,13 @@
     "6",
     "Q"
    ],
+   "description": "The 96th Street branch opened on September 1, 1905 and is one of the locations built with funds donated by Andrew Carnegie. Since then, it has become a vital center of information, learning, and recreation for a diverse community.",
+   "amenities": [
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms",
+    "Bike rack"
+   ],
    "neighborhood": "Upper East Side",
    "slug": "96th-street-library",
    "unconfirmedDays": [],
@@ -360,6 +402,12 @@
     "C",
     "F"
    ],
+   "description": "Adams Street Library is BPL’s 60th and first new branch built since 1983. The library serves all New Yorkers and visitors but especially the Vinegar Hill, DUMBO and Farragut communities.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "Notary"
+   ],
    "neighborhood": "Fort Greene",
    "slug": "adams-street-library",
    "unconfirmedDays": [],
@@ -387,6 +435,13 @@
    "notices": [],
    "subwayLines": [
     "6"
+   ],
+   "description": "The Aguilar branch opened on February 28, 1903, and it is named for author Grace Aguilar. The three-story library features unlimited WiFi as well as public computers available for reservation.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets"
    ],
    "neighborhood": "Spanish Harlem",
    "slug": "aguilar-library",
@@ -422,6 +477,15 @@
    "subwayLines": [
     "2",
     "5"
+   ],
+   "description": "The Allerton branch of The New York Public Library opened January 20, 1959. The adult, reference, and young adult areas are on the first floor, while the children's collection and a separate story-hour room are located on the second.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Bike rack"
    ],
    "neighborhood": "Allerton",
    "slug": "allerton-library",
@@ -469,6 +533,16 @@
     "R",
     "W"
    ],
+   "description": "The Andrew Heiskell Library provides talking books and magazines and braille for people who are blind, visually impaired, or are otherwise physically unable to read standard print. The library serves residents who live in New York City and Long Island.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners",
+    "Braille & talking books"
+   ],
    "neighborhood": "Chelsea",
    "slug": "andrew-heiskell-braille-and-talking-book-library",
    "unconfirmedDays": [],
@@ -496,6 +570,11 @@
    "notices": [],
    "subwayLines": [
     "J"
+   ],
+   "description": "Arlington Library is located on a residential street in East New York. A beautifully preserved Carnegie branch, its most popular programs include Babies & Books, Pre-School Storytime, Explore & Create and adult computer classes.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms"
    ],
    "neighborhood": "Cypres Hills",
    "slug": "arlington-library",
@@ -531,6 +610,12 @@
    "notices": [],
    "subwayLines": [
     "A"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -569,6 +654,8 @@
     "N",
     "W"
    ],
+   "description": "",
+   "amenities": [],
    "unconfirmedDays": [],
    "slug": "astoria-library",
    "id": "QPL-astoria",
@@ -601,6 +688,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -635,6 +728,8 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [],
    "unconfirmedDays": [],
    "slug": "baisley-park-library",
    "id": "QPL-baisley-park",
@@ -675,6 +770,15 @@
     "R",
     "W"
    ],
+   "description": "The Battery Park City branch is The New York Public Library's first green LEED-certified branch in Manhattan. It features a reading area for adults and young adults, as well as a special children's reading area and multipurpose programming space.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Battery Park City",
    "slug": "battery-park-city-library",
    "unconfirmedDays": [],
@@ -702,6 +806,12 @@
    "notices": [],
    "subwayLines": [
     "R"
+   ],
+   "description": "Bay Ridge Library is one of BPL’s busiest branches, ranking in the top 10 for annual visitors, circulation and program attendance. The branch has served a large and diverse population since its opening in 1960.",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "Notary"
    ],
    "neighborhood": "Bay Ridge",
    "slug": "bay-ridge-library",
@@ -736,6 +846,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -769,6 +885,13 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Baychester branch of The New York Public Library has been serving Co-op City and the surrounding community since it opened on March 13, 1973. The Baychester library’s staff is dedicated to providing information, education, culture, and inspiration to the community of Co-op City We encourage our patrons to pursue life-long learning, the enjoyment of books, CDs, DVDs, online resources, and free ",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms"
+   ],
    "neighborhood": "Coop City",
    "slug": "baychester-library",
    "unconfirmedDays": [],
@@ -804,6 +927,12 @@
    "subwayLines": [
     "LIRR"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -833,6 +962,11 @@
    "subwayLines": [
     "C",
     "S"
+   ],
+   "description": "Bedford Library has served patrons from its beautiful building on Franklin Avenue since 1905. Today, patrons visit Bedford Library for many reasons, including its adult learning center on the second floor, at which adults develop literacy skills to meet their personal, educational and employment goals.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms"
    ],
    "neighborhood": "Bedford-Stuyvesant",
    "slug": "bedford-library",
@@ -867,6 +1001,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -900,6 +1040,14 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Belmont Branch of The New York Public Library, located in the heart of the Little Italy of the Bronx, has been serving the public since 1981. Also known as The Enrico Fermi Cultural Center, the three-floor branch was built as a result of the local community's strong desire and tireless efforts to create a facility dedicated to Italian-American heritage.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Belmont",
    "slug": "belmont-library-and-enrico-fermi-cultural-center",
    "unconfirmedDays": [],
@@ -938,6 +1086,16 @@
     "C",
     "B"
    ],
+   "description": "The Bloomingdale Library is bright, spacious, wheelchair accessible, and houses a general reference collection and borrowing collections for adults and teenagers on the ground floor. The children's collection shares the second floor with an auditorium used for library programs and community meetings.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners",
+    "Bike rack"
+   ],
    "neighborhood": "Upper West Side",
    "slug": "bloomingdale-library",
    "unconfirmedDays": [],
@@ -965,6 +1123,12 @@
    "notices": [],
    "subwayLines": [
     "D"
+   ],
+   "description": "Borough Park Library has long boasted one of the highest circulation rates in Brooklyn, with young adult fiction especially popular. As of January 2017, branch visits are up 19% over last year, and the library ranks in the top 10 of Brooklyn’s branches in terms of program sessions and attendance.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Borough Park",
    "slug": "borough-park-library",
@@ -999,6 +1163,8 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -1036,6 +1202,12 @@
     "E",
     "F"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -1065,6 +1237,13 @@
    "subwayLines": [
     "B",
     "Q"
+   ],
+   "description": "Brighton Beach is home to one of the highest-circulating collections in the BPL system, with particular demand for Russian-language materials. The neighborhood’s main thoroughfare, Brighton Beach Avenue, is lined with Russian shops, groceries, newsstands, restaurants and nightclubs, from Ocean Parkway to Coney Island Avenue.",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Brighton Beach",
    "slug": "brighton-beach-library",
@@ -1101,6 +1280,12 @@
    "subwayLines": [
     "A",
     "S"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -1139,6 +1324,12 @@
     "R",
     "M"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -1176,6 +1367,13 @@
     "B",
     "D"
    ],
+   "description": "The Bronx Library Center is the largest public library in the Bronx, with extensive collections of print and non-print materials for adults, young adults, and children. The fully renovated Bronx Library Center designed by Dattner Architects opened its doors to the public on January 17, 2006.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms"
+   ],
    "neighborhood": "Fordham",
    "slug": "bronx-library-center",
    "unconfirmedDays": [],
@@ -1212,6 +1410,12 @@
     "F",
     "R"
    ],
+   "description": "The new Brooklyn Heights Library is open! Your new neighborhood library has dedicated areas for children and teens, private meeting rooms, and a main hall filled with books, seating, and a reading circle.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Brooklyn Heights",
    "slug": "brooklyn-heights-library",
    "unconfirmedDays": [],
@@ -1241,6 +1445,12 @@
     "3",
     "A",
     "C"
+   ],
+   "description": "Brower Park Library is named for George V. Brower, who was Brooklyn Park Commissioner in 1890 and the chairman of the Brooklyn Tree Planting and Fountain Society.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Crown Heights",
    "slug": "brower-park-library",
@@ -1272,6 +1482,13 @@
     "J",
     "L"
    ],
+   "description": "Brownsville Library has served patrons for more than 100 years. Today, the branch is a popular resource for resume and career help.",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Brownsville",
    "slug": "brownsville-library",
    "unconfirmedDays": [],
@@ -1301,6 +1518,13 @@
     "J",
     "L",
     "M"
+   ],
+   "description": "Bushwick Library opened in the rented first floor of a church at Montrose Avenue and Humboldt Street in 1903 before moving to its present location on Bushwick Avenue in 1908. Today this historic Carnegie library is a popular destination for children and families, with Story Time and Kids Tech Time among its best-attended offerings.",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Williamsburg",
    "slug": "bushwick-library",
@@ -1335,6 +1559,13 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7",
+    "Teen center"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -1363,6 +1594,12 @@
    "notices": [],
    "subwayLines": [
     "L"
+   ],
+   "description": "In 1909, southeast Brooklyn's Canarsie Library first opened as a deposit station with a small collection of books. Since joining the Brooklyn Public Library system in 1932, the branch has twice moved to larger spaces in response to high demand for its services.",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Canarsie",
    "slug": "canarsie-library",
@@ -1393,6 +1630,8 @@
     "F",
     "G"
    ],
+   "description": "While Carroll Gardens Library at 396 Clinton Street is under construction, you’re invited to visit the 250 Baltic Street pop-up location for book borrowing, returns and more! You can now select Carroll Gardens Pop-Up Library as a pickup location when you place holds.",
+   "amenities": [],
    "neighborhood": "Cobble Hill",
    "slug": "carroll-gardens-pop-up-library",
    "unconfirmedDays": [],
@@ -1419,6 +1658,12 @@
    "closures": [],
    "notices": [],
    "subwayLines": [],
+   "description": "The Castle Hill Branch of The New York Public Library is a modern, spacious brick building located on Castle Hill Avenue near the corner of Bruckner Boulevard. Opened since July 1981, the one-story facility features adult, young adult, and children's collections.",
+   "amenities": [
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms"
+   ],
    "neighborhood": "Unionport",
    "slug": "castle-hill-library",
    "unconfirmedDays": [],
@@ -1451,6 +1696,8 @@
     "5",
     "R"
    ],
+   "description": "The Center for Brooklyn History (CBH) was formed in 2020 by uniting Brooklyn Historical Society (BHS) and Brooklyn Public Library, combining materials collected over the past 157 years by BHS with BPL's Brooklyn Collection and becoming the most expansive catalogue of Brooklyn history in the world. CBH is housed at 128 Pierrepont Street, in the landmark building designed by George B.",
+   "amenities": [],
    "neighborhood": "Brooklyn Heights",
    "slug": "center-for-brooklyn-history",
    "unconfirmedDays": [],
@@ -1481,6 +1728,11 @@
     "3",
     "B",
     "Q"
+   ],
+   "description": "Central Library is Brooklyn’s home library, and one of New York City’s foremost cultural, civic and educational institutions. It is home to the Dr.",
+   "amenities": [
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Prospect Park",
    "slug": "central-library",
@@ -1514,6 +1766,18 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "Charleston Library opened in March 2022 to serve the south shore neighborhood of Staten Island. This 10,000-square-foot sustainable building is the first net-zero energy library in New York City, and offers two state-of-the-art community spaces and designated learning commons for children, young adults, and adults.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Meeting rooms",
+    "Restrooms",
+    "Scanners",
+    "24/7 book drop",
+    "Bike rack"
+   ],
    "neighborhood": "Charleston",
    "slug": "charleston-library",
    "unconfirmedDays": [],
@@ -1557,6 +1821,14 @@
     "N",
     "Q"
    ],
+   "description": "Chatham Square Library has been an integral part of the Chinatown neighborhood since its earliest days, with a circulating Chinese language collection available since 1911. It is one of the busiest branches of The New York Public Library.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Chinatown",
    "slug": "chatham-square-library",
    "unconfirmedDays": [],
@@ -1589,6 +1861,15 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The City Island branch of the New York Public Library is located in the center of a mile-long, three-block-wide stretch of land in the Bronx, on the Long Island Sound. The branch has a unique 1,000+ volume Ship Collection the topics of boat construction, naval history, pirates, the America's Cup, naval history, famous shipwrecks, fishing techniques, lighthouses, sailing how-to’s, sea fiction, and ",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Bike rack"
+   ],
    "neighborhood": "City Island",
    "slug": "city-island-library",
    "unconfirmedDays": [],
@@ -1617,6 +1898,12 @@
    "subwayLines": [
     "2",
     "5"
+   ],
+   "description": "",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "East Flatbush",
    "slug": "clarendon-library",
@@ -1652,6 +1939,14 @@
    "subwayLines": [
     "6"
    ],
+   "description": "The Clason's Point Branch of The New York Public Library, a modern, spacious, brick building located on Morrison Avenue between 172nd Street and Westchester Avenue, was opened in May 1974. The one-story facility houses an adult, young adult, and children's collection.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Parkchester",
    "slug": "clasons-point-library",
    "unconfirmedDays": [],
@@ -1680,6 +1975,12 @@
    "subwayLines": [
     "C",
     "G"
+   ],
+   "description": "Clinton Hill Library was built in 1973 to meet the needs of a vibrant and diverse community. The single-story building is set in a leafy landmarked neighborhood of brownstones, schools and daycare facilities.",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Clinton Hill",
    "slug": "clinton-hill-library",
@@ -1716,6 +2017,14 @@
     "C",
     "E"
    ],
+   "description": "The Columbus Branch of The New York Public Library has been a center for education in the multiethnic, working-class neighborhood of Clinton since the branch opened in 1909. The branch has a TechConnect computer lab on the lower level that provides free weekday computer classes conducted by trained professionals.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Midtown West",
    "slug": "columbus-library",
    "unconfirmedDays": [],
@@ -1746,6 +2055,11 @@
     "F",
     "N",
     "Q"
+   ],
+   "description": "",
+   "amenities": [
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Coney Island",
    "slug": "coney-island-library",
@@ -1782,6 +2096,12 @@
    "subwayLines": [
     "7"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -1810,6 +2130,12 @@
    "notices": [],
    "subwayLines": [
     "Q"
+   ],
+   "description": "Planning for Cortelyou Library began in 1969, but it was not until 1983, after years of patience and hard work by Flatbush residents, that construction was completed and the branch opened. In 2021, the Friends of Cortelyou Library raised over $40,000 to enhance the branch with a revised layout, new reading tables and chairs, new furniture in the children’s area and a teen area.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Flatbush",
    "slug": "cortelyou-library",
@@ -1847,6 +2173,16 @@
     "3",
     "C",
     "B"
+   ],
+   "description": "The Countee Cullen Branch gives Harlem residents of all ages access to library services delivered in a friendly and effective manner. We are home to the James Weldon Johnson Reference Collection for children, books on the African-American experience, a reference collection, including college catalogs and financial aid information, and the African-American/Black Culture reference collection.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners",
+    "Bike rack"
    ],
    "neighborhood": "Central Harlem",
    "slug": "countee-cullen-library",
@@ -1889,6 +2225,8 @@
     "R",
     "W"
    ],
+   "description": "",
+   "amenities": [],
    "unconfirmedDays": [],
    "slug": "court-square-library",
    "id": "QPL-court-square",
@@ -1916,6 +2254,13 @@
    "subwayLines": [
     "2",
     "5"
+   ],
+   "description": "Crown Heights Library is a community gathering place, a constant presence in a community that has undergone many changes over the years. Computer courses have long been among the branch’s most popular offerings, while arts and crafts classes also draw crowds.",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Prospect",
    "slug": "crown-heights-library",
@@ -1947,6 +2292,13 @@
     "A",
     "C"
    ],
+   "description": "When the original Cypress Hills Library opened on the ground floor of the Cypress Hill Houses in 1955, most patrons were residents of the housing development. A new branch was constructed in 1995 to serve a growing community; distinctive features of the facility include entrance gate artwork by artist Rolando Briseno, a skylit atrium and a metal-clad roof.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop",
+    "Notary"
+   ],
    "neighborhood": "East New York",
    "slug": "cypress-hills-library",
    "unconfirmedDays": [],
@@ -1975,6 +2327,14 @@
    "subwayLines": [
     "J",
     "Z"
+   ],
+   "description": "Located on bustling Bushwick Avenue in the neighborhood of the same name, DeKalb Library originally opened its doors on February 11, 1905. One of Brooklyn’s most beautiful Carnegie branches, the building was designed by the Brooklyn architect William Tubby in the Classical Revival style.",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop",
+    "Notary"
    ],
    "neighborhood": "Bushwick",
    "slug": "dekalb-library",
@@ -2008,6 +2368,16 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "Dongan Hills Library is located at the intersection of Richmond Road and Four Corners. This NYPL location, which has occupied its present location since 1975, is a short walking distance from the Dongan Hills train station and is accessible via the S74, S76, and S86 bus lines.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Braille & talking books",
+    "Bike rack"
+   ],
    "neighborhood": "Todt Hill",
    "slug": "dongan-hills-library",
    "unconfirmedDays": [],
@@ -2043,6 +2413,8 @@
    "subwayLines": [
     "LIRR"
    ],
+   "description": "",
+   "amenities": [],
    "unconfirmedDays": [],
    "slug": "douglaston-little-neck-library",
    "id": "QPL-douglaston",
@@ -2069,6 +2441,11 @@
    "notices": [],
    "subwayLines": [
     "D"
+   ],
+   "description": "Designed by architect Daniel Laitin, the bright, modern Dyker Library features a blue-green glazed brick exterior with pre-cast concrete windows. The branch offers innovative programming, including a monthly book discussion group, a preschool program and an annual family concert sponsored by Carnegie Hall.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms"
    ],
    "neighborhood": "Dyker Heights",
    "slug": "dyker-library",
@@ -2103,6 +2480,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -2131,6 +2514,12 @@
    "notices": [],
    "subwayLines": [
     "3"
+   ],
+   "description": "",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "East Flatbush",
    "slug": "east-flatbush-library",
@@ -2167,6 +2556,12 @@
    "subwayLines": [
     "LIRR"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -2202,6 +2597,15 @@
    "subwayLines": [
     "5"
    ],
+   "description": "The Eastchester Branch of The New York Public Library began serving the Baychester and Williamsbridge sections of the Bronx in 1950. The one-story facility houses adult, young adult, and children's collections.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Bike rack"
+   ],
    "neighborhood": "Baychester",
    "slug": "eastchester-library",
    "unconfirmedDays": [],
@@ -2231,6 +2635,10 @@
     "3",
     "4",
     "5"
+   ],
+   "description": "",
+   "amenities": [
+    "Printing"
    ],
    "neighborhood": "Crown Heights",
    "slug": "eastern-parkway-library",
@@ -2264,6 +2672,13 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Edenwald Branch of The New York Public Library is a medium-sized library located on East 233rd Street and DeReimer Avenue near Seton Falls Park in the Bronx. Located in a multiethnic community, the branch serves a predominantly African-American and Caribbean community.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Edenwald",
    "slug": "edenwald-library",
    "unconfirmedDays": [],
@@ -2299,6 +2714,13 @@
    "subwayLines": [
     "R",
     "M"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7",
+    "Adult learning center"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -2338,6 +2760,15 @@
     "R",
     "W"
    ],
+   "description": "The Epiphany Branch of The New York Public Library has served the Gramercy Park-Stuyvesant Town area since 1887. Today, the handsome three-story building houses adult, young adult, and children's collections.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Gramercy",
    "slug": "epiphany-library",
    "unconfirmedDays": [],
@@ -2373,6 +2804,12 @@
    "subwayLines": [
     "A",
     "LIRR"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -2410,6 +2847,10 @@
    "subwayLines": [
     "A"
    ],
+   "description": "",
+   "amenities": [
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -2442,6 +2883,12 @@
     "B",
     "Q"
    ],
+   "description": "Flatbush Library serves one of Brooklyn’s most diverse communities. Its patrons include native speakers of English, Spanish, Kreyol and various African dialects, among other languages, and the library offers multilingual collections and programs to meet their needs.",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Flatbush",
    "slug": "flatbush-library",
    "unconfirmedDays": [],
@@ -2468,6 +2915,12 @@
    "closures": [],
    "notices": [],
    "subwayLines": [],
+   "description": "The former Prudential Savings Bank building on Flatbush Avenue was Flatlands Library's first home in 1949. The library remained there until 1955, when the current structure became the first library built in Brooklyn under the Beame plan.",
+   "amenities": [
+    "Meeting rooms",
+    "24/7 book drop",
+    "Notary"
+   ],
    "neighborhood": "Flatlands",
    "slug": "flatlands-library",
    "unconfirmedDays": [],
@@ -2503,6 +2956,13 @@
    "subwayLines": [
     "7",
     "LIRR"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Teen center",
+    "Adult learning center"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -2544,6 +3004,12 @@
     "M",
     "LIRR"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -2572,6 +3038,10 @@
    "notices": [],
    "subwayLines": [
     "R"
+   ],
+   "description": "In the 1890s, Mrs. Gelston of Shore Road donated a collection of books to open the Fort Hamilton Free Library, the predecessor of the Fort Hamilton branch.",
+   "amenities": [
+    "Meeting rooms"
    ],
    "neighborhood": "Fort Hamilton",
    "slug": "fort-hamilton-library",
@@ -2608,6 +3078,12 @@
     "1",
     "A"
    ],
+   "description": "Fort Washington opened to the public in April 1914. Today, the branch continues to be a valuable resource for the community.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Restrooms"
+   ],
    "neighborhood": "Washington Heights",
    "slug": "fort-washington-library",
    "unconfirmedDays": [],
@@ -2642,6 +3118,14 @@
    "subwayLines": [
     "4"
    ],
+   "description": "The Francis Martin branch of The New York Public Library is named for the distinguished Bronx judge (1879–1947), who served as the first district attorney of Bronx County. It houses adult, young adult, and reference collections as well as a children's section on the sunny second floor.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "University Heights",
    "slug": "francis-martin-library",
    "unconfirmedDays": [],
@@ -2675,6 +3159,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -2714,6 +3204,13 @@
     "B",
     "D"
    ],
+   "description": "The George Bruce Library features a spacious children's room and cultural programs for all ages. Completed in 1888, the original George Bruce Library was located on 42nd Street.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms"
+   ],
    "neighborhood": "Morningside Heights",
    "slug": "george-bruce-library",
    "unconfirmedDays": [],
@@ -2742,6 +3239,13 @@
    "subwayLines": [
     "B",
     "Q"
+   ],
+   "description": "Gerritsen Beach Library moved to its 10,000-square-foot facility in 1997. Designed to reflect the character of its waterfront home, the branch features an arched entryway, a clock tower and a two-story picture window overlooking the Shell Bank Channel.",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop",
+    "Notary"
    ],
    "neighborhood": "Gerritsen Beach",
    "slug": "gerritsen-beach-library",
@@ -2776,6 +3280,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -2810,6 +3320,10 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -2847,6 +3361,12 @@
     "B",
     "D"
    ],
+   "description": "The Grand Concourse Branch of The New York Public Library offers collections of materials in English and Spanish, and year-round recreational and educational programs for all ages. A multi-use room is available for community group meetings.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi"
+   ],
    "neighborhood": "Claremont",
    "slug": "grand-concourse-library",
    "unconfirmedDays": [],
@@ -2875,6 +3395,11 @@
    "subwayLines": [
     "F",
     "N"
+   ],
+   "description": "",
+   "amenities": [
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Gravesend",
    "slug": "gravesend-library",
@@ -2908,6 +3433,16 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Great Kills Branch of The New York Public Library is located on Giffords Lane at the corner of Margaret Street, two short blocks from the Staten Island Rapid Transit station.This busy branch provides materials in a variety of formats and services to all age levels. Electronic resources, including Internet access and numerous databases, are available on branch computers.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "24/7 book drop",
+    "Bike rack"
+   ],
    "neighborhood": "Great Kills",
    "slug": "great-kills-library",
    "unconfirmedDays": [],
@@ -2936,6 +3471,13 @@
    "subwayLines": [
     "G"
    ],
+   "description": "Greenpoint Library and Environmental Education Center serves as both a full-service library and a community hub for environmental awareness, activism and education.",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Greenpoint",
    "slug": "greenpoint-library-and-environmental-education-center",
    "unconfirmedDays": [],
@@ -2962,6 +3504,16 @@
    "closures": [],
    "notices": [],
    "subwayLines": [],
+   "description": "Like the neighborhood park, the Hamilton Fish Park branch of the New York Public Library is named for the distinguished American statesman Hamilton Fish (1808–93), who was not only governor of New York but secretary of state under Ulysses S. Grant.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners",
+    "Bike rack"
+   ],
    "neighborhood": "East Village",
    "slug": "hamilton-fish-park-library",
    "unconfirmedDays": [],
@@ -2999,6 +3551,15 @@
     "C",
     "B",
     "D"
+   ],
+   "description": "Declared a landmark in 1970, Hamilton Grange Library houses a variety of collections that serve an ethnically diverse community. The branch offers programs for adults, teenagers, and children; provides lifelong learning materials for new adult readers; and has meeting space for use by neighborhood groups.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Braille & talking books"
    ],
    "neighborhood": "Hamilton Heights",
    "slug": "hamilton-grange-library",
@@ -3038,6 +3599,14 @@
     "5",
     "6"
    ],
+   "description": "The Harlem Library has been welcoming community residents since 1826, when Harlem was an isolated village. The library was one of the first to be incorporated into the extensive New York Public Library branch system.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Central Harlem",
    "slug": "harlem-library",
    "unconfirmedDays": [],
@@ -3075,6 +3644,12 @@
     "C",
     "B"
    ],
+   "description": "The 115th Street branch of The New York Public Library opened on November 6, 1908 and was built with funds donated by Andrew Carnegie. Over the past century, the library has evolved into a focal point of community activity, learning, and artistic production.",
+   "amenities": [
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms"
+   ],
    "neighborhood": "Central Harlem",
    "slug": "harry-belafonte-115th-street-library",
    "unconfirmedDays": [],
@@ -3111,6 +3686,10 @@
     "B",
     "D"
    ],
+   "description": "Set against the backdrop of a vibrant multi-ethnic community in the Southwest Bronx, the High Bridge Branch of The New York Public Library has been an integral part of its neighborhood for over 100 years. There is a beautiful tree sculpture in the Children's Room, a spacious meeting space available for community meetings, and numerous computers for public use.",
+   "amenities": [
+    "Restrooms"
+   ],
    "neighborhood": "Highbridge",
    "slug": "high-bridge-library",
    "unconfirmedDays": [],
@@ -3140,6 +3719,13 @@
     "D",
     "F",
     "N"
+   ],
+   "description": "",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop",
+    "Notary"
    ],
    "neighborhood": "Gravesend",
    "slug": "highlawn-library",
@@ -3174,6 +3760,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -3208,6 +3800,8 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [],
    "unconfirmedDays": [],
    "slug": "hollis-library",
    "id": "QPL-hollis",
@@ -3234,6 +3828,12 @@
    "notices": [],
    "subwayLines": [
     "Q"
+   ],
+   "description": "Located on Coney Island Avenue, the Homecrest branch serves four local schools and several daycare centers and nursery schools. Many of the library’s programs are geared toward the neighborhood’s youngsters, with Toddler Time, Reading Is Fundamental, Chess Club and Teen Tech Time among the most popular.",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Sheepshead Bay",
    "slug": "homecrest-library",
@@ -3269,6 +3869,12 @@
    "notices": [],
    "subwayLines": [
     "A"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -3312,6 +3918,14 @@
     "F",
     "M"
    ],
+   "description": "Hudson Park has served Greenwich Village since 1906. In 1920, the building was extended eastward, allowing patrons to enter the library from the newly extended Seventh Avenue South.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms",
+    "Scanners"
+   ],
    "neighborhood": "West Village",
    "slug": "hudson-park-library",
    "unconfirmedDays": [],
@@ -3344,6 +3958,14 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Huguenot Park branch opened in January 1985 and serves the Huguenot, Arden Heights, Annadale, Eltingville, Prince's Bay, and Woodrow areas on Staten Island’s South Shore.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Bike rack"
+   ],
    "neighborhood": "Rossville",
    "slug": "huguenot-park-library",
    "unconfirmedDays": [],
@@ -3380,6 +4002,12 @@
     "7",
     "G",
     "LIRR"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -3418,6 +4046,15 @@
     "5",
     "6"
    ],
+   "description": "The Hunts Point Branch of The New York Public Library, designed by Carrere and Hastings and built in the architectural style of 14th-century Florence, features spacious windows and large arches of warm red brick. It was completed on July 1, 1929, as the last of the 39 branches built with Andrew Carnegie's gift.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Meeting rooms",
+    "Restrooms"
+   ],
    "neighborhood": "Longwood",
    "slug": "hunts-point-library",
    "unconfirmedDays": [],
@@ -3452,6 +4089,14 @@
    "subwayLines": [
     "1",
     "A"
+   ],
+   "description": "Inwood Library, Manhattan's northernmost branch, serves a large, multi-ethnic community. The branch has strong Spanish language and small Russian language collections, which include a wide range of audiobooks and DVDs.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Bike rack"
    ],
    "neighborhood": "Inwood",
    "slug": "inwood-library-joseph-and-sheila-rosenblatt-building",
@@ -3488,6 +4133,13 @@
    "subwayLines": [
     "7"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7",
+    "Adult learning center"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -3516,6 +4168,13 @@
    "notices": [],
    "subwayLines": [
     "L"
+   ],
+   "description": "Jamaica Bay Library opened in July 1973. Located a stone's throw from the ocean near the Jamaica Bay Coastal Lagoon, the branch features a shaded plaza with benches perfect for enjoying a book during warm weather.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop",
+    "Notary"
    ],
    "neighborhood": "Canarsie",
    "slug": "jamaica-bay-library",
@@ -3565,6 +4224,14 @@
     "R",
     "W"
    ],
+   "description": "Originally a courthouse, the Jefferson Market Library has served the Greenwich Village community for over forty years. The building, a New York City landmark, was designed by architects Frederick Clark Withers and Calvert Vaux (who also assisted in the design of Central Park) in a Victorian Gothic style.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Scanners"
+   ],
    "neighborhood": "West Village",
    "slug": "jefferson-market-library",
    "unconfirmedDays": [],
@@ -3601,6 +4268,14 @@
     "B",
     "D"
    ],
+   "description": "The Jerome Park Branch of The New York Public Library is a spacious, stone-clad building located on Eames Place. The one-story facility opened in 1968, replacing a nearby storefront branch that began operation in 1957.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Kingsbridge",
    "slug": "jerome-park-library",
    "unconfirmedDays": [],
@@ -3628,6 +4303,12 @@
    "notices": [],
    "subwayLines": [
     "F"
+   ],
+   "description": "",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Kensington",
    "slug": "kensington-library",
@@ -3662,6 +4343,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -3693,6 +4380,12 @@
     "B",
     "Q"
    ],
+   "description": "First opened in 1951 in a Nostrand Avenue storefront, Kings Bay Library resides in a micro-neighborhood of Sheepshead Bay. In 1959, the branch moved across the street to its current, larger home.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Sheepshead Bay",
    "slug": "kings-bay-library",
    "unconfirmedDays": [],
@@ -3721,6 +4414,12 @@
    "subwayLines": [
     "B",
     "Q"
+   ],
+   "description": "",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "24/7 book drop"
    ],
    "neighborhood": "Sheepshead Bay",
    "slug": "kings-highway-library",
@@ -3756,6 +4455,15 @@
    "subwayLines": [
     "1"
    ],
+   "description": "Set against the backdrop of a vibrant multi-ethnic community in the Northwest Bronx, the Kingsbridge branch of The New York Public Library has been an integral part of its neighborhood since 1905. It features two floors with large collections for adults, young adults, and children.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Bike rack"
+   ],
    "neighborhood": "Kingsbridge",
    "slug": "kingsbridge-library",
    "unconfirmedDays": [],
@@ -3789,6 +4497,15 @@
    "notices": [],
    "subwayLines": [
     "6"
+   ],
+   "description": "The Kips Bay Branch of The New York Public Library opened in 1972, replacing two former libraries: St. Gabriel's and Nathan Straus.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Kips Bay",
    "slug": "kips-bay-library",
@@ -3825,6 +4542,12 @@
    "subwayLines": [
     "7"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -3859,6 +4582,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -3894,6 +4623,12 @@
    "notices": [],
    "subwayLines": [
     "A"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -3932,6 +4667,8 @@
     "M",
     "R"
    ],
+   "description": "",
+   "amenities": [],
    "unconfirmedDays": [],
    "slug": "lefrak-city-library",
    "id": "QPL-lefrak-city",
@@ -3959,6 +4696,10 @@
    "subwayLines": [
     "G",
     "L"
+   ],
+   "description": "Leonard Library is one of BPL's original Carnegie branches and is the iconic library visited by Francie in Betty Smith’s beloved book, A Tree Grows in Brooklyn . In 2008, Brooklyn Public Library staff joined Smith’s family and the NYC Parks Department to plant a tree in the author’s memory outside of the branch.",
+   "amenities": [
+    "Printing"
    ],
    "neighborhood": "Williamsburg",
    "slug": "leonard-library",
@@ -3999,6 +4740,10 @@
     "Q",
     "R"
    ],
+   "description": "This neighborhood branch is located on the second floor of the L10 Arts and Cultural Center, an innovative public art center that houses three other Brooklyn-based institutions in addition to the Library: Brooklyn Academy of Music (BAM), the Museum of Contemporary African Diasporan Arts (MoCADA), and 651 ARTS.",
+   "amenities": [
+    "Laptop loans"
+   ],
    "neighborhood": "Fort Greene",
    "slug": "library-for-arts-and-culture",
    "unconfirmedDays": [],
@@ -4033,6 +4778,14 @@
    "notices": [],
    "subwayLines": [
     "F"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7",
+    "Teen center",
+    "Adult learning center"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -4073,6 +4826,13 @@
     "B",
     "D"
    ],
+   "description": "The Macomb’s Bridge Library opened in 1955, proudly named after the nearby historical landmark Macomb’s Dam Bridge. The swing bridge has been in operation since May 1985, and is the fifth oldest in New York City.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets"
+   ],
    "neighborhood": "Central Harlem",
    "slug": "macombs-bridge-library",
    "unconfirmedDays": [],
@@ -4101,6 +4861,13 @@
    "subwayLines": [
     "A",
     "C"
+   ],
+   "description": "Beautiful, historic Macon Library is one of the best preserved Carnegie branches in Brooklyn. Opened in 1907, the two-story, Classical Revival-style building retains its original fireplaces, oak paneling, alcoves and wooden benches, along with the warm charm that has welcomed patrons for more than one hundred years.",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Bedford-Stuyvesant",
    "slug": "macon-library",
@@ -4131,6 +4898,11 @@
     "D",
     "N"
    ],
+   "description": "After two decades in smaller locations, Mapleton Library opened at its current home on the corner of 17th Avenue and 60th Street in 1955. The branch’s most popular programs include Homework Help, Story Play, Chess Club and Teen Tech Time.",
+   "amenities": [
+    "Meeting rooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Borough Park",
    "slug": "mapleton-library",
    "unconfirmedDays": [],
@@ -4158,6 +4930,12 @@
    "notices": [],
    "subwayLines": [
     "G"
+   ],
+   "description": "Located in historic Bedford-Stuyvesant—birthplace of many acclaimed performers, from Lena Horne to Jay-Z—Marcy Library serves a diverse community of long-time residents and recent arrivals to the neighborhood. Children’s programs draw crowds to Marcy, particularly those for toddlers and tweens.",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "24/7 book drop"
    ],
    "neighborhood": "Bedford-Stuyvesant",
    "slug": "marcy-library",
@@ -4191,6 +4969,16 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "A single-story branch library situated on a 16,000-square foot plot, Mariners Harbor is the thirteenth branch of The New York Public Library on Staten Island and serves roughly 30,000 people.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners",
+    "24/7 book drop"
+   ],
    "neighborhood": "Mariners Harbor",
    "slug": "mariners-harbor-library",
    "unconfirmedDays": [],
@@ -4224,6 +5012,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -4258,6 +5052,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -4286,6 +5086,11 @@
    "notices": [],
    "subwayLines": [
     "N"
+   ],
+   "description": "",
+   "amenities": [
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Dyker Heights",
    "slug": "mckinley-park-library",
@@ -4323,6 +5128,13 @@
     "B",
     "D"
    ],
+   "description": "The Melrose Branch of the New York Public Library on Morris Avenue and 162nd Street is a busy and active branch in the Bronx. Located within walking distance of Yankee Stadium and the borough's thriving court system, this air-conditioned library occupies almost 10,000 square feet and has separate reading rooms for children and adults.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets"
+   ],
    "neighborhood": "East Concourse",
    "slug": "melrose-library",
    "unconfirmedDays": [],
@@ -4356,6 +5168,11 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -4385,6 +5202,13 @@
    "subwayLines": [
     "Q"
    ],
+   "description": "Friends of Midwood Library is a group of organized volunteers who help our neighborhood library through advocacy, fundraising and promotion. If you are interested in becoming a Friend of Midwood Library, ask a staff member for details or email friends@bklynlibrary.org for more information.",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop",
+    "Notary"
+   ],
    "neighborhood": "Midwood",
    "slug": "midwood-library",
    "unconfirmedDays": [],
@@ -4413,6 +5237,12 @@
    "subwayLines": [
     "2",
     "5"
+   ],
+   "description": "Friends of Mill Basin Library is a group of organized volunteers who help our neighborhood library through advocacy, fundraising and promotion. If you are interested in becoming a Friend of Mill Basin Library, ask a staff member for details or email friends@bklynlibrary.org for more information.",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Bergen Beach",
    "slug": "mill-basin-library",
@@ -4447,6 +5277,11 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -4482,6 +5317,15 @@
    "subwayLines": [
     "1"
    ],
+   "description": "The Morningside Heights Branch of The New York Public Library is located on Broadway at the corner of 113th Street. It has been serving the Morningside Heights area of Manhattan since 1914.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Morningside Heights",
    "slug": "morningside-heights-library",
    "unconfirmedDays": [],
@@ -4514,6 +5358,15 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Morris Park branch became the neighborhood’s first library when it opened July 21, 2006. The 6,600-square-foot, two-level branch houses a collection of 25,000 adult, young adult and children books, audio recordings, and resources in English, Italian, Albanian, and Chinese.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners"
+   ],
    "neighborhood": "Morris Park",
    "slug": "morris-park-library",
    "unconfirmedDays": [],
@@ -4546,6 +5399,13 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "Designed by Babb, Cook, and Willard and opened in 1908, the Morrisania Branch was constructed with funds given to New York City by Andrew Carnegie. Fully accessible to people who use wheelchairs, the two-story facility houses an adult and young adult collection on the first floor and a children's collection on the second.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Morrisania",
    "slug": "morrisania-library",
    "unconfirmedDays": [],
@@ -4579,6 +5439,13 @@
    "notices": [],
    "subwayLines": [
     "D"
+   ],
+   "description": "The Mosholu Branch of The New York Public Library is located on 205th Street, adjacent to Whalen Park and the Perry Avenue exit of the D train.The branch's name comes from the Weckguasgeeck Indian word, mosholu, which has been interpreted to mean \"smooth stones\" or \"small stones\" and once described a local brook. The one-story structure, which features modernist design, opened in 1955.",
+   "amenities": [
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Norwood",
    "slug": "mosholu-library",
@@ -4615,6 +5482,15 @@
     "4",
     "5",
     "6"
+   ],
+   "description": "The Mott Haven Branch of The New York Public Library, open to the public since 1905, is the oldest library building in the Bronx. The brick and limestone structure was declared an official New York City landmark in 1969.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners"
    ],
    "neighborhood": "Mott Haven",
    "slug": "mott-haven-library",
@@ -4656,6 +5532,15 @@
     "M",
     "R",
     "W"
+   ],
+   "description": "Opened in 1906, the Muhlenberg Library is one of the 65 branches built from funds given to New York City by Andrew Carnegie. Designed by esteemed architects Carrere and Hastings, the library has served the Chelsea area for nearly a century.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners"
    ],
    "neighborhood": "Chelsea",
    "slug": "muhlenberg-library",
@@ -4700,6 +5585,16 @@
     "Z",
     "R",
     "W"
+   ],
+   "description": "The New York Public Library's Mulberry Street branch is located at the site of a former chocolate factory in the SoHo neighborhood of Manhattan, historically known as the Cast Iron District. The branch entrance is located at ground level, and two other floors are located below ground.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners",
+    "24/7 book drop"
    ],
    "neighborhood": "Nolita",
    "slug": "mulberry-street-library",
@@ -4747,6 +5642,13 @@
     "R",
     "W"
    ],
+   "description": "Established in 1989, the New Amsterdam Branch is housed on the ground floor of an office building, one block west of City Hall. Although small in size, the library bustles with activity and people all day long.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets"
+   ],
    "neighborhood": "Tribeca",
    "slug": "new-amsterdam-library",
    "unconfirmedDays": [],
@@ -4773,6 +5675,16 @@
    "closures": [],
    "notices": [],
    "subwayLines": [],
+   "description": "The New Dorp branch of The New York Public Library is one of the busiest on Staten Island. Established by local residents, the New Dorp Community Library opened in 1907.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "24/7 book drop",
+    "Bike rack"
+   ],
    "neighborhood": "New Dorp",
    "slug": "new-dorp-library",
    "unconfirmedDays": [],
@@ -4801,6 +5713,12 @@
    "subwayLines": [
     "3"
    ],
+   "description": "The predecessor to New Lots Library was a community library organized in 1942 by the Women’s Club of the East New York Y. The branch became part of Brooklyn Public Library in 1949, opening in a storefront on New Lots Avenue.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "East New York",
    "slug": "new-lots-library",
    "unconfirmedDays": [],
@@ -4828,6 +5746,12 @@
    "notices": [],
    "subwayLines": [
     "D"
+   ],
+   "description": "New Utrecht Library has operated in its current location since 1956, but its history dates to 1894 and the opening of the Free Library of the Town of New Utrecht. The branch joined the BPL system in 1901.",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Bensonhurst",
    "slug": "new-utrecht-library",
@@ -4862,6 +5786,11 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -4896,6 +5825,11 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -4937,6 +5871,14 @@
     "R",
     "W"
    ],
+   "description": "The Ottendorfer Branch of the New York Public Library opened in 1884 as New York City's first free public library. Designed by German-born architect William Schickel, this landmark building combines Queen Anne and neo-Italian Renaissance styles with an exterior ornamented by innovative terracotta putti.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "East Village",
    "slug": "ottendorfer-library",
    "unconfirmedDays": [],
@@ -4971,6 +5913,12 @@
    "notices": [],
    "subwayLines": [
     "A"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -5010,6 +5958,12 @@
     "Q",
     "R"
    ],
+   "description": "Pacific Library opened in 1904 and has the distinction of being the first Carnegie library in Brooklyn. The staff look forward to serving the people of this busy crossroads neighborhood for generations to come through Pacific Library's wide range of information and recreational resources, as well as its innovative events and programs.",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Park Slope",
    "slug": "pacific-library",
    "unconfirmedDays": [],
@@ -5038,6 +5992,13 @@
    "subwayLines": [
     "2",
     "5"
+   ],
+   "description": "The predecessor to Paerdegat Library opened in 1950 in the abandoned laundry of the Glenwood Project. The popularity of the library-in-a-laundry made it clear that the community needed its own branch, and in the early 1960s, Paerdegat opened at its current location on East 59th Street, where it continues to serve patrons to this day.",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop",
+    "Notary"
    ],
    "neighborhood": "Flatlands",
    "slug": "paerdegat-library",
@@ -5068,6 +6029,11 @@
     "F",
     "G",
     "R"
+   ],
+   "description": "Known as the \"Prospect branch\" until 1975, Park Slope Library's founding dates to a small collection of natural history books housed in Prospect Park's Litchfield Mansion in the early 20th century. A storefront library soon opened on Ninth Street until the beautiful Andrew Carnegie-funded building opened at its current location in 1906.",
+   "amenities": [
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Park Slope",
    "slug": "park-slope-library",
@@ -5103,6 +6069,16 @@
    "subwayLines": [
     "6"
    ],
+   "description": "We offer books for all ages, as well as DVDs, CDs, and audiobooks. In addition, we have materials in various languages including English, Spanish, Bengali, French, Chinese, Urdu, and Hindi.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "24/7 book drop",
+    "Bike rack"
+   ],
    "neighborhood": "Parkchester",
    "slug": "parkchester-library",
    "unconfirmedDays": [],
@@ -5136,6 +6112,16 @@
    "notices": [],
    "subwayLines": [
     "6"
+   ],
+   "description": "The Pelham Bay Branch of The New York Public Library opened in 1976 with the enthusiastic support of community leaders who fought to see it become a reality. The branch is a spacious brick building located on the corner of Middletown Road and Jarvis Avenue.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners",
+    "Bike rack"
    ],
    "neighborhood": "Schuvilerville",
    "slug": "pelham-bay-library",
@@ -5171,6 +6157,15 @@
    "subwayLines": [
     "2",
     "5"
+   ],
+   "description": "The Pelham Parkway-Van Nest branch of The New York Public Library is a modern building with a distinctive facade. It is located around the corner from the busy shopping district on Lydig Avenue.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners"
    ],
    "neighborhood": "Pelham Parkway",
    "slug": "pelham-parkway-van-nest-library",
@@ -5208,6 +6203,12 @@
     "A",
     "S"
    ],
+   "description": "",
+   "amenities": [
+    "Printing",
+    "Wi-Fi outside, 24/7",
+    "Adult learning center"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -5242,6 +6243,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -5276,6 +6283,11 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -5309,6 +6321,14 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "Located two blocks from Port Richmond Avenue along Bennett Street and opposite Veterans Park, the Port Richmond Branch opened its doors in 1905 as one of the branches built with funds from Andrew Carnegie. The branch, with its fireplaces, oak shelving, and original turn-of-the-century furniture, provides an inviting space to read, study, or enjoy free programs.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Port Richmond",
    "slug": "port-richmond-library",
    "unconfirmedDays": [],
@@ -5343,6 +6363,13 @@
    "notices": [],
    "subwayLines": [
     "F"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Teen center",
+    "Adult learning center"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -5380,6 +6407,10 @@
    "subwayLines": [
     "LIRR"
    ],
+   "description": "",
+   "amenities": [
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -5414,6 +6445,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -5450,6 +6487,10 @@
    "subwayLines": [
     "F"
    ],
+   "description": "",
+   "amenities": [
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -5485,6 +6526,10 @@
    "notices": [],
    "subwayLines": [
     "F"
+   ],
+   "description": "",
+   "amenities": [
+    "Wi-Fi outside, 24/7"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -5523,6 +6568,8 @@
     "R",
     "M"
    ],
+   "description": "",
+   "amenities": [],
    "unconfirmedDays": [],
    "slug": "rego-park-library",
    "id": "QPL-rego-park",
@@ -5558,6 +6605,11 @@
     "J",
     "Z"
    ],
+   "description": "",
+   "amenities": [
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -5591,6 +6643,14 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Richmondtown Library opened in 1996. We offer a large collection of adult and young adult materials on our first floor and a children's area with a separate story room on our second floor.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Bike rack"
+   ],
    "neighborhood": "Richmond Town",
    "slug": "richmondtown-library",
    "unconfirmedDays": [],
@@ -5626,6 +6686,12 @@
    "subwayLines": [
     "M"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -5659,6 +6725,13 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Riverdale Branch of The New York Public Library was built in 1967 at the request of community residents to replace their small local library. It has book collections for adults, young adults, and children, as well as videos, DVDs, CDs, recorded books for borrowing, and a small collection of material in languages other than English, with an emphasis on Russian books.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms"
+   ],
    "neighborhood": "Riverdale",
    "slug": "riverdale-library",
    "unconfirmedDays": [],
@@ -5699,6 +6772,15 @@
     "B",
     "D"
    ],
+   "description": "The Riverside branch dates to 1897, when the Riverside Association donated its small collection to the New York Free Circulating Library. It has since evolved into a modern library located on the Upper West Side of Manhattan.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Upper West Side",
    "slug": "riverside-library",
    "unconfirmedDays": [],
@@ -5732,6 +6814,8 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [],
    "unconfirmedDays": [],
    "slug": "rochdale-village-library",
    "id": "QPL-rochdale-village",
@@ -5764,6 +6848,14 @@
    "notices": [],
    "subwayLines": [
     "M"
+   ],
+   "description": "The Roosevelt Island branch of The New York Public Library opened in a new 5,200-square-foot location in January 2021, down the street from the previous library. The space, in a former school, offers the community much-needed space, including dedicated areas for kids and teens, a community room for programs, and up-to-date technology.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "24/7 book drop"
    ],
    "neighborhood": "Roosevelt Island",
    "slug": "roosevelt-island-library",
@@ -5800,6 +6892,12 @@
    "subwayLines": [
     "LIRR"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -5831,6 +6929,12 @@
     "3",
     "4"
    ],
+   "description": "Located two blocks from the childhood home of Jackie Robinson and within walking distance of the world’s first solar-powered home, Rugby Library is a beloved civic institution in East Flatbush. When Rugby opened in 1957, its interior was perhaps the most colorful of any library in New York, with modern furniture in bright reds, yellows and blues.",
+   "amenities": [
+    "Laptop loans",
+    "24/7 book drop",
+    "Notary"
+   ],
    "neighborhood": "East Flatbush",
    "slug": "rugby-library",
    "unconfirmedDays": [],
@@ -5859,6 +6963,13 @@
    "subwayLines": [
     "F"
    ],
+   "description": "Ryder Library opened in April of 1970 in a neighborhood of one and two family houses in Bensonhurst. Built by the City of New York, it was designed by Arthur Witthoefft and features two open courts with areas for plantings.",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Borough Park",
    "slug": "ryder-library",
    "unconfirmedDays": [],
@@ -5886,6 +6997,13 @@
    "notices": [],
    "subwayLines": [
     "J"
+   ],
+   "description": "Saratoga Library opened in 1908 and is a Classical Revival-style Carnegie branch with a distinctive Spanish tile roof and a storied history. Saratoga Library’s most popular programs reflect its appeal to patrons of all ages: Summer Reading events fill the garden with beginning readers and elementary school children; Teen Tech Time teaches older students the technology skills that will be essential",
+   "amenities": [
+    "Laptop loans",
+    "Meeting rooms",
+    "24/7 book drop",
+    "Notary"
    ],
    "neighborhood": "Bedford-Stuyvesant",
    "slug": "saratoga-library",
@@ -5930,6 +7048,14 @@
     "C",
     "B"
    ],
+   "description": "The Schomburg Center for Research in Black Culture in Harlem is one of the world’s leading cultural institutions devoted to the research, preservation, and exhibition of materials focused on African American, African Diaspora, and African experiences. As a research division of The New York Public Library, the Schomburg Center features diverse programming and collections spanning over 11 million it",
+   "amenities": [
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners"
+   ],
    "neighborhood": "Central Harlem",
    "slug": "schomburg-center-for-research-in-black-culture",
    "unconfirmedDays": [],
@@ -5966,6 +7092,12 @@
     "A",
     "S"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -6000,6 +7132,14 @@
    "notices": [],
    "subwayLines": [
     "4"
+   ],
+   "description": "The Sedgwick Branch of The New York Public Library is located on University Avenue at the corner of West 176th Street. It is a modern building with an innovative circular community room cased in stainless steel and large windows that flood the library with afternoon sunlight.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
    ],
    "neighborhood": "Morris Heights",
    "slug": "sedgwick-library",
@@ -6040,6 +7180,15 @@
     "J",
     "Z"
    ],
+   "description": "The Seward Park Branch of The New York Public Library is one of 65 branches erected with funds given to New York City by Andrew Carnegie. The building houses adult, reference, and young adult collections on the third floor; a children’s room on the second floor; adult, media, and world language collections on the first floor; and a literacy center on the lower level.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Lower East Side",
    "slug": "seward-park-library",
    "unconfirmedDays": [],
@@ -6068,6 +7217,10 @@
    "subwayLines": [
     "B",
     "Q"
+   ],
+   "description": "The original Sheepshead Bay Library opened August 22, 1903, after area residents lobbied for their own branch and raised $200 as a down payment on its maintenance. The branch’s location on East 14th Street is its fourth; The current Sheepshead Bay Library has served the community since 1963.",
+   "amenities": [
+    "Printing"
    ],
    "neighborhood": "Sheepshead Bay",
    "slug": "sheepshead-bay-library",
@@ -6101,6 +7254,15 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Soundview Branch of The New York Public Library is a bright, airy, one-story, marble building located on Soundview Avenue near Seward Avenue. The branch houses adult, young adult, and children's books, a small Spanish-language collection, and a non-print collection of videos, CDs, CD-ROMs, language tapes, and books on tape available for borrowing.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Bike rack"
+   ],
    "neighborhood": "Clason Point",
    "slug": "soundview-library",
    "unconfirmedDays": [],
@@ -6133,6 +7295,15 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The South Beach Branch has provided library service to the South Beach and Arrochar communities for over 50 years. We offer collections of materials in languages other than English, with an emphasis on Russian, Chinese, and Spanish language books and films.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Bike rack"
+   ],
    "neighborhood": "Arrochar",
    "slug": "south-beach-library",
    "unconfirmedDays": [],
@@ -6166,6 +7337,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -6200,6 +7377,11 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -6234,6 +7416,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -6262,6 +7450,12 @@
    "notices": [],
    "subwayLines": [
     "3"
+   ],
+   "description": "One of the most recent branches added to the BPL system, Spring Creek Library opened in the summer of 1977 amid the fiscal austerities of the Beame administration, initially offering limited hours and sharing its staff with Canarsie Library. Located in Brooklyn’s East New York neighborhood, the branch now serves a diverse community of lifelong Brooklynites, along with a large immigrant community.",
+   "amenities": [
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "East New York",
    "slug": "spring-creek-library",
@@ -6295,6 +7489,16 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Spuyten Duyvil Branch of The New York Public Library is located in the Riverdale section of the Bronx, one block west of the Henry Hudson Parkway. The branch's name comes from the Dutch Spuit den Duyvil, loosely translated as the \"Devil's Spate,\" which was the name 17th-century Dutch settlers gave to a now extinct waterway separating the northern tip of Manhattan from the Bronx mainland.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "24/7 book drop",
+    "Bike rack"
+   ],
    "neighborhood": "Riverdale",
    "slug": "spuyten-duyvil-library",
    "unconfirmedDays": [],
@@ -6331,6 +7535,12 @@
     "C",
     "B"
    ],
+   "description": "Beginning in 1893 as a parish library at St. Agnes Chapel on West 91st Street, the St.",
+   "amenities": [
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms"
+   ],
    "neighborhood": "Upper West Side",
    "slug": "st-agnes-library",
    "unconfirmedDays": [],
@@ -6363,6 +7573,15 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The St. George Library Center of the New York Public Library is located in the St.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Bike rack"
+   ],
    "neighborhood": "St. George",
    "slug": "st-george-library-center",
    "unconfirmedDays": [],
@@ -6395,6 +7614,15 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Stapleton Branch of The New York Public Library, which originally opened in 1907, is located on Canal Street, near the center of Stapleton Village and adjacent to Tappen Park and the Old Village Hall. Today, the Stapleton Branch continues to be a center of community life.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "24/7 book drop"
+   ],
    "neighborhood": "Stapleton",
    "slug": "stapleton-library",
    "unconfirmedDays": [],
@@ -6444,6 +7672,14 @@
     "W",
     "S"
    ],
+   "description": "The New York Public Library’s largest circulating branch—the Stavros Niarchos Foundation Library (SNFL)—is currently open for nearly full service following a full-scale renovation. Located at the site of the former Mid-Manhattan Library, the new, state-of-the-art library, designed by architect Francine Houben, of Mecanoo, with Beyer Blinder Belle, features services for all ages, thanks to a genero",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Midtown East",
    "slug": "stavros-niarchos-foundation-library-snfl",
    "unconfirmedDays": [],
@@ -6479,6 +7715,12 @@
    "subwayLines": [
     "N",
     "W"
+   ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -6530,6 +7772,14 @@
     "W",
     "S"
    ],
+   "description": "The Stephen A. Schwarzman Building is part of The New York Public Library, which consists of four major research libraries and 88 branch libraries located in the Bronx, Manhattan, and Staten Island.",
+   "amenities": [
+    "Free Wi-Fi",
+    "Outlets",
+    "Printing",
+    "Restrooms",
+    "Scanners"
+   ],
    "neighborhood": "Midtown East",
    "slug": "stephen-a-schwarzman-building",
    "unconfirmedDays": [],
@@ -6558,6 +7808,14 @@
    "subwayLines": [
     "3",
     "L"
+   ],
+   "description": "",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop",
+    "Notary"
    ],
    "neighborhood": "Brownsville",
    "slug": "stone-avenue-library",
@@ -6594,6 +7852,12 @@
    "subwayLines": [
     "7"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -6623,6 +7887,12 @@
    "subwayLines": [
     "N",
     "R"
+   ],
+   "description": "Originally called South Branch, the original Sunset Park Library opened to the public on December 9, 1905, at 5108 Fourth Ave (at 51st Street). The original two-story, Classical Revival-style building, designed by architects Lord & Hewlett and funded by philanthropist Andrew Carnegie, was demolished in 1970 and rebuilt in 1972.",
+   "amenities": [
+    "Meeting rooms",
+    "24/7 book drop",
+    "Notary"
    ],
    "neighborhood": "Sunset Park",
    "slug": "sunset-park-library",
@@ -6657,6 +7927,14 @@
     "E",
     "F",
     "S"
+   ],
+   "description": "We serve the many people who work and live in our neighborhood by providing books, audiobooks, CDs, and DVDs. We are located on the northwest corner of Lexington Avenue and 50th Street, below street level at the entrance to the 6 train.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Scanners"
    ],
    "neighborhood": "Midtown East",
    "slug": "terence-cardinal-cooke-cathedral-library",
@@ -6698,6 +7976,16 @@
     "B",
     "D"
    ],
+   "description": "The New York Public Library for the Performing Arts houses one of the world's most extensive combinations of circulating, reference, and rare archival collections in its field. These materials are available free of charge, along with a wide range of special programs, including exhibitions, seminars, and performances.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Scanners",
+    "Bike rack"
+   ],
    "neighborhood": "Upper West Side",
    "slug": "the-new-york-public-library-for-the-performing-arts",
    "unconfirmedDays": [],
@@ -6730,6 +8018,14 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Throg's Neck Branch of The New York Public Library, located at the intersection of East Tremont Avenue and the Cross Bronx Expressway Extension, was opened in September 1974. Fully accessible to people who use wheelchairs, the one-floor facility houses an adult, young adult, and children's collection.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Throgs Neck",
    "slug": "throgs-neck-library",
    "unconfirmedDays": [],
@@ -6762,6 +8058,14 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Todt Hill-Westerleigh Library opened the doors of its current location on April 18, 1991. The Todt Hill Library is open 7 days a week.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Graniteville",
    "slug": "todt-hill-westerleigh-library",
    "unconfirmedDays": [],
@@ -6796,6 +8100,13 @@
    "subwayLines": [
     "L"
    ],
+   "description": "The Tompkins Square Branch of The New York Public Library has been serving residents of Manhattan's Lower East Side since 1904. Opening in 1887 as the Fifth Street Branch of the Aguilar Free Library, the branch relocated three times before moving to its present site facing Tompkins Square Park.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets"
+   ],
    "neighborhood": "East Village",
    "slug": "tompkins-square-library",
    "unconfirmedDays": [],
@@ -6828,6 +8139,14 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Tottenville branch dates to 1904, and it is the oldest and southernmost location on Staten Island. Nestled in a quiet community, the branch has served generations of readers from many of the same families.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Tottenville",
    "slug": "tottenville-library",
    "unconfirmedDays": [],
@@ -6860,6 +8179,15 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "Serving the South Central Bronx since 1905, the Tremont Branch stands on the corner of Washington Avenue and East 176th Street, one block south of East Tremont Avenue. The historic, red brick building is one of the 65 libraries erected with funds given to New York City by Andrew Carnegie, and was designed by Carrère and Hastings.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms",
+    "Bike rack"
+   ],
    "neighborhood": "Tremont",
    "slug": "tremont-library",
    "unconfirmedDays": [],
@@ -6887,6 +8215,11 @@
    "notices": [],
    "subwayLines": [
     "D"
+   ],
+   "description": "",
+   "amenities": [
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Gravesend",
    "slug": "ulmer-park-library",
@@ -6921,6 +8254,15 @@
    "notices": [],
    "subwayLines": [
     "1"
+   ],
+   "description": "The Van Cortlandt branch of The New York Public Library is situated near the Jerome Park Reservoir and historic Van Cortlandt Park. The branch has an adult reading room, separate community room, children's room, young adult room and hosts on-site programs, classes and workshops for all ages.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Scanners",
+    "24/7 book drop"
    ],
    "neighborhood": "Kingsbridge",
    "slug": "van-cortlandt-library-arline-schwarzman-building",
@@ -6957,6 +8299,14 @@
     "2",
     "5"
    ],
+   "description": "The Wakefield Branch of The New York Public Library is located one block west of 229th Street and White Plains Road, adjacent to the offices of Bronx Community Board #12. Opened in 1938, its main floor houses the adult, young adult, and children's collections available for borrowing and use in the library.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Wakefield",
    "slug": "wakefield-library",
    "unconfirmedDays": [],
@@ -6991,6 +8341,12 @@
     "Q",
     "R"
    ],
+   "description": "The predecessor to Walt Whitman Library opened in a storefront on Nassau and Bridge streets in 1900. Eight years later, a beautiful new library, funded by philanthropist Andrew Carnegie and built in the Classical Revival style, opened on St.",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "Meeting rooms"
+   ],
    "neighborhood": "Fort Greene",
    "slug": "walt-whitman-library",
    "unconfirmedDays": [],
@@ -7023,6 +8379,13 @@
     "B",
     "D"
    ],
+   "description": "The first Washington Heights Library opened in 1868. In 1914, the library moved to its present quarters at 1000 St.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms"
+   ],
    "neighborhood": "Washington Heights",
    "slug": "washington-heights-library",
    "unconfirmedDays": [],
@@ -7052,6 +8415,13 @@
     "J",
     "L",
     "M"
+   ],
+   "description": "Washington Irving Library was the 21st and final Carnegie library built in Brooklyn. The branch has served Bushwick since 1923, and today it offers many popular technology- focused programs for young people.",
+   "amenities": [
+    "Laptop loans",
+    "Printing",
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Bushwick",
    "slug": "washington-irving-library",
@@ -7086,6 +8456,14 @@
    "notices": [],
    "subwayLines": [
     "Q"
+   ],
+   "description": "Among the oldest libraries in New York City, the Webster Branch has a history that can be traced back to 1893, before its incorporation into The New York Public Library Branch system. Founded as the Webster Free Library, it was named after Charles B.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
    ],
    "neighborhood": "Upper East Side",
    "slug": "webster-library",
@@ -7122,6 +8500,14 @@
     "2",
     "5"
    ],
+   "description": "Beginning as a sub-branch of The New York Public Library in 1929, West Farms Library remains a pillar of the community. Serving a diverse Latinx and African-American population at its Honeywell Avenue location since 1954, West Farms Library remains a community hub at the epicenter of the South Bronx.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "West Farms",
    "slug": "west-farms-library",
    "unconfirmedDays": [],
@@ -7154,6 +8540,14 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The West New Brighton Branch was first established in 1913 as a home station at 1006 Castleton Avenue under the Extension Division of The New York Public Library. In 1918 it was moved to 85 State Street as a sub-branch.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "West Brighton",
    "slug": "west-new-brighton-library",
    "unconfirmedDays": [],
@@ -7188,6 +8582,16 @@
    "subwayLines": [
     "6"
    ],
+   "description": "The Westchester Square Branch of The New York Public Library, which began serving the public in 1937, moved to its present quarters on Glebe Avenue in 1956. The first floor houses the adult, young adult, and reference collections.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Printing",
+    "Restrooms",
+    "Braille & talking books"
+   ],
    "neighborhood": "Westchester",
    "slug": "westchester-square-library",
    "unconfirmedDays": [],
@@ -7221,6 +8625,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -7252,6 +8662,11 @@
     "J",
     "M",
     "Z"
+   ],
+   "description": "Williamsburgh Library was designed in a classical revival style, its floorplan meant to evoke an open book, with two wings radiating from the center atrium. At 26,000 square feet, the library is one of Brooklyn's largest.",
+   "amenities": [
+    "Meeting rooms",
+    "Notary"
    ],
    "neighborhood": "Williamsburg",
    "slug": "williamsburgh-library",
@@ -7286,6 +8701,12 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -7315,6 +8736,11 @@
    "subwayLines": [
     "F",
     "G"
+   ],
+   "description": "Windsor Terrace Library is a busy branch serving a diverse neighborhood that is home to many young families. Its story time programs are particularly popular, as are programs that serve a nearby school that does not have its own library.",
+   "amenities": [
+    "Meeting rooms",
+    "24/7 book drop"
    ],
    "neighborhood": "Windsor Terrace",
    "slug": "windsor-terrace-library",
@@ -7351,6 +8777,12 @@
    "subwayLines": [
     "J"
    ],
+   "description": "",
+   "amenities": [
+    "24/7 book drop",
+    "Printing",
+    "Wi-Fi outside, 24/7"
+   ],
    "unconfirmedDays": [
     "Mon"
    ],
@@ -7384,6 +8816,13 @@
    ],
    "notices": [],
    "subwayLines": [],
+   "description": "The Woodlawn Heights Branch of The New York Public Library is a cozy one-floor branch. It houses materials for adults, young adults, and children.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Restrooms"
+   ],
    "neighborhood": "Woodlawn",
    "slug": "woodlawn-heights-library",
    "unconfirmedDays": [],
@@ -7418,6 +8857,11 @@
    "notices": [],
    "subwayLines": [
     "7"
+   ],
+   "description": "",
+   "amenities": [
+    "Printing",
+    "Wi-Fi outside, 24/7"
    ],
    "unconfirmedDays": [
     "Mon"
@@ -7455,6 +8899,14 @@
     "2",
     "5"
    ],
+   "description": "The Woodstock Branch of The New York Public Library is housed in a stately building at East 160th Street between Tinton and Forest Avenues. Opened to the public in 1914, the branch is one of the original libraries built with funds given to New York City by Andrew Carnegie.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
+   ],
    "neighborhood": "Longwood",
    "slug": "woodstock-library",
    "unconfirmedDays": [],
@@ -7491,6 +8943,14 @@
     "5",
     "6",
     "Q"
+   ],
+   "description": "The Yorkville Branch of The New York Public Library is considered one of New York's most elegant turn of the century adaptations of Palladian-inspired architecture. The building is a designated New York City Landmark and is listed on the National and State Registers of Historic Places.",
+   "amenities": [
+    "Laptop loans",
+    "Public computers",
+    "Free Wi-Fi",
+    "Outlets",
+    "Restrooms"
    ],
    "neighborhood": "Upper East Side",
    "slug": "yorkville-library",

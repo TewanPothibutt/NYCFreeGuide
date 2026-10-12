@@ -153,10 +153,20 @@ LOCALITY = {"New York": "Manhattan", "Bronx": "Bronx", "Staten Island": "Staten 
 
 
 def nypl():
-    url = "https://drupal.nypl.org/jsonapi/node/library?page%5Blimit%5D=50"
+    url = "https://drupal.nypl.org/jsonapi/node/library?page%5Blimit%5D=50&include=field_erm_library_amenities.field_ers_amenity"
     rows, n = [], 0
     while url:
-        d = json.loads(fetch(url, f"nypl-{n}.json"))
+        d = json.loads(fetch(url, f"nypl-amen-{n}.json"))
+        inc = {(x["type"], x["id"]): x for x in d.get("included", [])}
+        for x in d["data"]:
+            names = []
+            for ref in x["relationships"]["field_erm_library_amenities"]["data"] or []:
+                para = inc.get((ref["type"], ref["id"]))
+                term = ((para or {}).get("relationships", {}).get("field_ers_amenity", {}) or {}).get("data")
+                t = inc.get((term["type"], term["id"])) if term else None
+                if t:
+                    names.append(t["attributes"]["name"])
+            x["attributes"]["_amenities"] = names
         rows += [x["attributes"] for x in d["data"]]
         url = d.get("links", {}).get("next", {}).get("href")
         n += 1
@@ -201,6 +211,8 @@ def nypl():
             status, status_note = "closed", "No public hours are posted right now."
         if status == "closed":
             closures = [x for x in closures if not x["note"].startswith("Holiday or special")]
+        meta = next((m["attributes"]["content"] for m in a.get("metatag") or [] if m["attributes"].get("name") == "description"), "")
+        description = first_sentences(re.sub(r"^Photo (by|credit:?)\s+\S+\s+\S+\s+", "", text(meta)), 2)
         geo = a.get("field_geos_coordinates") or {}
         borough = LOCALITY.get(addr.get("locality"), addr.get("locality"))
         address = f"{addr.get('address_line1', '').strip()}, {addr.get('locality')}, NY {addr.get('postal_code')}"
@@ -211,6 +223,7 @@ def nypl():
             website=f"https://www.nypl.org/locations/{a['field_ts_slug']}", type=NYPL_TYPES.get(a.get("field_ts_library_type"), "Branch library"),
             accessibility={"full": "Fully accessible", "partial": "Partially accessible", "none": "Not accessible"}.get(a.get("field_lts_wheelchair_access") or "", ""),
             hours=hours_string(week), status=status, statusNote=status_note, closedUntil=closed_until, closures=closures, notices=notices, subwayLines=None,
+            description=description, amenities=nice_amenities(a["_amenities"]),
         ))
     return out
 
@@ -252,6 +265,12 @@ def bpl():
         main = main[: main.find("Upcoming Events")] if "Upcoming Events" in main else main[:60000]
         notes = [text(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", main, re.S)]
         notes = [n for n in notes if re.search(r"\b(closed|closing|close|renovation|reopen)", n, re.I) and len(n) > 40]
+        amen = [text(x) for x in re.findall(r'class="nav-link amenity-toggle"[^>]*>(.*?)</button>', page, re.S)]
+        mc = page.find('id="main-content"')
+        bi = page.find("field--name-body", mc)
+        body = page[bi: page.find("Upcoming Events", bi) if "Upcoming Events" in page[bi:] else bi + 20000] if bi > 0 else ""
+        paras = [text(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", body, re.S)]
+        about = next((p for p in paras if len(p) > 80 and not re.search(r"renovat|clos|reopen|passport|appointment|Please note", p, re.I)), "")
         group = groups.get(s, "")
         status, status_note = "open", ""
         if group == "Under Renovation" or all_closed(week):
@@ -268,7 +287,7 @@ def bpl():
             lat=None, lng=None, phone=text(phone.group(1)).replace(".", "-") if phone else "",
             website=f"https://www.bklynlibrary.org/locations/{s}", type=kind, accessibility=text(access.group(1)) if access else "",
             hours=hours_string(week), status=status, statusNote=status_note, closedUntil="", closures=[], notices=[], subwayLines=lines or None,
-            group=group,
+            group=group, description=first_sentences(about, 2), amenities=nice_amenities(amen),
         ))
     holidays = []
     side = closings[closings.find("Holiday Closings"):]
@@ -321,6 +340,15 @@ def qpl():
         elif alert and not past_dated(alert):
             status_note = first_sentences(alert, 1)
         name = QPL_NAMES.get(s, title if title.lower().endswith(("library", "center")) else f"{title} Library")
+        ab = page.find("About This Location")
+        about = text(page[ab:page.find("Getting Here", ab) if ab > 0 else ab]).replace("About This Location", "", 1) if ab > 0 else ""
+        q_amen = []
+        drop = re.search(r'<div id="dropoff">\s*(.*?)\s*</div>', page, re.S)
+        if drop and text(drop.group(1)):
+            q_amen.append("24/7 book drop")
+        for pat, label in [(r"Remote Printing", "Printing"), (r"Extended Wi-Fi", "Wi-Fi outside, 24/7"), (r"Teen Center", "Teen center"), (r"Adult Learning Center", "Adult learning center")]:
+            if re.search(pat, about):
+                q_amen.append(label)
         out.append(dict(
             system="QPL", sourceSlug=s, name=name, borough="Queens", address=f"{street}, {city}",
             neighborhood=re.sub(r",.*", "", city).strip(), crossStreet="",
@@ -330,12 +358,31 @@ def qpl():
             type="Central library" if s == "central-library" else "Teen library" if "teen" in s else "Branch library",
             accessibility=text(mob.group(1)) if mob else "", hours=hours_string(week), status=status, statusNote=status_note, closedUntil="",
             closures=[], notices=[], subwayLines=[t.upper() for t in dict.fromkeys(trains)] or None,
+            description="", amenities=q_amen,  # QPL's "About" text is the same welcome message on every branch
         ))
     main = alerts_page[alerts_page.find('role="main"'):]
     main = main[main.find(">") + 1:]
     main = re.sub(r"<script.*?</script>|<style.*?</style>", "", main, flags=re.S)
     sys_alert = re.sub(r"\s+", " ", text(main.split("Facebook Icon")[0]))
     return out, sys_alert[:600]
+
+
+# Library amenity names -> short chip labels, most useful first.
+AMENITY_LABELS = [
+    (r"laptops? (for public use|loan)", "Laptop loans"), (r"computers for public use", "Public computers"),
+    (r"wireless|wi-?fi", "Free Wi-Fi"), (r"electric outlets", "Outlets"), (r"printers? \(color\)|printing", "Printing"),
+    (r"meeting room|small group", "Meeting rooms"), (r"public restrooms", "Restrooms"), (r"document scanner", "Scanners"),
+    (r"after-hours returns|book drop box \(24", "24/7 book drop"), (r"notary", "Notary"), (r"braille|talking books", "Braille & talking books"),
+    (r"tool", "Tool library"), (r"bicycle rack", "Bike rack"),
+]
+
+
+def nice_amenities(names):
+    out = []
+    for pat, label in AMENITY_LABELS:
+        if any(re.search(pat, n, re.I) for n in names) and label not in out:
+            out.append(label)
+    return out
 
 
 MONTHS = "January February March April May June July August September October November December".split()

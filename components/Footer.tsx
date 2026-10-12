@@ -30,7 +30,7 @@ export default function Footer() {
           <h2>NYCFreeGuide</h2>
           <ul>
             <li><Link href="/about/">About &amp; data sources</Link></li>
-            <li><Link href="/saved/">Saved museums</Link></li>
+            <li><Link href="/saved/">Saved museums &amp; libraries</Link></li>
             <li><Link href="/report/">Report an error</Link></li>
             <li><Link href="/privacy/">Privacy policy</Link></li>
           </ul>

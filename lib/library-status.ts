@@ -58,3 +58,15 @@ export function todayHours(l: Library, date = new Date()): string | null {
 export const libPlace = (l: Library) => [l.neighborhood, l.borough].filter(Boolean).join(" · ");
 export const libDirections = (l: Library) =>
   `https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=${encodeURIComponent(`${l.name}, ${l.address}`)}`;
+
+/** Card/page blurb: the library's own words, or a plain factual line when it has none. */
+export const libBlurb = (l: Library) =>
+  l.description || `A ${SYSTEM_NAMES[l.system]} branch${l.neighborhood ? ` in ${l.neighborhood}` : ""} with books, free Wi-Fi, computers and programs for all ages.`;
+
+/** The gray box: how to use the library, or the closure notice. */
+export const libAccessNote = (l: Library) =>
+  l.status === "closed" ? l.statusNote || "Temporarily closed."
+    : "Free to walk in, read, sit and work, and use the Wi-Fi. Borrowing needs a free library card.";
+
+/** Favorites key, kept apart from museum slugs. */
+export const libFavKey = (slug: string) => `lib:${slug}`;

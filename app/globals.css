@@ -287,13 +287,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .sys-bpl { background: #1d1d1b; }
 .sys-qpl { background: #00609c; }
 .museum-head .sys { font-size: 12px; padding: 3px 9px; letter-spacing: 0.02em; }
-.lib-cards { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
-.lib-card { border: 1px solid var(--line); padding: 14px 16px 12px; transition: border-color 0.15s, box-shadow 0.15s; }
-.lib-card .card-body { padding: 0; }
-.lib-card:hover { border-color: var(--line-2); box-shadow: 0 4px 16px rgba(15, 17, 23, 0.06); }
-.lib-card.hl { border-color: var(--ink); }
-.lib-card.is-closed { background: var(--surface); }
-.lib-card.is-closed .note { background: #fff; }
+.lib-cards { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 28px 16px; }
+.lib-card.hl .card-photo { box-shadow: 0 0 0 2px var(--ink); }
+.lib-card.is-closed .card-photo img { opacity: 0.6; }
+.sys.on-photo { position: absolute; top: 12px; left: 12px; }
+.desc.clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; color: var(--ink); }
+.amenities { display: flex; flex-wrap: wrap; gap: 6px; }
+.amenity { font-size: 12px; font-weight: 500; background: var(--surface); color: var(--ink); border-radius: 6px; padding: 4px 9px; }
+.card-links a.details::after { content: none; }
 .muted-inline { color: var(--ink-3); font-weight: 500; }
 .lib-status { margin: 12px 0 4px; border-radius: var(--radius-sm); padding: 12px 14px; background: var(--surface); display: grid; gap: 4px; font-size: 14px; color: var(--ink-2); }
 .lib-status strong { font-size: 16px; color: var(--ink); }
@@ -312,3 +313,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .home-libs span.sub { color: var(--ink-2); font-size: 14px; }
 .home-libs .arrow { margin-left: auto; font-weight: 600; }
 @media (max-width: 640px) { .home-libs { padding: 0 16px 18px; } .home-libs a { flex-wrap: wrap; gap: 6px 10px; } .home-libs .arrow { display: none; } }
+.lib-card .card-links { gap: 14px; flex-wrap: wrap; }
+.lib-card .card-links a { white-space: nowrap; }
+.lib-card .clamp3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
