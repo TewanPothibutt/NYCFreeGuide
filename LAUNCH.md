@@ -105,3 +105,31 @@ npm run build
 npm run preview
 ```
 Then open http://localhost:4173. After editing `scripts/enrich.py`, run `npm run data` to regenerate `data/museums.csv`.
+
+## Daily DCLA check (email at ~8 AM)
+
+`apps-script/dcla-monitor.gs` runs inside the Google Sheet every morning. It reads the [DCLA Free and Suggested Admission list](https://www.nyc.gov/site/dcla/resources/free-and-suggested-admission.page), compares it with the previous day's copy, updates the sheet and emails you "0 updates today" or "N updates today" with details.
+
+What it does to the sheet:
+- **New venue** in "Always Free or Suggested Admission": adds a row with `show_on_site = Review`, highlighted yellow. It never goes live until you verify it and set `Yes` + `last_verified`.
+- **Venue removed, or its label/link changed**: highlights the matching row yellow and adds a dated note to `review_reason` (and updates `dcla_label`). It does **not** hide anything from the site; that's your call after checking.
+- Venues that are free only on certain days (Phase 2) are reported in the email but not added.
+- If the page can't be read or looks broken (far fewer venues than yesterday), nothing is changed and you get a warning email.
+- Hidden tab **DCLA snapshot** keeps yesterday's copy; tab **DCLA log** records every run.
+- nyc.gov refuses requests from Google Apps Script (HTTP 403), so the script falls back to reading the page through the free reader service r.jina.ai. If both fail, you get a "couldn't check" email and nothing changes. The log shows which route was used.
+
+### Install (5 minutes, once)
+1. Open the sheet → **Extensions → Apps Script**.
+2. Delete the sample code, paste the whole contents of `apps-script/dcla-monitor.gs`, and click **Save**.
+3. Click the gear (**Project Settings**) → set **Time zone** to `(GMT-04:00) New York`.
+4. Back in the editor, choose the function **setup** in the toolbar and click **Run**. Google asks for permission (to edit the sheet, read the DCLA web page, send email as you and run on a schedule). Click **Review permissions → your account → Advanced → Go to project → Allow**. Google shows "unverified app" because it's your own script.
+5. You'll get an email "NYCFreeGuide: daily DCLA check is on". From tomorrow you get a summary every morning. Google runs daily jobs within about 15 minutes of 8:00.
+
+### Reader API key (recommended, free)
+Without a key, the reader service's free limit is shared with every other Google script, so some mornings fail with HTTP 429.
+1. Go to https://jina.ai/reader and copy the free API key shown on the page (sign in to keep it; no card needed).
+2. In Apps Script: **Project Settings** (gear) → **Script Properties** → **Add script property** → name `JINA_API_KEY`, value = the key → **Save script properties**.
+
+If a morning check still fails, the script tries again 2 hours later and only emails you if that also fails.
+
+To test any time: choose **dailyCheck** and click **Run**. To stop it: **Triggers** (clock icon) → delete the `dailyCheck` trigger. To send to another address, set `EMAIL_TO` at the top of the script.
