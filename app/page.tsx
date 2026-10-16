@@ -42,6 +42,14 @@ export default async function Home() {
             <span className="arrow">See libraries →</span>
           </Link>
         </div>
+        <div className="home-libs">
+          <Link href="/shape-up-nyc/">
+            <span className="new">New</span>
+            <strong>Free fitness classes</strong>
+            <span className="sub">Yoga, Zumba and strength classes from NYC Parks&apos; Shape Up NYC, in all five boroughs.</span>
+            <span className="arrow">Find a class →</span>
+          </Link>
+        </div>
       </section>
       <Explorer museums={museums} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />

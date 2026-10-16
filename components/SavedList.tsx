@@ -2,19 +2,23 @@
 import Link from "next/link";
 import type { Library, Museum } from "@/lib/types";
 import { libFavKey } from "@/lib/library-status";
+import { classFavKey } from "@/lib/shapeup-types";
 import LibraryCard from "./LibraryCard";
 import MuseumCard from "./MuseumCard";
 import { useFavorites } from "./useFavorites";
 
-export default function SavedList({ museums, libraries }: { museums: Museum[]; libraries: Library[] }) {
+type SavedClass = { id: string; title: string; url: string; start: string; park: string; borough: string };
+
+export default function SavedList({ museums, libraries, classes = [] }: { museums: Museum[]; libraries: Library[]; classes?: SavedClass[] }) {
   const fav = useFavorites();
   const saved = museums.filter((m) => fav.ids.includes(m.slug));
   const savedLibs = libraries.filter((l) => fav.ids.includes(libFavKey(l.slug)));
-  if (!saved.length && !savedLibs.length)
+  const savedClasses = classes.filter((c) => fav.ids.includes(classFavKey(c.id)));
+  if (!saved.length && !savedLibs.length && !savedClasses.length)
     return (
       <div className="empty">
         <p><strong>Nothing saved yet.</strong></p>
-        <p>Browse <Link href="/">free museums</Link> or <Link href="/libraries/">libraries</Link> and tap the heart to build your list.</p>
+        <p>Browse <Link href="/">free museums</Link>, <Link href="/libraries/">libraries</Link> or <Link href="/shape-up-nyc/">fitness classes</Link> and tap the heart to build your list.</p>
       </div>
     );
   return (
@@ -28,6 +32,25 @@ export default function SavedList({ museums, libraries }: { museums: Museum[]; l
         <>
           <h2 className="section-title" style={{ marginTop: saved.length ? 48 : 8 }}>Libraries</h2>
           <div className="cards lib-cards">{savedLibs.map((l) => <LibraryCard key={l.slug} l={l} />)}</div>
+        </>
+      )}
+      {savedClasses.length > 0 && (
+        <>
+          <h2 className="section-title" style={{ marginTop: saved.length || savedLibs.length ? 48 : 8 }}>Fitness classes</h2>
+          <ul className="saved-classes">
+            {savedClasses.map((c) => {
+              const d = new Date(c.start);
+              return (
+                <li key={c.id}>
+                  <a href={c.url} target="_blank" rel="noopener noreferrer"><b>{c.title}</b></a>
+                  <span className="muted">
+                    {d.toLocaleString("en-US", { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/New_York" })} ET · {c.park} · {c.borough}
+                  </span>
+                  <button className="u-clear" onClick={() => fav.toggle(classFavKey(c.id))}>Remove</button>
+                </li>
+              );
+            })}
+          </ul>
         </>
       )}
     </>

@@ -21,6 +21,7 @@ export default function Footer() {
           <h2>Public libraries by borough</h2>
           <ul>
             <li><Link href="/libraries/">All NYC libraries (map)</Link></li>
+            <li><Link href="/shape-up-nyc/">Free fitness classes (Shape Up NYC)</Link></li>
             {BOROUGHS.map((b) => (
               <li key={b.slug}><Link href={`/free-libraries/${b.slug}/`}>Libraries in {b.name === "Bronx" ? "the Bronx" : b.name}</Link></li>
             ))}

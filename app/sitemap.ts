@@ -17,6 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/libraries/`, lastModified: libChecked, changeFrequency: "daily", priority: 0.9 },
     ...BOROUGHS.map((b) => ({ url: `${SITE_URL}/free-libraries/${b.slug}/`, lastModified: libChecked, changeFrequency: "daily" as const, priority: 0.8 })),
     ...libraries.map((l) => ({ url: `${SITE_URL}/libraries/${l.slug}/`, lastModified: l.lastChecked, changeFrequency: "daily" as const, priority: 0.6 })),
+    { url: `${SITE_URL}/shape-up-nyc/`, changeFrequency: "daily", priority: 0.9 },
     { url: `${SITE_URL}/about/`, changeFrequency: "yearly", priority: 0.3 },
     { url: `${SITE_URL}/privacy/`, changeFrequency: "yearly", priority: 0.1 },
   ];

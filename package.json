@@ -7,7 +7,8 @@
     "build": "next build",
     "preview": "python3 -m http.server 4173 --directory out",
     "data": "python3 scripts/build_csv.py",
-    "libraries": "python3 scripts/libraries.py"
+    "libraries": "python3 scripts/libraries.py",
+    "shapeup": "python3 scripts/shapeup.py"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
