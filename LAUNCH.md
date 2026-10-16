@@ -168,13 +168,7 @@ Use these short links when sharing. Vercel's free analytics doesn't show UTM dat
 
 Coordinates: NYPL and QPL give them; Brooklyn addresses are geocoded with NYC GeoSearch (`data/library_geocode_cache.json`). Subway lines: BPL and QPL list them; for NYPL they're the lines at MTA stations within ~0.45 mi.
 
-**Update the site with today's library data** (about 4 minutes):
-```bash
-cd ~/Desktop/"Claude Code"/nycfreeguide
-npm run libraries
-npm run build
-npx vercel@63 deploy --prod --yes
-```
+**Updating library data** now happens automatically every morning (see "Automatic daily updates" below). To refresh by hand, run the Mac job: `launchctl kickstart gui/$(id -u)/com.nycfreeguide.daily-refresh`.
 
 ### Daily library check (separate email at ~8 AM)
 
@@ -183,7 +177,7 @@ npx vercel@63 deploy --prod --yes
 - branches newly closed or reopened, closure notices that changed, hours changes, new or removed branches,
 - branches closed for today only (NYPL),
 - and, at the bottom, every branch that's closed right now.
-If one library site can't be read (for example Queens' firewall refusing Google's servers), the email says so and keeps yesterday's data for that system; the other two are still checked. It never changes the website: run the 3 commands above to publish.
+If one library site can't be read (for example Queens' firewall refusing Google's servers), the email says so and keeps yesterday's data for that system; the other two are still checked. It never changes the website itself; the automatic daily updates below do that.
 
 **Install (3 minutes, once)**
 1. Open the museums Google Sheet → **Extensions → Apps Script**.
@@ -193,12 +187,23 @@ If one library site can't be read (for example Queens' firewall refusing Google'
 
 To test any time: choose **libraryDailyCheck** → **Run**. To stop: **Triggers** (clock icon) → delete the `libraryDailyCheck` trigger.
 
-## Daily Shape Up NYC refresh (added Oct 16)
+## Automatic daily updates (updated Oct 16)
 
-Every morning at 6:15 AM the Mac runs `scripts/daily_refresh.sh` (launchd job `~/Library/LaunchAgents/com.nycfreeguide.daily-refresh.plist`). It re-scrapes the classes, and only if they changed it commits `data/shapeup.json` and deploys to production from a clean copy of the last commit (unfinished edits in the folder never go live). If the Mac is asleep at 6:15 it runs when the Mac wakes. If the scrape looks wrong (fewer than 200 classes) or the deploy fails, nothing changes on the site and you get a Mac notification.
+The code is on GitHub (private): https://github.com/TewanPothibutt/NYCFreeGuide. Vercel is connected to it, so **every change uploaded to GitHub publishes the site in about a minute**. Two jobs keep the data fresh:
 
+| When | Where | What |
+|---|---|---|
+| 6:15 AM | Your Mac (`scripts/daily_refresh.sh`, launchd job `com.nycfreeguide.daily-refresh`) | Shape Up NYC classes and all libraries, **including Brooklyn**. nycgovparks.org and bklynlibrary.org block data-center servers but work from home internet. Runs when the Mac wakes if it was asleep at 6:15; skipped if the Mac is off. |
+| 6:30 AM | GitHub (`.github/workflows/refresh-libraries.yml`) | NYPL and Queens libraries, even when the Mac is off. Brooklyn keeps the Mac's last good data. Run it by hand: GitHub → Actions → Daily library refresh → Run workflow. |
+
+Each job uploads only data files, and only when something changed. If a site can't be read, that part keeps its last good data. The Mac job works in its own copy of the project, `~/nycfreeguide-bot`, so edits in the Desktop folder are never touched or published. Problems show up as a Mac notification.
+
+Mac job:
 - Log: `~/Library/Logs/nycfreeguide-refresh.log`
 - Run it now: `launchctl kickstart gui/$(id -u)/com.nycfreeguide.daily-refresh`
-- Turn off: `launchctl bootout gui/$(id -u)/com.nycfreeguide.daily-refresh` (to stop it for good, also delete the .plist file above)
+- Turn off: `launchctl bootout gui/$(id -u)/com.nycfreeguide.daily-refresh` (to stop it for good, also delete `~/Library/LaunchAgents/com.nycfreeguide.daily-refresh.plist`)
 - Turn back on: `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.nycfreeguide.daily-refresh.plist`
-- It needs `/bin/bash` in System Settings → Privacy & Security → Full Disk Access (macOS blocks background jobs from the Desktop folder otherwise). If you turn the job off for good, you can remove that too.
+- It no longer reads the Desktop folder, so `/bin/bash` doesn't need Full Disk Access anymore (System Settings → Privacy & Security → Full Disk Access). Removing it is safer.
+- GitHub sign-in for the Mac is stored in `~/Library/Application Support/gh` (this Mac's `~/.config` folder belongs to root).
+
+Publishing your own edits now: upload them to GitHub (`git push`), not `vercel deploy`. Deploying straight from the Mac would skip GitHub's latest data.

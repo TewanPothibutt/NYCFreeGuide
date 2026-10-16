@@ -1,66 +1,102 @@
 #!/bin/bash
-# Daily Shape Up NYC refresh: scrape -> commit data/shapeup.json -> deploy to production.
-# Run by the launchd job ~/Library/LaunchAgents/com.nycfreeguide.daily-refresh.plist (every morning).
-# Run by hand:   bash scripts/daily_refresh.sh
-# Turn off:      launchctl bootout gui/$(id -u)/com.nycfreeguide.daily-refresh
+# Mac daily refresh: Shape Up NYC classes + all public libraries -> commit -> push to GitHub -> Vercel publishes.
+# Run by the launchd job ~/Library/LaunchAgents/com.nycfreeguide.daily-refresh.plist (every morning, 6:15 AM).
 #
-# It deploys only the last commit plus the fresh class list (from a clean temp copy), so half-finished
-# edits in this folder never go live. If the class list did not change, nothing is deployed.
-# Log: ~/Library/Logs/nycfreeguide-refresh.log
+# Why the Mac: nycgovparks.org (Shape Up) and bklynlibrary.org (Brooklyn libraries) block data-center servers
+# such as GitHub's, but they work from home internet. NYPL and Queens are also refreshed by GitHub at 6:30 AM.
+#
+# It works in its own copy of the GitHub repository, ~/nycfreeguide-bot (reset to GitHub's latest each run),
+# so edits in the Desktop folder are never touched or published. macOS also blocks background jobs from
+# reading the Desktop, which is another reason for the separate copy.
+#
+# Run by hand:   launchctl kickstart gui/$(id -u)/com.nycfreeguide.daily-refresh
+# Turn off:      launchctl bootout gui/$(id -u)/com.nycfreeguide.daily-refresh
+# Log:           ~/Library/Logs/nycfreeguide-refresh.log
 
-export PATH="/opt/homebrew/bin:/opt/anaconda3/bin:/usr/local/bin:/usr/bin:/bin"
-set -euo pipefail
+# Everything runs inside main(): bash reads the whole function before starting, so updating this file
+# (which happens when the copy is reset to GitHub's latest) can't break a run in progress.
+main() {
+  export PATH="/opt/homebrew/bin:/opt/anaconda3/bin:/usr/local/bin:/usr/bin:/bin"
+  export GH_CONFIG_DIR="$HOME/Library/Application Support/gh" # GitHub sign-in (~/.config is not writable on this Mac)
+  set -uo pipefail
 
-ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-DATA="data/shapeup.json"
-LOCK="/tmp/nycfreeguide-refresh.lock"
-MIN_CLASSES=200   # fewer than this means the scrape went wrong; keep the live data
+  local REPO="https://github.com/TewanPothibutt/NYCFreeGuide.git"
+  local BOT="$HOME/nycfreeguide-bot"
+  local LOCK="/tmp/nycfreeguide-refresh.lock"
+  local MIN_CLASSES=200 # fewer than this means the Shape Up scrape went wrong; keep the live data
+  local problems=() summary=()
+  git_() { git -c credential.helper= -c "credential.helper=!gh auth git-credential" "$@"; }
 
-fail() {
-  echo "FAILED: $*"
-  osascript -e "display notification \"$*\" with title \"NYCFreeGuide daily refresh failed\"" >/dev/null 2>&1 || true
-  exit 1
-}
+  notify() { osascript -e "display notification \"$1\" with title \"NYCFreeGuide daily refresh\"" >/dev/null 2>&1 || true; }
+  fail() { echo "FAILED: $*"; notify "Failed: $*"; exit 1; }
 
-mkdir "$LOCK" 2>/dev/null || { echo "Another refresh is running; skipping."; exit 0; }
-WORK=""
-trap 'rm -rf "$LOCK" ${WORK:+"$WORK"}' EXIT
+  mkdir "$LOCK" 2>/dev/null || { echo "Another refresh is running; skipping."; exit 0; }
+  trap 'rm -rf "$LOCK"' EXIT
+  echo "=== $(date '+%Y-%m-%d %H:%M:%S') daily refresh ==="
 
-cd "$ROOT"
-echo "=== $(date '+%Y-%m-%d %H:%M:%S') daily refresh ==="
+  # Wait up to 10 minutes for the network (the Mac may have just woken up).
+  local i
+  for i in $(seq 1 20); do
+    curl -s -o /dev/null --max-time 15 https://github.com && break
+    [ "$i" = 20 ] && fail "no internet"
+    sleep 30
+  done
 
-# Wait up to 10 minutes for the network (the Mac may have just woken up).
-for i in $(seq 1 20); do
-  curl -s -o /dev/null --max-time 15 https://www.nycgovparks.org >/dev/null && break
-  [ "$i" = 20 ] && fail "no internet"
-  sleep 30
-done
+  # Fresh copy of GitHub's latest.
+  if [ ! -d "$BOT/.git" ]; then git_ clone -q "$REPO" "$BOT" || fail "couldn't download from GitHub"; fi
+  cd "$BOT" || fail "missing $BOT"
+  git_ fetch -q origin main || fail "couldn't reach GitHub"
+  git reset -q --hard origin/main
+  git config user.name "nycfreeguide-mac"
+  git config user.email "tewan.p1@gmail.com"
 
-python3 scripts/shapeup.py || { git checkout -- "$DATA"; fail "scraper error"; }
-
-COUNT=$(python3 -c "import json;print(len(json.load(open('$DATA'))['classes']))")
-[ "$COUNT" -ge "$MIN_CLASSES" ] || { git checkout -- "$DATA"; fail "only $COUNT classes scraped"; }
-
-CHANGED=$(python3 - "$DATA" <<'EOF'
+  # 1) Shape Up NYC classes (commit only when the classes themselves changed)
+  local DATA="data/shapeup.json"
+  if python3 scripts/shapeup.py; then
+    local COUNT
+    COUNT=$(python3 -c "import json;print(len(json.load(open('$DATA'))['classes']))")
+    if [ "$COUNT" -lt "$MIN_CLASSES" ]; then
+      git checkout -q -- "$DATA"; problems+=("Shape Up: only $COUNT classes scraped")
+    elif python3 - "$DATA" <<'EOF'
 import json, subprocess, sys
 new = json.load(open(sys.argv[1]))["classes"]
 old = json.loads(subprocess.run(["git", "show", "HEAD:" + sys.argv[1]], capture_output=True, text=True).stdout or "{}").get("classes")
-print("yes" if new != old else "no")
+sys.exit(0 if new == old else 1)
 EOF
-)
-if [ "$CHANGED" = "no" ]; then
-  git checkout -- "$DATA"
-  echo "No class changes ($COUNT classes). Nothing to deploy."
-  exit 0
-fi
+    then
+      git checkout -q -- "$DATA"; echo "Shape Up: no class changes ($COUNT classes)."
+    else
+      git add "$DATA"; summary+=("$COUNT Shape Up classes")
+    fi
+  else
+    git checkout -q -- "$DATA"; problems+=("Shape Up scraper error")
+  fi
 
-git commit -q --no-verify -m "Daily Shape Up NYC refresh: $COUNT classes" -- "$DATA"
-echo "Committed $COUNT classes."
+  # 2) Libraries (the script keeps a system's last good data if its site can't be read)
+  if python3 scripts/libraries.py; then
+    git add data/libraries.json data/library_geocode_cache.json
+    git diff --cached --quiet -- data/libraries.json || summary+=("libraries")
+  else
+    git checkout -q -- data/libraries.json data/library_geocode_cache.json; problems+=("libraries script error")
+  fi
 
-# Deploy from a clean copy of the last commit so uncommitted work in this folder is never published.
-WORK="$(mktemp -d /tmp/nycfreeguide-deploy.XXXXXX)"
-git archive HEAD | tar -x -C "$WORK"
-cp -R .vercel "$WORK/.vercel"
-cd "$WORK"
-npx --yes vercel@63 deploy --prod --yes || fail "Vercel deploy error"
-echo "Deployed. $(date '+%H:%M:%S')"
+  if git diff --cached --quiet; then
+    echo "Nothing changed. Nothing to publish."
+  else
+    git commit -q --no-verify -m "Mac daily refresh $(date +%F): ${summary[*]}"
+    # GitHub's own 6:30 job may have pushed in the meantime: rebase on it and try again.
+    for i in 1 2 3; do
+      git_ push -q origin HEAD:main && { echo "Pushed: ${summary[*]}. Vercel publishes in about a minute."; break; }
+      [ "$i" = 3 ] && fail "couldn't upload to GitHub"
+      sleep 20; git_ pull -q --rebase origin main || fail "couldn't merge with GitHub's latest"
+    done
+  fi
+
+  if [ ${#problems[@]} -gt 0 ]; then
+    echo "Problems: ${problems[*]}"
+    notify "${problems[*]}"
+  fi
+  echo "Done $(date '+%H:%M:%S')"
+}
+main "$@"
+exit
