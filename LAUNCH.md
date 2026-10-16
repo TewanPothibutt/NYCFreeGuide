@@ -192,3 +192,13 @@ If one library site can't be read (for example Queens' firewall refusing Google'
 4. You'll get "NYCFreeGuide: daily library check is on" with today's closed branches. From tomorrow you get the library email every morning after the DCLA email.
 
 To test any time: choose **libraryDailyCheck** → **Run**. To stop: **Triggers** (clock icon) → delete the `libraryDailyCheck` trigger.
+
+## Daily Shape Up NYC refresh (added Oct 16)
+
+Every morning at 6:15 AM the Mac runs `scripts/daily_refresh.sh` (launchd job `~/Library/LaunchAgents/com.nycfreeguide.daily-refresh.plist`). It re-scrapes the classes, and only if they changed it commits `data/shapeup.json` and deploys to production from a clean copy of the last commit (unfinished edits in the folder never go live). If the Mac is asleep at 6:15 it runs when the Mac wakes. If the scrape looks wrong (fewer than 200 classes) or the deploy fails, nothing changes on the site and you get a Mac notification.
+
+- Log: `~/Library/Logs/nycfreeguide-refresh.log`
+- Run it now: `launchctl kickstart gui/$(id -u)/com.nycfreeguide.daily-refresh`
+- Turn off: `launchctl bootout gui/$(id -u)/com.nycfreeguide.daily-refresh` (to stop it for good, also delete the .plist file above)
+- Turn back on: `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.nycfreeguide.daily-refresh.plist`
+- It needs `/bin/bash` in System Settings → Privacy & Security → Full Disk Access (macOS blocks background jobs from the Desktop folder otherwise). If you turn the job off for good, you can remove that too.
