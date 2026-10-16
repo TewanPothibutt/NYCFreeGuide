@@ -31,7 +31,7 @@ main() {
   fail() { echo "FAILED: $*"; notify "Failed: $*"; exit 1; }
 
   mkdir "$LOCK" 2>/dev/null || { echo "Another refresh is running; skipping."; exit 0; }
-  trap 'rm -rf "$LOCK"' EXIT
+  trap "rm -rf '$LOCK'" EXIT # expand now: LOCK is local and gone when the EXIT trap runs
   echo "=== $(date '+%Y-%m-%d %H:%M:%S') daily refresh ==="
 
   # Wait up to 10 minutes for the network (the Mac may have just woken up).
