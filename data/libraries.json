@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-10-16T09:50",
+ "generatedAt": "2026-10-16T14:13",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -138,7 +138,9 @@
  "systemAlerts": {
   "QPL": ""
  },
- "staleSystems": [],
+ "staleSystems": [
+  "BPL"
+ ],
  "libraries": [
   {
    "system": "NYPL",
