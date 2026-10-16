@@ -31,7 +31,7 @@ echo "=== $(date '+%Y-%m-%d %H:%M:%S') daily refresh ==="
 
 # Wait up to 10 minutes for the network (the Mac may have just woken up).
 for i in $(seq 1 20); do
-  curl -sfI --max-time 15 https://www.nycgovparks.org >/dev/null && break
+  curl -s -o /dev/null --max-time 15 https://www.nycgovparks.org >/dev/null && break
   [ "$i" = 20 ] && fail "no internet"
   sleep 30
 done
