@@ -176,11 +176,11 @@ def nypl():
             continue
         addr = a["field_as_address"] or {}
         week = {}
-        for r in (a.get("location_hours") or {}).get("regular_hours", []):
+        for r in (a.get("location_hours") or {}).get("regular_hours") or []:
             week[r["day"]] = [(to24(h["start"]), to24(h["end"])) for h in r.get("hours_data", [])]
         # Date-specific changes this week (e.g. holidays) that differ from regular hours.
         closures, notices = [], []
-        for u in (a.get("location_hours") or {}).get("upcoming_hours", []):
+        for u in (a.get("location_hours") or {}).get("upcoming_hours") or []:
             reg = week.get(u["day"]) or []
             if u.get("hours", "").lower() == "closed" and reg:
                 m, dday = map(int, u["date"].split("/"))
@@ -459,21 +459,53 @@ def fix_qpl_holiday_week(q, bpl_holidays, qpl_alert):
 
 
 # ---------------------------------------------------------------- main
+def attempt(label, fn, prev_count):
+    """Run one library system's scrape. A failure (site down, firewall, layout change) returns None."""
+    try:
+        result = fn()
+        n = len(result[0]) if isinstance(result, tuple) else len(result)
+        if prev_count and n < prev_count * 0.8:
+            raise RuntimeError(f"only {n} branches found (last run had {prev_count})")
+        return result
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::{label}: {e}. Keeping the last good {label} data.")
+        return None
+
+
 def main():
-    load_stations()
+    prev = json.load(open(OUT)) if os.path.exists(OUT) else {"libraries": [], "holidays": {}, "systemAlerts": {}}
+    prev_rows = {r["id"]: r for r in prev["libraries"]}
+    count = lambda sys_: sum(1 for r in prev["libraries"] if r["system"] == sys_)
+    try:
+        load_stations()
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::MTA stations: {e}. Reusing last run's subway lines.")
+    kept, stale = [], []
+
     print("NYPL…")
-    rows = nypl()
+    rows = attempt("NYPL", nypl, count("NYPL"))
+    if rows is None:
+        rows, stale = [], stale + ["NYPL"]
     print(f"  {len(rows)} NYPL locations")
     print("BPL…")
-    b, bpl_holidays = bpl()
+    res = attempt("BPL", bpl, count("BPL"))
+    b, bpl_holidays = res if res else ([], prev["holidays"].get("BPL", []))
+    if res is None:
+        stale.append("BPL")
     print(f"  {len(b)} BPL locations, {len(bpl_holidays)} holiday dates")
     print("QPL…")
-    q, qpl_alert = qpl()
+    res = attempt("QPL", qpl, count("QPL"))
+    q, qpl_alert = res if res else ([], prev["systemAlerts"].get("QPL", ""))
+    if res is None:
+        stale.append("QPL")
     print(f"  {len(q)} QPL locations")
+    if len(stale) == 3:
+        sys.exit("No library website could be read; data/libraries.json was not changed.")
     fix_qpl_holiday_week(q, bpl_holidays, qpl_alert)
     rows += b + q
+    kept = [r for r in prev["libraries"] if r["system"] in stale]
 
-    seen = set()
+    seen = {r["slug"] for r in kept}
     for r in rows:
         if r["lat"] is None:
             ll = geocode(r["address"])
@@ -486,7 +518,9 @@ def main():
         if not r["neighborhood"]:
             r["neighborhood"] = neighborhood(r["lat"], r["lng"])
         if not r["subwayLines"]:
-            r["subwayLines"] = lines_near(r["lat"], r["lng"])
+            r["subwayLines"] = lines_near(r["lat"], r["lng"]) if stations else []
+        if not r["subwayLines"] and r.get("system") and f"{r['system']}-{r['sourceSlug']}" in prev_rows:
+            r["subwayLines"] = prev_rows[f"{r['system']}-{r['sourceSlug']}"].get("subwayLines", [])
         slug = slugify(r["name"])
         if slug in seen:
             slug = f"{slug}-{slugify(r['borough'])}"
@@ -500,7 +534,7 @@ def main():
         r["lastChecked"] = TODAY.isoformat()
         r.pop("group", None)
 
-    rows = [r for r in rows if r["lat"] is not None]
+    rows = [r for r in rows if r["lat"] is not None] + kept
     rows.sort(key=lambda r: (r["name"].lower()))
     data = {
         "generatedAt": dt.datetime.now().isoformat(timespec="minutes"),
@@ -511,11 +545,13 @@ def main():
         },
         "holidays": {"BPL": bpl_holidays},
         "systemAlerts": {"QPL": qpl_alert},
+        "staleSystems": stale,
         "libraries": rows,
     }
     json.dump(data, open(OUT, "w"), indent=1, ensure_ascii=False)
     closed = [r for r in rows if r["status"] == "closed"]
-    print(f"Wrote {len(rows)} libraries to data/libraries.json ({len(closed)} temporarily closed)")
+    print(f"Wrote {len(rows)} libraries to data/libraries.json ({len(closed)} temporarily closed)"
+          + (f"; kept last good data for {', '.join(stale)}" if stale else ""))
 
 
 if __name__ == "__main__":

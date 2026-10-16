@@ -1,0 +1,31 @@
+# Daily auto-refresh: re-reads every NYC library branch (NYPL, BPL, QPL) and commits data/libraries.json
+# when anything changed. Vercel is connected to this repository, so each commit publishes the site
+# (which also re-reads the museums Google Sheet when SHEET_CSV_URL is set on Vercel).
+# If one library website can't be read, the script keeps that system's last good data and the run shows a warning.
+name: Daily library refresh
+on:
+  schedule:
+    - cron: "30 10 * * *" # 6:30 AM New York (EDT) / 5:30 AM (EST)
+  workflow_dispatch: # "Run workflow" button on GitHub's Actions tab
+permissions:
+  contents: write
+concurrency: refresh-libraries
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read all library websites
+        run: python3 scripts/libraries.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "nycfreeguide-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/libraries.json data/library_geocode_cache.json
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -m "Daily library refresh $(TZ=America/New_York date +%F)"
+          git push
