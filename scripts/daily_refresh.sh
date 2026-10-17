@@ -24,7 +24,7 @@ main() {
   local BOT="$HOME/nycfreeguide-bot"
   local LOCK="/tmp/nycfreeguide-refresh.lock"
   local MIN_CLASSES=200 # fewer than this means the Shape Up scrape went wrong; keep the live data
-  local problems=() summary=()
+  local problems=() summary=() COUNT_SHAPEUP=""
   git_() { git -c credential.helper= -c "credential.helper=!gh auth git-credential" "$@"; }
 
   notify() { osascript -e "display notification \"$1\" with title \"NYCFreeGuide daily refresh\"" >/dev/null 2>&1 || true; }
@@ -55,6 +55,7 @@ main() {
   if python3 scripts/shapeup.py; then
     local COUNT
     COUNT=$(python3 -c "import json;print(len(json.load(open('$DATA'))['classes']))")
+    COUNT_SHAPEUP="$COUNT"
     if [ "$COUNT" -lt "$MIN_CLASSES" ]; then
       git checkout -q -- "$DATA"; problems+=("Shape Up: only $COUNT classes scraped")
     elif python3 - "$DATA" <<'EOF'
@@ -73,12 +74,16 @@ EOF
   fi
 
   # 2) Libraries (the script keeps a system's last good data if its site can't be read)
-  if python3 scripts/libraries.py; then
+  if REFRESH_SOURCE=mac python3 scripts/libraries.py; then
     git add data/libraries.json data/library_geocode_cache.json
     git diff --cached --quiet -- data/libraries.json || summary+=("libraries")
   else
     git checkout -q -- data/libraries.json data/library_geocode_cache.json; problems+=("libraries script error")
   fi
+
+  # 3) Run record for the daily email (data/mac-run.json): proves the Mac ran today, and what went wrong if anything.
+  printf '%s\n' "${problems[@]+"${problems[@]}"}" | python3 scripts/mac_run_record.py "$COUNT_SHAPEUP"
+  git add data/mac-run.json
 
   if git diff --cached --quiet; then
     echo "Nothing changed. Nothing to publish."

@@ -206,4 +206,15 @@ Mac job:
 - It no longer reads the Desktop folder, so `/bin/bash` doesn't need Full Disk Access anymore (System Settings → Privacy & Security → Full Disk Access). Removing it is safer.
 - GitHub sign-in for the Mac is stored in `~/Library/Application Support/gh` (this Mac's `~/.config` folder belongs to root).
 
+### Daily "auto refresh" email (~9 AM)
+
+`apps-script/refresh-report.gs` emails you every morning: "NYCFreeGuide auto refresh: ✓ all good" or "⚠ N problems". It reads the site's public status file, https://nycfreeguide.com/refresh-status.json, which is rebuilt at every publish from what the two jobs recorded. It shows:
+- when NYPL, Brooklyn and Queens libraries were last read and by which job, when the Mac job last ran, the Shape Up class count, and when the site was last published (anything older than 26 hours is flagged ⚠, e.g. "the Mac was off all day")
+- library changes in the last day (closed, reopened, hours changes, new or removed branches), with links
+- the libraries closed right now
+It replaces the library check email (`library-monitor.gs`), which read the library sites from Google's servers; Brooklyn blocks those.
+
+**Install (3 minutes, once):** open the museums Google Sheet → **Extensions → Apps Script** → next to **Files** click **+ → Script**, name it `refresh-report`, paste the whole contents of `apps-script/refresh-report.gs`, **Save**. Choose **refreshReportSetup** → **Run** → allow the permissions. You get today's report right away, then one every morning. (If you had installed `library-monitor`, setup also turns off its daily trigger; you can delete that file.)
+To test any time: run **refreshReport**. To stop: **Triggers** (clock icon) → delete the `refreshReport` trigger.
+
 Publishing your own edits now: upload them to GitHub (`git push`), not `vercel deploy`. Deploying straight from the Mac would skip GitHub's latest data.

@@ -459,6 +459,36 @@ def fix_qpl_holiday_week(q, bpl_holidays, qpl_alert):
 
 
 # ---------------------------------------------------------------- main
+def describe_changes(old_rows, new_rows, stale, now, source):
+    """Plain-English list of what changed since the last run (stale systems are skipped: their rows are kept as-is)."""
+    old = {r["id"]: r for r in old_rows}
+    new = {r["id"]: r for r in new_rows}
+    out = []
+    def add(r, text):
+        out.append({"at": now, "by": source, "system": r["system"], "name": r["name"], "slug": r["slug"], "text": text})
+    for i, r in new.items():
+        o = old.get(i)
+        if r["system"] in stale:
+            continue
+        if not o:
+            add(r, "New branch on the library's website")
+        elif o["status"] != r["status"]:
+            add(r, f"Now temporarily closed: {r['statusNote'][:160]}" if r["status"] == "closed" else "Reopened")
+        elif r["status"] == "closed" and o["statusNote"] != r["statusNote"]:
+            add(r, f"Closure notice changed: {r['statusNote'][:160]}")
+        elif r["status"] == "open" and o["hours"] != r["hours"] and not r.get("unconfirmedDays"):
+            before = dict(seg.split(" ", 1) for seg in o["hours"].split("; "))
+            after = dict(seg.split(" ", 1) for seg in r["hours"].split("; "))
+            diff = [f"{d} {before.get(d)} -> {after[d]}" for d in after if before.get(d) != after[d]]
+            add(r, "Hours changed: " + "; ".join(diff))
+        elif o.get("closedUntil") != r.get("closedUntil") and r.get("closedUntil"):
+            add(r, f"Reopening date: {r['closedUntil']}")
+    for i, o in old.items():
+        if i not in new and o["system"] not in stale:
+            add(o, "No longer listed on the library's website")
+    return out
+
+
 def attempt(label, fn, prev_count):
     """Run one library system's scrape. A failure (site down, firewall, layout change) returns None."""
     try:
@@ -548,6 +578,18 @@ def main():
         "staleSystems": stale,
         "libraries": rows,
     }
+    # For the daily email: when each system was last read successfully, by which job, and what changed.
+    now = dt.datetime.now().astimezone().isoformat(timespec="minutes")
+    source = os.environ.get("REFRESH_SOURCE", "manual")
+    checked = dict(prev.get("systemsChecked") or {})
+    for sys_ in ("NYPL", "BPL", "QPL"):
+        if sys_ not in stale:
+            checked[sys_] = {"at": now, "by": source}
+        else:
+            checked.setdefault(sys_, {"at": prev.get("generatedAt", ""), "by": "earlier run"})
+    data["systemsChecked"] = checked
+    data["lastRun"] = {"at": now, "by": source, "stale": stale}
+    data["changeLog"] = (describe_changes(prev["libraries"], rows, stale, now, source) + (prev.get("changeLog") or []))[:200]
     json.dump(data, open(OUT, "w"), indent=1, ensure_ascii=False)
     closed = [r for r in rows if r["status"] == "closed"]
     print(f"Wrote {len(rows)} libraries to data/libraries.json ({len(closed)} temporarily closed)"

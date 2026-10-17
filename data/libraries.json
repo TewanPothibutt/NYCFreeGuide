@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-10-17T13:54",
+ "generatedAt": "2026-10-17T12:13",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -138,9 +138,7 @@
  "systemAlerts": {
   "QPL": ""
  },
- "staleSystems": [
-  "BPL"
- ],
+ "staleSystems": [],
  "libraries": [
   {
    "system": "NYPL",
@@ -7954,5 +7952,25 @@
    "id": "NYPL-yorkville",
    "lastChecked": "2026-10-17"
   }
- ]
+ ],
+ "systemsChecked": {
+  "NYPL": {
+   "at": "2026-10-17T12:13-04:00",
+   "by": "manual"
+  },
+  "BPL": {
+   "at": "2026-10-17T12:13-04:00",
+   "by": "manual"
+  },
+  "QPL": {
+   "at": "2026-10-17T12:13-04:00",
+   "by": "manual"
+  }
+ },
+ "lastRun": {
+  "at": "2026-10-17T12:13-04:00",
+  "by": "manual",
+  "stale": []
+ },
+ "changeLog": []
 }
