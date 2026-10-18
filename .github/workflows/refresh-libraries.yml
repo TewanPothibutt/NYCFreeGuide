@@ -5,7 +5,11 @@
 name: Daily library refresh
 on:
   schedule:
-    - cron: "30 10 * * *" # 6:30 AM New York (EDT) / 5:30 AM (EST)
+    # 8:00 AM New York all year. GitHub schedules use UTC, which doesn't change for daylight saving,
+    # so there are two times and the "Is it 8 AM in New York?" step skips the one that isn't.
+    # GitHub often starts scheduled runs late (sometimes an hour or more).
+    - cron: "0 12 * * *" # 8:00 AM EDT (summer)
+    - cron: "0 13 * * *" # 8:00 AM EST (winter)
   workflow_dispatch: # "Run workflow" button on GitHub's Actions tab
 permissions:
   contents: write
@@ -15,15 +19,31 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - name: Is it 8 AM in New York?
+        id: when
+        run: |
+          offset=$(TZ=America/New_York date +%z)   # -0400 in summer, -0500 in winter
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if { [ "${{ github.event.schedule }}" = "0 12 * * *" ] && [ "$offset" != "-0400" ]; } ||
+               { [ "${{ github.event.schedule }}" = "0 13 * * *" ] && [ "$offset" != "-0500" ]; }; then
+              echo "Not 8 AM in New York for this schedule (offset $offset); skipping."
+              echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
+        if: steps.when.outputs.skip != 'true'
       - uses: actions/setup-python@v5
+        if: steps.when.outputs.skip != 'true'
         with:
           python-version: "3.12"
       - name: Read all library websites
+        if: steps.when.outputs.skip != 'true'
         run: python3 scripts/libraries.py
         env:
           REFRESH_SOURCE: github
       - name: Commit if anything changed
+        if: steps.when.outputs.skip != 'true'
         run: |
           git config user.name "nycfreeguide-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

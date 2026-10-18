@@ -1,9 +1,9 @@
 #!/bin/bash
 # Mac daily refresh: Shape Up NYC classes + all public libraries -> commit -> push to GitHub -> Vercel publishes.
-# Run by the launchd job ~/Library/LaunchAgents/com.nycfreeguide.daily-refresh.plist (every morning, 6:15 AM).
+# Run by the launchd job ~/Library/LaunchAgents/com.nycfreeguide.daily-refresh.plist (every morning, 8:00 AM).
 #
 # Why the Mac: nycgovparks.org (Shape Up) and bklynlibrary.org (Brooklyn libraries) block data-center servers
-# such as GitHub's, but they work from home internet. NYPL and Queens are also refreshed by GitHub at 6:30 AM.
+# such as GitHub's, but they work from home internet. NYPL and Queens are also refreshed by GitHub at 8:00 AM.
 #
 # It works in its own copy of the GitHub repository, ~/nycfreeguide-bot (reset to GitHub's latest each run),
 # so edits in the Desktop folder are never touched or published. macOS also blocks background jobs from
@@ -89,7 +89,7 @@ EOF
     echo "Nothing changed. Nothing to publish."
   else
     git commit -q --no-verify -m "Mac daily refresh $(date +%F): ${summary[*]}"
-    # GitHub's own 6:30 job may have pushed in the meantime: rebase on it and try again.
+    # GitHub's own 8:00 job may have pushed in the meantime: rebase on it and try again.
     for i in 1 2 3; do
       git_ push -q origin HEAD:main && { echo "Pushed: ${summary[*]}. Vercel publishes in about a minute."; break; }
       [ "$i" = 3 ] && fail "couldn't upload to GitHub"

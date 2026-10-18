@@ -193,8 +193,8 @@ The code is on GitHub (private): https://github.com/TewanPothibutt/NYCFreeGuide.
 
 | When | Where | What |
 |---|---|---|
-| 6:15 AM | Your Mac (`scripts/daily_refresh.sh`, launchd job `com.nycfreeguide.daily-refresh`) | Shape Up NYC classes and all libraries, **including Brooklyn**. nycgovparks.org and bklynlibrary.org block data-center servers but work from home internet. Runs when the Mac wakes if it was asleep at 6:15; skipped if the Mac is off. |
-| 6:30 AM | GitHub (`.github/workflows/refresh-libraries.yml`) | NYPL and Queens libraries, even when the Mac is off. Brooklyn keeps the Mac's last good data. Run it by hand: GitHub → Actions → Daily library refresh → Run workflow. |
+| 8:00 AM | Your Mac (`scripts/daily_refresh.sh`, launchd job `com.nycfreeguide.daily-refresh`) | Shape Up NYC classes and all libraries, **including Brooklyn**. nycgovparks.org and bklynlibrary.org block data-center servers but work from home internet. Runs when the Mac wakes if it was asleep at 8:00; skipped if the Mac is off. |
+| 8:00 AM | GitHub (`.github/workflows/refresh-libraries.yml`) | NYPL and Queens libraries, even when the Mac is off. Brooklyn keeps the Mac's last good data. Run it by hand: GitHub → Actions → Daily library refresh → Run workflow. |
 
 Each job uploads only data files, and only when something changed. If a site can't be read, that part keeps its last good data. The Mac job works in its own copy of the project, `~/nycfreeguide-bot`, so edits in the Desktop folder are never touched or published. Problems show up as a Mac notification.
 

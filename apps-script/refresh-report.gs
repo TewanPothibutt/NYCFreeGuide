@@ -4,7 +4,7 @@
  * Every morning at ~9 AM New York time it reads https://nycfreeguide.com/refresh-status.json (published by the
  * site itself after every refresh) and emails you:
  *   - whether each automatic update ran in the last day: libraries (NYPL, Brooklyn, Queens) and Shape Up classes,
- *     which job did it (your Mac at 6:15 AM, GitHub at 6:30 AM) and when the site was last published
+ *     which job did it (your Mac and GitHub, both at 8:00 AM) and when the site was last published
  *   - what changed in the last day (branches closed / reopened, hours changes, new or removed branches)
  *   - any problems, and the list of libraries closed right now
  * It only reads the public site; it doesn't need any passwords or keys.
@@ -79,7 +79,7 @@ function rrEmailHtml_(a, now, fmt) {
     h += `<h3 style="margin:20px 0 6px;color:#4b5160">Closed right now (${a.closed.length} of ${(a.counts.NYPL || 0) + (a.counts.BPL || 0) + (a.counts.QPL || 0)})</h3>`;
     h += `<ul style="color:#4b5160">${a.closed.map((c) => `<li>${rrEsc_(c.name)} (${rrEsc_(RR_SHORT[c.system] || c.system)})${c.note ? ` \u2014 ${rrEsc_(c.note)}` : ""}</li>`).join("")}</ul>`;
   }
-  h += `<p style="color:#8a8f9c;font-size:12px">Your Mac updates Shape Up and all libraries at 6:15 AM (when it's on); GitHub updates NYPL and Queens at 6:30 AM (it sometimes runs a few hours late). Each update republishes the site.<br><a href="${RR.SITE}/libraries/">Libraries</a> \u00b7 <a href="${RR.SITE}/shape-up-nyc/">Shape Up NYC</a> \u00b7 <a href="https://github.com/TewanPothibutt/NYCFreeGuide/actions">GitHub runs</a> \u00b7 <a href="https://vercel.com/tewan-pothibutts-projects/nycfreeguide/deployments">Vercel deployments</a></p></div>`;
+  h += `<p style="color:#8a8f9c;font-size:12px">Your Mac updates Shape Up and all libraries at 8:00 AM (when it's on); GitHub updates NYPL and Queens at 8:00 AM (it sometimes runs a few hours late). Each update republishes the site.<br><a href="${RR.SITE}/libraries/">Libraries</a> \u00b7 <a href="${RR.SITE}/shape-up-nyc/">Shape Up NYC</a> \u00b7 <a href="https://github.com/TewanPothibutt/NYCFreeGuide/actions">GitHub runs</a> \u00b7 <a href="https://vercel.com/tewan-pothibutts-projects/nycfreeguide/deployments">Vercel deployments</a></p></div>`;
   return h;
 }
 
