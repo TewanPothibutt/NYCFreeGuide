@@ -22,6 +22,7 @@ const RR = {
   MAX_AGE_HOURS: 26, // an update older than this counts as "didn't run"
 };
 const RR_NAMES = { NYPL: "NYPL (Manhattan, Bronx, Staten Island)", BPL: "Brooklyn", QPL: "Queens" };
+const RR_SHORT = { NYPL: "NYPL", BPL: "Brooklyn", QPL: "Queens" };
 const RR_BY = { mac: "your Mac", github: "GitHub", manual: "a manual run", "earlier run": "an earlier run" };
 
 /* ------------------------------------------------------------------ */
@@ -60,25 +61,25 @@ function rrAnalyze_(st, now, fmt) {
   rows.push(["Shape Up NYC classes", shape ? `${shape.classes} classes (list last changed ${rrWhen_(shape.generatedAt, now, fmt)})` : "missing", !!shape && shape.classes >= 200]);
   if (!shape || shape.classes < 200) problems.push("The Shape Up class list looks empty or too small.");
   rows.push(["Site last published", rrWhen_(st.publishedAt, now, fmt), rrHoursAgo_(st.publishedAt, now) <= RR.MAX_AGE_HOURS]);
-  if (rrHoursAgo_(st.publishedAt, now) > RR.MAX_AGE_HOURS) problems.push("The site wasn't republished in the last day (check Vercel → Deployments).");
+  if (rrHoursAgo_(st.publishedAt, now) > RR.MAX_AGE_HOURS) problems.push("The site wasn't republished in the last day (check Vercel \u2192 Deployments).");
   const changes = (lib.changeLog || []).filter((c) => rrHoursAgo_(c.at, now) <= 24);
   return { ok: !problems.length, problems, rows, changes, closed: lib.closed || [], counts: lib.counts || {} };
 }
 
 function rrEmailHtml_(a, now, fmt) {
-  const tick = (ok) => (ok ? '<span style="color:#0b6b34">✓</span>' : '<span style="color:#a8430c">⚠</span>');
+  const tick = (ok) => (ok ? '<span style="color:#0b6b34">\u2713</span>' : '<span style="color:#a8430c">\u26a0</span>');
   let h = `<div style="font-family:-apple-system,Segoe UI,Arial,sans-serif;font-size:14px;color:#0f1117;line-height:1.5">`;
-  h += a.ok ? `<p><b>✓ All automatic updates ran.</b></p>` : `<p><b>⚠ ${a.problems.length} problem${a.problems.length === 1 ? "" : "s"}:</b></p><ul>${a.problems.map((p) => `<li>${rrEsc_(p)}</li>`).join("")}</ul>`;
+  h += a.ok ? `<p><b>\u2713 All automatic updates ran.</b></p>` : `<p><b>\u26a0 ${a.problems.length} problem${a.problems.length === 1 ? "" : "s"}:</b></p><ul>${a.problems.map((p) => `<li>${rrEsc_(p)}</li>`).join("")}</ul>`;
   h += `<table style="border-collapse:collapse;font-size:14px">${a.rows.map((r) => `<tr><td style="padding:4px 10px 4px 0">${tick(r[2])} ${rrEsc_(r[0])}</td><td style="padding:4px 0;color:#4b5160">${rrEsc_(r[1])}</td></tr>`).join("")}</table>`;
   h += `<h3 style="margin:20px 0 6px">Library changes in the last day (${a.changes.length})</h3>`;
   h += a.changes.length
-    ? `<ul>${a.changes.map((c) => `<li><a href="${RR.SITE}/libraries/${encodeURIComponent(c.slug)}/"><b>${rrEsc_(c.name)}</b></a> (${rrEsc_(RR_NAMES[c.system] || c.system)}): ${rrEsc_(c.text)}</li>`).join("")}</ul>`
+    ? `<ul>${a.changes.map((c) => `<li><a href="${RR.SITE}/libraries/${encodeURIComponent(c.slug)}/"><b>${rrEsc_(c.name)}</b></a> (${rrEsc_(RR_SHORT[c.system] || c.system)}): ${rrEsc_(c.text)}</li>`).join("")}</ul>`
     : `<p style="color:#4b5160">No changes. Hours and closures are the same as yesterday.</p>`;
   if (a.closed.length) {
     h += `<h3 style="margin:20px 0 6px;color:#4b5160">Closed right now (${a.closed.length} of ${(a.counts.NYPL || 0) + (a.counts.BPL || 0) + (a.counts.QPL || 0)})</h3>`;
-    h += `<ul style="color:#4b5160">${a.closed.map((c) => `<li>${rrEsc_(c.name)} (${rrEsc_(RR_NAMES[c.system] || c.system)})${c.note ? ` — ${rrEsc_(c.note)}` : ""}</li>`).join("")}</ul>`;
+    h += `<ul style="color:#4b5160">${a.closed.map((c) => `<li>${rrEsc_(c.name)} (${rrEsc_(RR_SHORT[c.system] || c.system)})${c.note ? ` \u2014 ${rrEsc_(c.note)}` : ""}</li>`).join("")}</ul>`;
   }
-  h += `<p style="color:#8a8f9c;font-size:12px">Your Mac updates Shape Up and all libraries at 6:15 AM (when it's on); GitHub updates NYPL and Queens at 6:30 AM (it sometimes runs a few hours late). Each update republishes the site.<br><a href="${RR.SITE}/libraries/">Libraries</a> · <a href="${RR.SITE}/shape-up-nyc/">Shape Up NYC</a> · <a href="https://github.com/TewanPothibutt/NYCFreeGuide/actions">GitHub runs</a> · <a href="https://vercel.com/tewan-pothibutts-projects/nycfreeguide/deployments">Vercel deployments</a></p></div>`;
+  h += `<p style="color:#8a8f9c;font-size:12px">Your Mac updates Shape Up and all libraries at 6:15 AM (when it's on); GitHub updates NYPL and Queens at 6:30 AM (it sometimes runs a few hours late). Each update republishes the site.<br><a href="${RR.SITE}/libraries/">Libraries</a> \u00b7 <a href="${RR.SITE}/shape-up-nyc/">Shape Up NYC</a> \u00b7 <a href="https://github.com/TewanPothibutt/NYCFreeGuide/actions">GitHub runs</a> \u00b7 <a href="https://vercel.com/tewan-pothibutts-projects/nycfreeguide/deployments">Vercel deployments</a></p></div>`;
   return h;
 }
 
@@ -106,13 +107,13 @@ function refreshReport() {
     if (res.getResponseCode() !== 200) throw new Error(`HTTP ${res.getResponseCode()}`);
     st = JSON.parse(res.getContentText());
   } catch (e) {
-    rrMail_(`NYCFreeGuide auto refresh: ⚠ couldn't read the site (${day})`,
-      `<p>The daily report couldn't load <a href="${RR.STATUS_URL}">${RR.STATUS_URL}</a>: ${rrEsc_(e.message)}.</p><p>Check that <a href="${RR.SITE}">nycfreeguide.com</a> is up, and Vercel → Deployments.</p>`);
+    rrMail_(`NYCFreeGuide auto refresh: \u26a0 couldn't read the site (${day})`,
+      `<p>The daily report couldn't load <a href="${RR.STATUS_URL}">${RR.STATUS_URL}</a>: ${rrEsc_(e.message)}.</p><p>Check that <a href="${RR.SITE}">nycfreeguide.com</a> is up, and Vercel \u2192 Deployments.</p>`);
     return;
   }
   const a = rrAnalyze_(st, now, fmt);
   const changes = a.changes.length ? `, ${a.changes.length} library change${a.changes.length === 1 ? "" : "s"}` : "";
-  rrMail_(`NYCFreeGuide auto refresh: ${a.ok ? "✓ all good" : `⚠ ${a.problems.length} problem${a.problems.length === 1 ? "" : "s"}`}${changes} (${day})`, rrEmailHtml_(a, now, fmt));
+  rrMail_(`NYCFreeGuide auto refresh: ${a.ok ? "\u2713 all good" : `\u26a0 ${a.problems.length} problem${a.problems.length === 1 ? "" : "s"}`}${changes} (${day})`, rrEmailHtml_(a, now, fmt));
 }
 
 function rrMail_(subject, html) {

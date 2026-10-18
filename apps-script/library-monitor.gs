@@ -35,7 +35,7 @@ const LIB_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Satur
 /* ------------------------------------------------------------------ */
 
 function libDecode_(s) {
-  const named = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", ndash: "–", mdash: "—", hellip: "…", eacute: "é" };
+  const named = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rsquo: "\u2019", lsquo: "\u2018", rdquo: "\u201d", ldquo: "\u201c", ndash: "\u2013", mdash: "\u2014", hellip: "\u2026", eacute: "\u00e9" };
   return String(s || "")
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(parseInt(n, 10)))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
@@ -126,7 +126,7 @@ function parseBplBranch_(html, slug, group) {
   let m;
   while ((m = re.exec(html))) {
     const h = libText_(m[2]);
-    week[m[1]] = !h || /closed/i.test(h) ? [] : h.split(",").map((p) => p.trim().split(/\s*[-–]\s*/).map(libTo24_));
+    week[m[1]] = !h || /closed/i.test(h) ? [] : h.split(",").map((p) => p.trim().split(/\s*[-\u2013]\s*/).map(libTo24_));
   }
   const closed = group === "Under Renovation" || libAllClosed_(week);
   return { id: `BPL-${slug}`, system: "BPL", name: title, url: `${LIB.BPL_BASE}/locations/${slug}`, hours: libHoursString_(week), status: closed ? "closed" : "open", note: closed ? group || "Closed" : group, closedToday: "" };
@@ -240,7 +240,7 @@ function libraryDailyCheck() {
   libLog_("check", `${changes} change(s): +${d.added.length} -${d.removed.length} closed ${d.closed.length} reopened ${d.reopened.length} hours ${d.hours.length} notes ${d.notes.length}. ${r.problems.join(" ")}`);
 
   const sys = { NYPL: "NYPL", BPL: "Brooklyn", QPL: "Queens" };
-  const li = (x, extra) => `<li><a href="${libEsc_(x.url)}"><b>${libEsc_(x.name)}</b></a> (${sys[x.system]})${extra ? ` — ${libEsc_(extra)}` : ""}</li>`;
+  const li = (x, extra) => `<li><a href="${libEsc_(x.url)}"><b>${libEsc_(x.name)}</b></a> (${sys[x.system]})${extra ? ` \u2014 ${libEsc_(extra)}` : ""}</li>`;
   let h = changes
     ? `<p><b>${changes} library change${changes === 1 ? "" : "s"} today.</b> The website isn't changed automatically: run <code>npm run libraries</code> and deploy to publish them.</p>`
     : `<p><b>0 library changes today.</b> All ${merged.length} branches match yesterday.</p>`;
@@ -253,8 +253,8 @@ function libraryDailyCheck() {
   if (sysNotes.length) h += `<h3 style="margin:18px 0 6px">System-wide notices</h3><ul>${sysNotes.join("")}</ul>`;
   if (d.closed.length) h += `<h3 style="margin:18px 0 6px">Newly closed (${d.closed.length})</h3><ul>${d.closed.map((c) => li(c.after, c.after.note)).join("")}</ul>`;
   if (d.reopened.length) h += `<h3 style="margin:18px 0 6px">Reopened (${d.reopened.length})</h3><ul>${d.reopened.map((c) => li(c.after, c.after.hours)).join("")}</ul>`;
-  if (closedToday.length) h += `<h3 style="margin:18px 0 6px">Closed today only (${closedToday.length})</h3><ul>${closedToday.slice(0, 40).map((x) => li(x, x.closedToday)).join("")}${closedToday.length > 40 ? `<li>…and ${closedToday.length - 40} more</li>` : ""}</ul>`;
-  if (d.hours.length) h += `<h3 style="margin:18px 0 6px">Hours changed (${d.hours.length})</h3><ul>${d.hours.map((c) => li(c.after, `${c.before.hours} → ${c.after.hours}`)).join("")}</ul>`;
+  if (closedToday.length) h += `<h3 style="margin:18px 0 6px">Closed today only (${closedToday.length})</h3><ul>${closedToday.slice(0, 40).map((x) => li(x, x.closedToday)).join("")}${closedToday.length > 40 ? `<li>\u2026and ${closedToday.length - 40} more</li>` : ""}</ul>`;
+  if (d.hours.length) h += `<h3 style="margin:18px 0 6px">Hours changed (${d.hours.length})</h3><ul>${d.hours.map((c) => li(c.after, `${c.before.hours} \u2192 ${c.after.hours}`)).join("")}</ul>`;
   if (d.notes.length) h += `<h3 style="margin:18px 0 6px">Closure notice changed (${d.notes.length})</h3><ul>${d.notes.map((c) => li(c.after, c.after.note)).join("")}</ul>`;
   if (d.added.length) h += `<h3 style="margin:18px 0 6px">New branches (${d.added.length})</h3><ul>${d.added.map((x) => li(x, x.status)).join("")}</ul>`;
   if (d.removed.length) h += `<h3 style="margin:18px 0 6px">No longer listed (${d.removed.length})</h3><ul>${d.removed.map((x) => li(x, "")).join("")}</ul>`;
@@ -267,7 +267,7 @@ function closedListHtml_(branches) {
   const closed = branches.filter((b) => b.status === "closed").sort((x, y) => x.name.localeCompare(y.name));
   if (!closed.length) return "";
   const sys = { NYPL: "NYPL", BPL: "Brooklyn", QPL: "Queens" };
-  return `<h3 style="margin:22px 0 6px;color:#555">Closed right now (${closed.length})</h3><ul style="color:#555">${closed.map((x) => `<li>${libEsc_(x.name)} (${sys[x.system]})${x.note ? ` — ${libEsc_(x.note.slice(0, 140))}` : ""}</li>`).join("")}</ul>`;
+  return `<h3 style="margin:22px 0 6px;color:#555">Closed right now (${closed.length})</h3><ul style="color:#555">${closed.map((x) => `<li>${libEsc_(x.name)} (${sys[x.system]})${x.note ? ` \u2014 ${libEsc_(x.note.slice(0, 140))}` : ""}</li>`).join("")}</ul>`;
 }
 
 function libCounts_(branches) {
@@ -326,7 +326,7 @@ const uniq_ = (a) => a.filter((v, i) => a.indexOf(v) === i);
 function libGet_(url) {
   const res = UrlFetchApp.fetch(url, { muteHttpExceptions: true, followRedirects: true });
   const body = res.getContentText();
-  if (res.getResponseCode() !== 200 || /Request Rejected/.test(body.slice(0, 400))) throw new Error(`${url} → HTTP ${res.getResponseCode()}${/Request Rejected/.test(body.slice(0, 400)) ? " (rejected by firewall)" : ""}`);
+  if (res.getResponseCode() !== 200 || /Request Rejected/.test(body.slice(0, 400))) throw new Error(`${url} \u2192 HTTP ${res.getResponseCode()}${/Request Rejected/.test(body.slice(0, 400)) ? " (rejected by firewall)" : ""}`);
   return body;
 }
 
@@ -369,7 +369,7 @@ function libLog_(kind, msg) {
 }
 
 function libWrap_(h) {
-  return `<div style="font-family:-apple-system,Segoe UI,Arial,sans-serif;font-size:14px;color:#0f1117;line-height:1.5">${h}<p><a href="${LIB.SITE}">NYCFreeGuide libraries</a> · <a href="https://www.nypl.org/locations">NYPL</a> · <a href="${LIB.BPL_BASE}/locations/closings">BPL closings</a> · <a href="${LIB.QPL_BASE}/special-alerts">QPL alerts</a></p></div>`;
+  return `<div style="font-family:-apple-system,Segoe UI,Arial,sans-serif;font-size:14px;color:#0f1117;line-height:1.5">${h}<p><a href="${LIB.SITE}">NYCFreeGuide libraries</a> \u00b7 <a href="https://www.nypl.org/locations">NYPL</a> \u00b7 <a href="${LIB.BPL_BASE}/locations/closings">BPL closings</a> \u00b7 <a href="${LIB.QPL_BASE}/special-alerts">QPL alerts</a></p></div>`;
 }
 
 function libMail_(subject, html) {
