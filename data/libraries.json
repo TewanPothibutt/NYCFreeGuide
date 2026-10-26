@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-10-26T08:05",
+ "generatedAt": "2026-10-26T18:37",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -138,7 +138,10 @@
  "systemAlerts": {
   "QPL": ""
  },
- "staleSystems": [],
+ "staleSystems": [
+  "BPL",
+  "QPL"
+ ],
  "libraries": [
   {
    "system": "NYPL",
@@ -793,7 +796,13 @@
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
-   "closures": [],
+   "closures": [
+    {
+     "start": "2026-11-02",
+     "end": "2026-11-16",
+     "note": "Baychester Library will be temporarily closed for branch repairs beginning Monday, November 2. The building is expected to reopen on November 16."
+    }
+   ],
    "notices": [],
    "subwayLines": [],
    "description": "The Baychester branch of The New York Public Library has been serving Co-op City and the surrounding community since it opened on March 13, 1973. The Baychester library’s staff is dedicated to providing information, education, culture, and inspiration to the community of Co-op City We encourage our patrons to pursue life-long learning, the enjoyment of books, CDs, DVDs, online resources, and free ",
@@ -3610,7 +3619,7 @@
    "website": "https://www.nypl.org/locations/hunts-point",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 10:00-18:00; Tue 10:00-18:00; Wed 10:00-18:00; Thu 10:00-18:00; Fri 10:00-18:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon Closed; Tue 10:00-18:00; Wed 10:00-18:00; Thu 10:00-18:00; Fri 10:00-18:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -7966,8 +7975,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-10-26T08:05-04:00",
-   "by": "mac"
+   "at": "2026-10-26T18:37+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-10-26T08:05-04:00",
@@ -7979,11 +7988,22 @@
   }
  },
  "lastRun": {
-  "at": "2026-10-26T08:05-04:00",
-  "by": "mac",
-  "stale": []
+  "at": "2026-10-26T18:37+00:00",
+  "by": "github",
+  "stale": [
+   "BPL",
+   "QPL"
+  ]
  },
  "changeLog": [
+  {
+   "at": "2026-10-26T18:37+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Hunts Point Library",
+   "slug": "hunts-point-library",
+   "text": "Hours changed: Mon 10:00-18:00 -> Closed"
+  },
   {
    "at": "2026-10-26T08:05-04:00",
    "by": "mac",
