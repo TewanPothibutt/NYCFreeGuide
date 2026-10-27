@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-10-27T08:05",
+ "generatedAt": "2026-10-27T17:52",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -138,7 +138,10 @@
  "systemAlerts": {
   "QPL": ""
  },
- "staleSystems": [],
+ "staleSystems": [
+  "BPL",
+  "QPL"
+ ],
  "libraries": [
   {
    "system": "NYPL",
@@ -802,7 +805,7 @@
     {
      "start": "2026-11-02",
      "end": "2026-11-16",
-     "note": "Baychester Library will be temporarily closed for branch repairs beginning Monday, November 2. The building is expected to reopen on November 16."
+     "note": "Please note that Baychester Library will be temporarily closed for branch repairs beginning Monday, November 2. The building is expected to reopen on November 16."
     }
    ],
    "notices": [],
@@ -7969,8 +7972,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-10-27T08:05-04:00",
-   "by": "mac"
+   "at": "2026-10-27T17:52+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-10-27T08:05-04:00",
@@ -7982,9 +7985,12 @@
   }
  },
  "lastRun": {
-  "at": "2026-10-27T08:05-04:00",
-  "by": "mac",
-  "stale": []
+  "at": "2026-10-27T17:52+00:00",
+  "by": "github",
+  "stale": [
+   "BPL",
+   "QPL"
+  ]
  },
  "changeLog": [
   {
