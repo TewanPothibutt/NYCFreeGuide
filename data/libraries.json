@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-10-30T08:03",
+ "generatedAt": "2026-10-30T17:55",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -139,6 +139,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -3159,8 +3160,8 @@
    "accessibility": "Partially accessible",
    "hours": "Mon 11:00-18:00; Tue 11:00-18:00; Wed 11:00-18:00; Thu 11:00-18:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "closed",
-   "statusNote": "Please note that Hamilton Fish Park Library is temporarily closed for branch improvements.",
-   "closedUntil": "",
+   "statusNote": "Hamilton Fish Park Library will reopen on Friday, November 6, following the completion of our building renovations.",
+   "closedUntil": "2026-11-06",
    "closures": [],
    "notices": [],
    "subwayLines": [],
@@ -7976,8 +7977,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-10-30T08:03-04:00",
-   "by": "mac"
+   "at": "2026-10-30T17:55+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-10-30T08:03-04:00",
@@ -7989,13 +7990,22 @@
   }
  },
  "lastRun": {
-  "at": "2026-10-30T08:03-04:00",
-  "by": "mac",
+  "at": "2026-10-30T17:55+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
  "changeLog": [
+  {
+   "at": "2026-10-30T17:55+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Hamilton Fish Park Library",
+   "slug": "hamilton-fish-park-library",
+   "text": "Closure notice changed: Hamilton Fish Park Library will reopen on Friday, November 6, following the completion of our building renovations."
+  },
   {
    "at": "2026-10-27T08:05-04:00",
    "by": "mac",
