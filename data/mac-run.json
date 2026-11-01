@@ -1,5 +1,7 @@
 {
- "at": "2026-10-31T08:03-04:00",
- "shapeUpClasses": 1642,
- "problems": []
+ "at": "2026-11-01T09:56-05:00",
+ "shapeUpClasses": 100,
+ "problems": [
+  "Shape Up: only 100 classes scraped"
+ ]
 }
