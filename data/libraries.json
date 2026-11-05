@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-05T08:03",
+ "generatedAt": "2026-11-05T20:23",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -139,6 +139,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -3302,7 +3303,7 @@
    "website": "https://www.nypl.org/locations/hamilton-fish-park",
    "type": "Branch library",
    "accessibility": "Partially accessible",
-   "hours": "Mon 11:00-18:00; Tue 11:00-18:00; Wed 11:00-18:00; Thu 11:00-18:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 11:00-19:00; Tue 11:00-18:00; Wed 11:00-19:00; Thu 11:00-18:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "closed",
    "statusNote": "Hamilton Fish Park Library will reopen on Friday, November 6, following the completion of our building renovations.",
    "closedUntil": "2026-11-06",
@@ -8482,8 +8483,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-11-05T08:03-05:00",
-   "by": "mac"
+   "at": "2026-11-05T20:23+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-11-05T08:03-05:00",
@@ -8495,9 +8496,10 @@
   }
  },
  "lastRun": {
-  "at": "2026-11-05T08:03-05:00",
-  "by": "mac",
+  "at": "2026-11-05T20:23+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
