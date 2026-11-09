@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-09T08:02",
+ "generatedAt": "2026-11-09T22:46",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -139,6 +139,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -465,7 +466,7 @@
    "website": "https://www.nypl.org/locations/allerton",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 10:00-18:00; Tue 10:00-18:00; Wed 10:00-18:00; Thu 10:00-18:00; Fri Closed; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 10:00-18:00; Tue 10:00-18:00; Wed 10:00-18:00; Thu 10:00-18:00; Fri 10:00-18:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -1263,7 +1264,7 @@
    "website": "https://www.nypl.org/locations/bronx-library-center",
    "type": "Central library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 09:00-21:00; Tue 09:00-21:00; Wed 09:00-21:00; Thu 09:00-21:00; Fri 10:00-20:00; Sat Closed; Sun 12:00-18:00",
+   "hours": "Mon 09:00-21:00; Tue 09:00-21:00; Wed 09:00-21:00; Thu 09:00-21:00; Fri 10:00-20:00; Sat 10:00-20:00; Sun 12:00-18:00",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -3804,7 +3805,7 @@
    "website": "https://www.nypl.org/locations/hunts-point",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon Closed; Tue 10:00-18:00; Wed 10:00-18:00; Thu 10:00-18:00; Fri 10:00-18:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 10:00-18:00; Tue 10:00-18:00; Wed 10:00-18:00; Thu 10:00-18:00; Fri 10:00-18:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -6607,13 +6608,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-09",
-     "end": "2026-11-09",
-     "note": "Please note that this location will have a delayed opening at 12 PM on Monday, November 9."
-    }
-   ],
+   "notices": [],
    "subwayLines": [
     "2",
     "3",
@@ -7287,13 +7282,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-09",
-     "end": "2026-11-09",
-     "note": "Please note that this location will have a delayed opening at 12 PM on Monday, November 9."
-    }
-   ],
+   "notices": [],
    "subwayLines": [
     "1",
     "2",
@@ -7497,13 +7486,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-09",
-     "end": "2026-11-09",
-     "note": "Please note that this location will have a delayed opening at 12 PM on Monday, November 9."
-    }
-   ],
+   "notices": [],
    "subwayLines": [
     "1",
     "2",
@@ -8477,8 +8460,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-11-09T08:02-05:00",
-   "by": "mac"
+   "at": "2026-11-09T22:46+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-11-09T08:02-05:00",
@@ -8490,13 +8473,38 @@
   }
  },
  "lastRun": {
-  "at": "2026-11-09T08:02-05:00",
-  "by": "mac",
+  "at": "2026-11-09T22:46+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
  "changeLog": [
+  {
+   "at": "2026-11-09T22:46+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Allerton Library",
+   "slug": "allerton-library",
+   "text": "Hours changed: Fri Closed -> 10:00-18:00"
+  },
+  {
+   "at": "2026-11-09T22:46+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Bronx Library Center",
+   "slug": "bronx-library-center",
+   "text": "Hours changed: Sat Closed -> 10:00-20:00"
+  },
+  {
+   "at": "2026-11-09T22:46+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Hunts Point Library",
+   "slug": "hunts-point-library",
+   "text": "Hours changed: Mon Closed -> 10:00-18:00"
+  },
   {
    "at": "2026-11-09T08:02-05:00",
    "by": "mac",
