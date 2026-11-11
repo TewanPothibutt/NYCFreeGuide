@@ -220,3 +220,11 @@ It replaces the library check email (`library-monitor.gs`), which read the libra
 To test any time: run **refreshReport**. To stop: **Triggers** (clock icon) → delete the `refreshReport` trigger.
 
 Publishing your own edits now: upload them to GitHub (`git push`), not `vercel deploy`. Deploying straight from the Mac would skip GitHub's latest data.
+
+## Library overrides and outage notices (added Nov 10)
+
+`data/library_overrides.json` is hand-edited and never touched by the daily refresh:
+- `holidays`: extra system-wide closed days (e.g. Queens, Nov 11 Veterans Day, added while queenslibrary.org was down). Each shows as "Closed today" on every branch of that system.
+- `notices`: a banner on that system's pages (all-libraries page, borough page, each branch page). It shows **only while the daily refresh can't read that system's website**, so it disappears by itself once the site is back. `{lastChecked}` becomes the date of the last good read. Delete the entry when it's no longer needed.
+
+Nov 10: Queens Public Library's website went down after a ransomware attack (queenslibrary.org redirects to connect.queenslibrary.org). The refresh keeps Queens' last good data (Oct 28) until the site returns. Backup tag `backup-2026-11-10-before-queens-outage`.

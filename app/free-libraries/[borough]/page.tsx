@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import LibraryExplorer from "@/components/LibraryExplorer";
-import { getLibraries } from "@/lib/libraries";
+import SystemNotice from "@/components/SystemNotice";
+import { getLibraries, getSystemNotices } from "@/lib/libraries";
 import { SYSTEM_NAMES } from "@/lib/library-status";
 import { BOROUGHS, SITE_URL } from "@/lib/site";
 
@@ -30,6 +31,7 @@ export default async function BoroughLibrariesPage({ params }: Params) {
   const libraries = (await getLibraries()).filter((l) => l.borough === b.name);
   const closed = libraries.filter((l) => l.status === "closed").length;
   const sys = systemFor(b.name);
+  const notices = await getSystemNotices(sys);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -50,6 +52,7 @@ export default async function BoroughLibrariesPage({ params }: Params) {
             <span className="badge free">{libraries.length - closed} open branches</span>
             {closed > 0 && <span className="badge temp">{closed} temporarily closed</span>}
           </div>
+          <SystemNotice notices={notices} />
         </div>
         <nav className="borough-links" aria-label="Other boroughs">
           {BOROUGHS.map((x) => (

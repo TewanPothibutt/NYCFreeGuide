@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getLibraries } from "@/lib/libraries";
+import SystemNotice from "@/components/SystemNotice";
+import { getLibraries, getSystemNotices } from "@/lib/libraries";
 import { openingHoursSpec } from "@/lib/hours";
 import { SYSTEM_NAMES, libDirections, libPlace } from "@/lib/library-status";
 import { SITE_URL, boroughSlug } from "@/lib/site";
@@ -79,6 +80,7 @@ export default async function LibraryPage({ params }: Params) {
           <h1>{l.name}</h1>
           <p className="muted" style={{ fontSize: 15 }}>{libPlace(l)}{l.type !== "Branch library" ? ` · ${l.type}` : ""}</p>
           <LibraryStatusBanner l={l} />
+          <SystemNotice notices={await getSystemNotices(l.system)} />
           <p className="lede">Free to visit for everyone. Borrowing, Wi-Fi, computers, printing and programs for kids, teens and adults. A library card is free for New York State residents, workers and students.</p>
           <div className="actions">
             <a className="btn" href={libDirections(l)} target="_blank" rel="noopener noreferrer">Directions</a>

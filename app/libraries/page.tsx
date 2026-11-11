@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import LibraryExplorer from "@/components/LibraryExplorer";
 import { NearestLibraryButton } from "@/components/LibraryClient";
-import { getLibraries } from "@/lib/libraries";
+import SystemNotice from "@/components/SystemNotice";
+import { getLibraries, getSystemNotices } from "@/lib/libraries";
 import { BOROUGHS, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
 
 export default async function LibrariesPage() {
   const libraries = await getLibraries();
+  const notices = await getSystemNotices();
   const counts = Object.fromEntries(BOROUGHS.map((b) => [b.name, libraries.filter((l) => l.borough === b.name).length]));
   const closed = libraries.filter((l) => l.status === "closed").length;
   const jsonLd = {
@@ -41,6 +43,7 @@ export default async function LibrariesPage() {
             ))}
             <NearestLibraryButton />
           </nav>
+          <SystemNotice notices={notices} />
         </div>
       </section>
       <LibraryExplorer libraries={libraries} />
