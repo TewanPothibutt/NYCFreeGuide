@@ -1,7 +1,7 @@
 /**
  * NYCFreeGuide - Thursday "ready to send" newsletter email (Google Apps Script, same project as the other scripts).
  *
- * Every Thursday at ~10 AM New York time it reads https://nycfreeguide.com/this-weekend/email.html (built by the
+ * Every Thursday at ~10 AM New York time it reads https://nycfreeguide.com/this-weekend/email/ (built by the
  * site every day) and emails it to you with a suggested subject line. You then paste it into a Kit broadcast:
  *   Kit -> Broadcasts -> New broadcast -> paste the subject -> paste the body -> Preview -> Send (or schedule).
  * Easiest way to copy: open the "Open the email in your browser" link at the top, press Cmd+A, Cmd+C, then paste in Kit.
@@ -13,7 +13,7 @@
  */
 
 const DG = {
-  URL: "https://nycfreeguide.com/this-weekend/email.html",
+  URL: "https://nycfreeguide.com/this-weekend/email/",
   PAGE: "https://nycfreeguide.com/this-weekend/",
   EMAIL_TO: "", // empty = the Google account that owns the script
   TIMEZONE: "America/New_York",

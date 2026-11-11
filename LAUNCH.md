@@ -236,7 +236,7 @@ Beehiiv's signup now offers only a paid plan or a 14-day trial, so the newslette
 ## Weekly "Free this weekend" email (added Nov 11)
 
 - `/this-weekend/`: public page (in the sitemap and footer) with free museums open Fri-Sun, late nights, Shape Up classes and library closures. Built from `lib/weekend.ts`; the daily refresh republishes it, so it rolls to the next weekend on its own (Mon-Thu shows the coming weekend).
-- `/this-weekend/email.html`: the same as a compact email (10 rotating museum highlights, mixed boroughs; example classes; library notes). Links carry `utm_source=newsletter&utm_medium=email&utm_campaign=weekend-YYYY-MM-DD`.
+- `/this-weekend/email/` (file `app/this-weekend/email.html/route.ts`; Vercel hides .html URLs, so use the address with the slash): the same as a compact email (10 rotating museum highlights, mixed boroughs; example classes; library notes). Links carry `utm_source=newsletter&utm_medium=email&utm_campaign=weekend-YYYY-MM-DD`.
 - `apps-script/weekly-digest.gs`: every Thursday ~10 AM it emails you that page as "Ready to send: ...". Paste into the same Apps Script project, run `digestSetup` once. Then each Thursday: open the email-in-browser link, Cmd+A, Cmd+C, Kit -> Broadcasts -> New -> paste subject + body -> Preview -> Send. Nothing goes to subscribers until you click Send in Kit.
 - `/subscribed/`: thank-you page. In Kit, set the form's "after confirming" redirect to https://nycfreeguide.com/subscribed/.
 Backup tag `backup-2026-11-11-before-weekend-digest`.

@@ -1,4 +1,4 @@
-// The weekly email, ready to paste into a Kit broadcast. Plain inline-styled HTML (email clients ignore stylesheets).
+// The weekly email, ready to paste into a Kit broadcast. Live URL: /this-weekend/email/ (Vercel hides .html addresses). Plain inline-styled HTML (email clients ignore stylesheets).
 // apps-script/weekly-digest.gs emails it to Tewan every Thursday morning.
 import { place } from "@/components/museum-helpers";
 import { SITE_URL } from "@/lib/site";
