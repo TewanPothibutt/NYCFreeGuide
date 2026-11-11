@@ -1,12 +1,17 @@
 {
  "_about": "Hand-edited. Read at every build (lib/libraries.ts) and never touched by the daily refresh. holidays: extra system-wide closed days (shown as 'Closed today' on every branch of that system). notices: a banner on that system's pages, shown only while the daily refresh can't read that system's website (it hides itself once the site is readable again). {lastChecked} becomes the date of the last good read.",
  "holidays": {
-  "QPL": [{ "date": "2026-11-11", "name": "Veterans Day" }]
+  "QPL": [
+   {
+    "date": "2026-11-11",
+    "name": "Veterans Day"
+   }
+  ]
  },
  "notices": {
   "QPL": {
    "title": "Queens Public Library network outage",
-   "text": "Queens Public Library systems are operating under a network outage. Branches are open for borrowing on normal schedules (closed Wed Nov 11 for Veterans Day). Displayed hours reflect verified schedules from {lastChecked}.",
+   "text": "Queens Public Library systems are operating under a network outage. Branches are open for borrowing on normal schedules. Displayed hours reflect verified schedules from {lastChecked}.",
    "url": "https://connect.queenslibrary.org/"
   }
  }
