@@ -1,9 +1,9 @@
 #!/bin/bash
-# Mac daily refresh: Shape Up NYC classes + all public libraries -> commit -> push to GitHub -> Vercel publishes.
+# Mac daily refresh: all public libraries (for Brooklyn) -> commit -> push to GitHub -> Vercel publishes.
 # Run by the launchd job ~/Library/LaunchAgents/com.nycfreeguide.daily-refresh.plist (every morning, 8:00 AM).
 #
-# Why the Mac: nycgovparks.org (Shape Up) and bklynlibrary.org (Brooklyn libraries) block data-center servers
-# such as GitHub's, but they work from home internet. NYPL and Queens are also refreshed by GitHub at 8:00 AM.
+# Why the Mac: bklynlibrary.org (Brooklyn libraries) blocks data-center servers such as GitHub's, but works from
+# home internet. GitHub refreshes NYPL, Queens and Shape Up NYC (NYC Open Data feed) at 8:00 AM.
 #
 # It works in its own copy of the GitHub repository, ~/nycfreeguide-bot (reset to GitHub's latest each run),
 # so edits in the Desktop folder are never touched or published. macOS also blocks background jobs from
@@ -23,8 +23,7 @@ main() {
   local REPO="https://github.com/TewanPothibutt/NYCFreeGuide.git"
   local BOT="$HOME/nycfreeguide-bot"
   local LOCK="/tmp/nycfreeguide-refresh.lock"
-  local MIN_CLASSES=200 # fewer than this means the Shape Up scrape went wrong; keep the live data
-  local problems=() summary=() COUNT_SHAPEUP=""
+  local problems=() summary=()
   git_() { git -c credential.helper= -c "credential.helper=!gh auth git-credential" "$@"; }
 
   notify() { osascript -e "display notification \"$1\" with title \"NYCFreeGuide daily refresh\"" >/dev/null 2>&1 || true; }
@@ -50,30 +49,7 @@ main() {
   git config user.name "nycfreeguide-mac"
   git config user.email "tewan.p1@gmail.com"
 
-  # 1) Shape Up NYC classes (commit only when the classes themselves changed)
-  local DATA="data/shapeup.json"
-  if python3 scripts/shapeup.py; then
-    local COUNT
-    COUNT=$(python3 -c "import json;print(len(json.load(open('$DATA'))['classes']))")
-    COUNT_SHAPEUP="$COUNT"
-    if [ "$COUNT" -lt "$MIN_CLASSES" ]; then
-      git checkout -q -- "$DATA"; problems+=("Shape Up: only $COUNT classes scraped")
-    elif python3 - "$DATA" <<'EOF'
-import json, subprocess, sys
-new = json.load(open(sys.argv[1]))["classes"]
-old = json.loads(subprocess.run(["git", "show", "HEAD:" + sys.argv[1]], capture_output=True, text=True).stdout or "{}").get("classes")
-sys.exit(0 if new == old else 1)
-EOF
-    then
-      git checkout -q -- "$DATA"; echo "Shape Up: no class changes ($COUNT classes)."
-    else
-      git add "$DATA"; summary+=("$COUNT Shape Up classes")
-    fi
-  else
-    git checkout -q -- "$DATA"; problems+=("Shape Up scraper error")
-  fi
-
-  # 2) Libraries (the script keeps a system's last good data if its site can't be read)
+  # 1) Libraries (the script keeps a system's last good data if its site can't be read)
   if REFRESH_SOURCE=mac python3 scripts/libraries.py; then
     git add data/libraries.json data/library_geocode_cache.json
     git diff --cached --quiet -- data/libraries.json || summary+=("libraries")
@@ -81,8 +57,8 @@ EOF
     git checkout -q -- data/libraries.json data/library_geocode_cache.json; problems+=("libraries script error")
   fi
 
-  # 3) Run record for the daily email (data/mac-run.json): proves the Mac ran today, and what went wrong if anything.
-  printf '%s\n' "${problems[@]+"${problems[@]}"}" | python3 scripts/mac_run_record.py "$COUNT_SHAPEUP"
+  # 2) Run record for the daily email (data/mac-run.json): proves the Mac ran today, and what went wrong if anything.
+  printf '%s\n' "${problems[@]+"${problems[@]}"}" | python3 scripts/mac_run_record.py
   git add data/mac-run.json
 
   if git diff --cached --quiet; then

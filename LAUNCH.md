@@ -187,14 +187,16 @@ If one library site can't be read (for example Queens' firewall refusing Google'
 
 To test any time: choose **libraryDailyCheck** → **Run**. To stop: **Triggers** (clock icon) → delete the `libraryDailyCheck` trigger.
 
-## Automatic daily updates (updated Oct 16)
+## Automatic daily updates (updated Nov 10)
 
 The code is on GitHub (private): https://github.com/TewanPothibutt/NYCFreeGuide. Vercel is connected to it, so **every change uploaded to GitHub publishes the site in about a minute**. Two jobs keep the data fresh:
 
 | When | Where | What |
 |---|---|---|
-| 8:00 AM | Your Mac (`scripts/daily_refresh.sh`, launchd job `com.nycfreeguide.daily-refresh`) | Shape Up NYC classes and all libraries, **including Brooklyn**. nycgovparks.org and bklynlibrary.org block data-center servers but work from home internet. Runs when the Mac wakes if it was asleep at 8:00; skipped if the Mac is off. |
-| 8:00 AM | GitHub (`.github/workflows/refresh-libraries.yml`) | NYPL and Queens libraries, even when the Mac is off. Brooklyn keeps the Mac's last good data. Run it by hand: GitHub → Actions → Daily library refresh → Run workflow. |
+| 8:00 AM | Your Mac (`scripts/daily_refresh.sh`, launchd job `com.nycfreeguide.daily-refresh`) | All libraries, **including Brooklyn**. bklynlibrary.org blocks data-center servers but works from home internet. Runs when the Mac wakes if it was asleep at 8:00; skipped if the Mac is off. |
+| 8:00 AM | GitHub (`.github/workflows/refresh-libraries.yml`) | NYPL and Queens libraries, plus **Shape Up NYC classes for the next 14 days** from NYC Parks' official feed on NYC Open Data ([w3wp-dpdi](https://data.cityofnewyork.us/d/w3wp-dpdi), `scripts/shapeup.py`), even when the Mac is off. Brooklyn keeps the Mac's last good data. Run it by hand: GitHub → Actions → Daily refresh (libraries + Shape Up NYC) → Run workflow. |
+
+Shape Up notes: the feed has no street address or accessibility flag, so those come from `data/shapeup_venues.json` (known venues keyed by the feed's coordinates, kept up to date by the script). A brand-new venue shows without an address until you add one there; the GitHub run log lists any. Optional: a free NYC Open Data app token saved as the GitHub secret `NYC_OPEN_DATA_APP_TOKEN` raises the rate limit (not needed for one request a day). Before Nov 10, Shape Up was scraped from nycgovparks.org on the Mac (about 5 months ahead); backup tag `backup-2026-11-10-before-shapeup-opendata`.
 
 Each job uploads only data files, and only when something changed. If a site can't be read, that part keeps its last good data. The Mac job works in its own copy of the project, `~/nycfreeguide-bot`, so edits in the Desktop folder are never touched or published. Problems show up as a Mac notification.
 
@@ -209,7 +211,7 @@ Mac job:
 ### Daily "auto refresh" email (~9 AM)
 
 `apps-script/refresh-report.gs` emails you every morning: "NYCFreeGuide auto refresh: ✓ all good" or "⚠ N problems". It reads the site's public status file, https://nycfreeguide.com/refresh-status.json, which is rebuilt at every publish from what the two jobs recorded. It shows:
-- when NYPL, Brooklyn and Queens libraries were last read and by which job, when the Mac job last ran, the Shape Up class count, and when the site was last published (anything older than 26 hours is flagged ⚠, e.g. "the Mac was off all day")
+- when NYPL, Brooklyn and Queens libraries were last read and by which job, when the Mac job last ran, the Shape Up class count and when GitHub last updated it, and when the site was last published (anything older than 26 hours is flagged ⚠, e.g. "the Mac was off all day")
 - library changes in the last day (closed, reopened, hours changes, new or removed branches), with links
 - the libraries closed right now
 It replaces the library check email (`library-monitor.gs`), which read the library sites from Google's servers; Brooklyn blocks those.

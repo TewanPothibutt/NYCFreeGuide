@@ -1,8 +1,8 @@
-# Daily auto-refresh: re-reads every NYC library branch (NYPL, BPL, QPL) and commits data/libraries.json
-# when anything changed. Vercel is connected to this repository, so each commit publishes the site
+# Daily auto-refresh: re-reads every NYC library branch (NYPL, BPL, QPL) and the Shape Up NYC classes
+# (NYC Parks' official 14-day events feed on NYC Open Data), and commits the data files when anything changed. Vercel is connected to this repository, so each commit publishes the site
 # (which also re-reads the museums Google Sheet when SHEET_CSV_URL is set on Vercel).
 # If one library website can't be read, the script keeps that system's last good data and the run shows a warning.
-name: Daily library refresh
+name: Daily refresh (libraries + Shape Up NYC)
 on:
   schedule:
     # 8:00 AM New York all year. GitHub schedules use UTC, which doesn't change for daylight saving,
@@ -42,12 +42,35 @@ jobs:
         run: python3 scripts/libraries.py
         env:
           REFRESH_SOURCE: github
+      - name: Read Shape Up NYC classes (NYC Open Data)
+        id: shapeup
+        if: steps.when.outputs.skip != 'true'
+        # If the feed is down, the script writes nothing and the site keeps yesterday's classes;
+        # the run still finishes (and commits the libraries) but shows a warning.
+        continue-on-error: true
+        run: python3 scripts/shapeup.py
+        env:
+          NYC_OPEN_DATA_APP_TOKEN: ${{ secrets.NYC_OPEN_DATA_APP_TOKEN }} # optional
       - name: Commit if anything changed
         if: steps.when.outputs.skip != 'true'
         run: |
           git config user.name "nycfreeguide-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/libraries.json data/library_geocode_cache.json
+          # Shape Up: commit only when the classes themselves changed (not just the "generated at" time).
+          if python3 - data/shapeup.json <<'EOF'
+          import json, subprocess, sys
+          new = json.load(open(sys.argv[1]))["classes"]
+          old = json.loads(subprocess.run(["git", "show", "HEAD:" + sys.argv[1]], capture_output=True, text=True).stdout or "{}").get("classes")
+          sys.exit(0 if new == old else 1)
+          EOF
+          then git checkout -q -- data/shapeup.json
+          else git add data/shapeup.json data/shapeup_venues.json
+          fi
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi
-          git commit -m "Daily library refresh $(TZ=America/New_York date +%F)"
-          git push
+          git commit -m "Daily refresh $(TZ=America/New_York date +%F)"
+          for i in 1 2 3; do
+            git push && exit 0
+            sleep 20; git pull -q --rebase origin main   # the Mac job may have pushed meanwhile
+          done
+          exit 1

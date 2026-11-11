@@ -1,0 +1,574 @@
+{
+ "40.579415,-73.837788": {
+  "park": "Queens Public Library - Seaside",
+  "address": "116-15 Rockaway Beach Blvd., Rockaway Park, NY 11684",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": [
+   "Queens Public Library - Seaside"
+  ]
+ },
+ "40.586986,-73.955438": {
+  "park": "Brooklyn Public Library - Sheepshead Bay",
+  "address": "2636 E. 14th St Brooklyn, NY 11235",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.591341,-73.924006": {
+  "park": "Brooklyn Public Library- Gerritsen Beach",
+  "address": "2808 Gerritsen Ave, Brooklyn, NY",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.592904,-73.988698": {
+  "park": "Brooklyn Public Library - Ulmer Park",
+  "address": "2602 Bath Avenue, Brooklyn, NY 11214",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.594136,-73.940373": {
+  "park": "Sheepshead Bay Cornerstone Community Center",
+  "address": "3679 Nostrand Ave, Brooklyn, NY 11229",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.602402,-73.762497": {
+  "park": "Sorrentino Recreation Center",
+  "address": "1848 Carnaga Avenue",
+  "borough": "Queens",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/Q446",
+  "accessibleRooms": [
+   "Multi-Use Room - Cellar",
+   "Multi-Use Room - 2nd Fl"
+  ]
+ },
+ "40.604347,-73.752398": {
+  "park": "Queens Public Library - Far Rockaway",
+  "address": "1637 Central Ave Far Rockaway, New York, 11691",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.607962,-74.003469": {
+  "park": "Brooklyn Public Library - New Utrecht",
+  "address": "1743 86th Street",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.610280,-73.953202": {
+  "park": "Brooklyn Public Library - Kings Highway Branch",
+  "address": "2115 Ocean Ave Brooklyn, New York United States, 11229",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.613335,-74.029976": {
+  "park": "Fort Hamilton Senior Recreation Center",
+  "address": "9941 Fort Hamilton Parkway",
+  "borough": "Brooklyn",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/B210W-03",
+  "accessibleRooms": [
+   "Ballroom"
+  ]
+ },
+ "40.633607,-74.029507": {
+  "park": "Brooklyn Public Library - Bay Ridge",
+  "address": "7223 Ridge Blvd, Brooklyn, NY 11209",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": [
+   "Brooklyn Public Library - Bay Ridge"
+  ]
+ },
+ "40.636395,-73.933318": {
+  "park": "P.S./I.S. 109",
+  "address": "1001 E 45th St",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.637884,-73.946818": {
+  "park": "Shirley Chisholm Recreation Center",
+  "address": "3105 Farragut Pl",
+  "borough": "Brooklyn",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/B250",
+  "accessibleRooms": [
+   "Dance Room"
+  ]
+ },
+ "40.648340,-73.929734": {
+  "park": "East Flatbush Village, Inc",
+  "address": "1011 Utica Ave, Brooklyn, NY 11203",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.648752,-73.957267": {
+  "park": "Fit4Dance NYC",
+  "address": "21 Snyder Ave Brooklyn, New York United States, 11226",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.651897,-73.958266": {
+  "park": "Brooklyn Public Library - Flatbush",
+  "address": "22 Linden Blvd. Brooklyn, New York United States, 11226",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.656601,-73.902000": {
+  "park": "Brownsville Recreation Center",
+  "address": "1555 Linden Boulevard",
+  "borough": "Brooklyn",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/B270",
+  "accessibleRooms": [
+   "Golden Age Classroom B"
+  ]
+ },
+ "40.660505,-73.832638": {
+  "park": "Our Lady of Grace Roman Catholic Church",
+  "address": "100-05 159th Ave,  Howard Beach, NY 11414",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": [
+   "Our Lady of Grace Roman Catholic Church"
+  ]
+ },
+ "40.661722,-73.961369": {
+  "park": "MVMNT Fitness and Health Studio",
+  "address": "510 Flatbush Ave, Brooklyn, NY 11225",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.663341,-73.905598": {
+  "park": "Tilden Senior Center",
+  "address": "630 Mother Gaston Blvd Brooklyn, New York United States, 11212",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.664662,-73.911135": {
+  "park": "Brownsville Neighborhood Health Action Center",
+  "address": "259 Bristol Street",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.668217,-73.983416": {
+  "park": "Brooklyn Public Library - Park Slope",
+  "address": "431 6th Ave, Brooklyn, NY 11215",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.671126,-73.757765": {
+  "park": "George Washington Carver High School for the Sciences",
+  "address": "143-10 Springfield Blvd, Springfield Gardens, NY 11413",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.673500,-73.934799": {
+  "park": "St. John’s Recreation Center",
+  "address": "1251 Prospect Place",
+  "borough": "Brooklyn",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/B245",
+  "accessibleRooms": [
+   "Gymnasium",
+   "Dance Room"
+  ]
+ },
+ "40.675351,-73.769890": {
+  "park": "Rochdale Village Community Center",
+  "address": "169-65 137th Ave,  Jamaica, NY 11434",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": [
+   "Rochdale Village Community Center"
+  ]
+ },
+ "40.683037,-73.934838": {
+  "park": "BPL- Macon Library",
+  "address": "361 Lewis Avenue, Brooklyn",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.685555,-73.941171": {
+  "park": "NYC Department of Health and Mental Hygiene- Bedford-Stuyvesant Center",
+  "address": "485 Throop Ave Brooklyn, New York United States, 11221",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.691628,-73.951274": {
+  "park": "Brooklyn Public Library - Marcy",
+  "address": "617 Dekalb Avenue, Brooklyn, NY 11216",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.692450,-73.760228": {
+  "park": "Queens Public Library - St. Albans",
+  "address": "191-05 Linden Blvd, St. Albans, NY 11412",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.695695,-73.991196": {
+  "park": "Brooklyn Public Library - Brooklyn Heights",
+  "address": "286 Cadman Plz W, Brooklyn, NY 11201",
+  "borough": "Brooklyn",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.695700,-73.741208": {
+  "park": "Queens Public Library - Cambria Heights",
+  "address": "218-13 Linden Blvd, Queens, NY 11411",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.696035,-73.866401": {
+  "park": "Forest Park",
+  "address": "1 Forest Park Woodhaven, New York United States, 11421",
+  "borough": "Queens",
+  "parkUrl": "https://www.nycgovparks.org/parks/Q015",
+  "accessibleRooms": []
+ },
+ "40.700810,-73.831688": {
+  "park": "Queens Public Library - Richmond Hill",
+  "address": "118-14 Hillside Ave. Queens, New York United States, 11418",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.709649,-73.988023": {
+  "park": "East River Waterfront Esplanade",
+  "address": "Rutgers Slip and South St",
+  "borough": "Manhattan",
+  "parkUrl": "https://www.nycgovparks.org/parks/m391",
+  "accessibleRooms": []
+ },
+ "40.720100,-73.949997": {
+  "park": "McCarren Play Center",
+  "address": "776 Lorimer Street",
+  "borough": "Brooklyn",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/B058",
+  "accessibleRooms": [
+   "Multi-Use Room A",
+   "Multi-Use Room C"
+  ]
+ },
+ "40.727315,-73.980384": {
+  "park": "NYPL - Tompkins Square Library",
+  "address": "331 East 10th Street (btw Aves A&B)",
+  "borough": "Manhattan",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.736099,-73.975700": {
+  "park": "Asser Levy Recreation Center",
+  "address": "392 Asser Levy Place",
+  "borough": "Manhattan",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/M164",
+  "accessibleRooms": [
+   "Multi-Use Room"
+  ]
+ },
+ "40.740872,-73.921705": {
+  "park": "Queens Public Library - Sunnyside",
+  "address": "43-06 Greenpoint Avenue",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.743296,-74.004047": {
+  "park": "Hudson Guild Fulton Community Center",
+  "address": "119 9th Ave New York, New York United States, 10001",
+  "borough": "Manhattan",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.745166,-73.925608": {
+  "park": "Sunnyside Community Services",
+  "address": "43-31 39th St",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.747337,-73.921119": {
+  "park": "Torsney Playground",
+  "address": "Skillman Ave. bet. 41 St. and 43 St.",
+  "borough": "Queens",
+  "parkUrl": "https://www.nycgovparks.org/parks/Q340",
+  "accessibleRooms": []
+ },
+ "40.747644,-73.905693": {
+  "park": "P.S. 361 Beacon - Woodside on the Move",
+  "address": "39-7 57th St.",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.748299,-74.002197": {
+  "park": "Chelsea Recreation Center",
+  "address": "430 W. 25th Street",
+  "borough": "Manhattan",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/M260",
+  "accessibleRooms": [
+   "Dance Room"
+  ]
+ },
+ "40.751004,-73.861925": {
+  "park": "Queens Public Library - Corona",
+  "address": "38-23 104th St., Corona, NY 11368",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.751499,-73.834396": {
+  "park": "Al Oerter Recreation Center",
+  "address": "131-40 Fowler Ave.",
+  "borough": "Queens",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/Q099-NMD01",
+  "accessibleRooms": [
+   "Gymnasium (Court)"
+  ]
+ },
+ "40.755046,-73.949578": {
+  "park": "Queensbridge Park",
+  "address": "Queensboro Bridge, 41 Rd., 40 Ave. bet. The East River, Vernon Blvd., and 21 St.",
+  "borough": "Queens",
+  "parkUrl": "https://www.nycgovparks.org/parks/Q104",
+  "accessibleRooms": []
+ },
+ "40.755225,-73.874204": {
+  "park": "Queens Community House Beacon @ PS 149",
+  "address": "93-11 34th Ave",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.756470,-73.965141": {
+  "park": "Constance Baker Motley Recreation Center",
+  "address": "348 East 54 Street",
+  "borough": "Manhattan",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/M130",
+  "accessibleRooms": [
+   "Dance Room"
+  ]
+ },
+ "40.758652,-73.918559": {
+  "park": "Queens Public Library - Broadway",
+  "address": "40-20 Broadway, Long Island City",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": [
+   "Queens Public Library - Broadway"
+  ]
+ },
+ "40.760162,-73.768381": {
+  "park": "Queens Public Library - Bayside",
+  "address": "214-20 Northern Blvd Bayside, New York United States, 11361",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.760622,-73.936210": {
+  "park": "Queens Public Library - Ravenswood Community Learning Center",
+  "address": "35-32 21st St, Queens",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.762045,-73.993929": {
+  "park": "Ryan Health- Chelsea Clinton Community Health Center",
+  "address": "645 10th Ave, New York, NY 10036",
+  "borough": "Manhattan",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.762548,-73.873869": {
+  "park": "Queens Public Library - East Elmhurst",
+  "address": "95-06 Astoria Blvd Queens, New York United States, 11369",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.764049,-73.924003": {
+  "park": "Astoria Love Family Enrichment Center",
+  "address": "31-18 31st St,  Astoria, NY 11106",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.771500,-73.988502": {
+  "park": "Gertrude Ederle Recreation Center",
+  "address": "232 W. 60th St.",
+  "borough": "Manhattan",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/M063",
+  "accessibleRooms": [
+   "Rock Climbing Wall Room"
+  ]
+ },
+ "40.792813,-73.965785": {
+  "park": "Central Park Gardens - Community Room",
+  "address": "50 West 97th Street",
+  "borough": "Manhattan",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.792997,-73.776700": {
+  "park": "Fort Totten Park",
+  "address": "422 Weaver Ave, Fort Totten, NY 11359",
+  "borough": "Queens",
+  "parkUrl": "https://www.nycgovparks.org/parks/Q458",
+  "accessibleRooms": []
+ },
+ "40.793499,-73.936699": {
+  "park": "Thomas Jefferson Recreation Center",
+  "address": "2180 First Avenue",
+  "borough": "Manhattan",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/M047",
+  "accessibleRooms": [
+   "Dance Room"
+  ]
+ },
+ "40.795944,-73.967865": {
+  "park": "NYPL- Bloomingdale Library",
+  "address": "150 West 100th Street",
+  "borough": "Manhattan",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.797615,-73.941907": {
+  "park": "NYC Department of Health and Mental Hygiene- East Harlem Neighborhood Health Action Center",
+  "address": "158 E 115th st New York, New York United States, 10029",
+  "borough": "Manhattan",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.805023,-73.944984": {
+  "park": "Pelham Fritz Recreation Center",
+  "address": "18 Mount Morris Park West",
+  "borough": "Manhattan",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/M058",
+  "accessibleRooms": [
+   "Multi-Use Room B"
+  ]
+ },
+ "40.806145,-73.964828": {
+  "park": "New York Public Library - Morningside Heights Branch",
+  "address": "2900 Broadway New York, New York United States, 10025",
+  "borough": "Manhattan",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.812663,-73.914628": {
+  "park": "Al Oerter Recreation Center",
+  "address": "131-40 Fowler Ave.",
+  "borough": "Queens",
+  "parkUrl": "",
+  "accessibleRooms": [
+   "Gymnasium (Court)",
+   "Gymnasium",
+   "BronxWorks - Betances Community Center"
+  ]
+ },
+ "40.813847,-73.956886": {
+  "park": "NYPL - George Bruce",
+  "address": "518 West 125th Street",
+  "borough": "Manhattan",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.814910,-73.889117": {
+  "park": "Hunts Point Recreation Center",
+  "address": "765 Manida Street, Bronx, NY",
+  "borough": "Bronx",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/X998",
+  "accessibleRooms": [
+   "Gymnasium"
+  ]
+ },
+ "40.824200,-73.942497": {
+  "park": "Jackie Robinson Recreation Center",
+  "address": "85 Bradhurst Avenue",
+  "borough": "Manhattan",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/M014",
+  "accessibleRooms": [
+   "Dance Room"
+  ]
+ },
+ "40.825536,-73.867359": {
+  "park": "Sonia Sotomayor Community Center",
+  "address": "1000 Rosedale Avenue",
+  "borough": "Bronx",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.842388,-73.916183": {
+  "park": "New Settlement Community Center",
+  "address": "1501 Jerome Avenue",
+  "borough": "Bronx",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.842602,-73.934303": {
+  "park": "Highbridge Recreation Center",
+  "address": "2301 Amsterdam Avenue",
+  "borough": "Manhattan",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/MX261",
+  "accessibleRooms": [
+   "Dance Room",
+   "Gymnasium"
+  ]
+ },
+ "40.864771,-73.899219": {
+  "park": "St. James Recreation Center",
+  "address": "2530 Jerome Ave, Bronx, NY 10468",
+  "borough": "Bronx",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/X044",
+  "accessibleRooms": [
+   "Multi-Use Room"
+  ]
+ },
+ "40.869995,-73.844835": {
+  "park": "NYPL - Eastchester Library",
+  "address": "1385 Gun Hill Road",
+  "borough": "Bronx",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.870454,-73.829111": {
+  "park": "Bartow Community Center - Room 31",
+  "address": "2049 Bartow Avenue",
+  "borough": "Bronx",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.876734,-73.878591": {
+  "park": "Williamsbridge Oval Recreation Center",
+  "address": "3225 Reservoir Oval East",
+  "borough": "Bronx",
+  "parkUrl": "https://www.nycgovparks.org/facilities/recreationcenters/X104",
+  "accessibleRooms": [
+   "Multi-Use Room"
+  ]
+ },
+ "40.895885,-73.896461": {
+  "park": "Van Cortlandt Park",
+  "address": "Broadway, Jerome Ave,City Line,Van Cortlandt Pk S",
+  "borough": "Bronx",
+  "parkUrl": "https://www.nycgovparks.org/parks/X092",
+  "accessibleRooms": []
+ }
+}

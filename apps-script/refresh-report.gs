@@ -4,7 +4,7 @@
  * Every morning at ~9 AM New York time it reads https://nycfreeguide.com/refresh-status.json (published by the
  * site itself after every refresh) and emails you:
  *   - whether each automatic update ran in the last day: libraries (NYPL, Brooklyn, Queens) and Shape Up classes,
- *     which job did it (your Mac and GitHub, both at 8:00 AM) and when the site was last published
+ *     which job did it (GitHub for NYPL, Queens and Shape Up; your Mac for Brooklyn; both at 8:00 AM) and when the site was last published
  *   - what changed in the last day (branches closed / reopened, hours changes, new or removed branches)
  *   - any problems, and the list of libraries closed right now
  * It only reads the public site; it doesn't need any passwords or keys.
@@ -54,12 +54,15 @@ function rrAnalyze_(st, now, fmt) {
   });
   const mac = st.macRun;
   const macFresh = mac && rrHoursAgo_(mac.at, now) <= RR.MAX_AGE_HOURS;
-  rows.push(["Mac job (Shape Up + Brooklyn)", mac ? rrWhen_(mac.at, now, fmt) : "no run recorded yet", !!macFresh]);
-  if (!macFresh) problems.push("The Mac job didn't run in the last day, so Shape Up classes and Brooklyn libraries weren't updated.");
+  rows.push(["Mac job (Brooklyn libraries)", mac ? rrWhen_(mac.at, now, fmt) : "no run recorded yet", !!macFresh]);
+  if (!macFresh) problems.push("The Mac job didn't run in the last day, so Brooklyn libraries weren't updated.");
   (mac && mac.problems || []).forEach((p) => problems.push(`Mac job: ${p}`));
   const shape = st.shapeUp;
-  rows.push(["Shape Up NYC classes", shape ? `${shape.classes} classes (list last changed ${rrWhen_(shape.generatedAt, now, fmt)})` : "missing", !!shape && shape.classes >= 200]);
-  if (!shape || shape.classes < 200) problems.push("The Shape Up class list looks empty or too small.");
+  // GitHub reads NYC Parks' 14-day feed daily; the list gains a new day every morning, so it should change daily.
+  const shapeFresh = !!shape && rrHoursAgo_(shape.generatedAt, now) <= RR.MAX_AGE_HOURS;
+  rows.push(["Shape Up NYC classes (next 14 days)", shape ? `${shape.classes} classes (updated ${rrWhen_(shape.generatedAt, now, fmt)} by GitHub)` : "missing", !!shape && shape.classes >= 50 && shapeFresh]);
+  if (!shape || shape.classes < 50) problems.push("The Shape Up class list looks empty or too small.");
+  else if (!shapeFresh) problems.push("Shape Up classes weren't updated in the last day (check GitHub \u2192 Actions; the NYC Open Data feed may have been down).");
   rows.push(["Site last published", rrWhen_(st.publishedAt, now, fmt), rrHoursAgo_(st.publishedAt, now) <= RR.MAX_AGE_HOURS]);
   if (rrHoursAgo_(st.publishedAt, now) > RR.MAX_AGE_HOURS) problems.push("The site wasn't republished in the last day (check Vercel \u2192 Deployments).");
   const changes = (lib.changeLog || []).filter((c) => rrHoursAgo_(c.at, now) <= 24);
@@ -79,7 +82,7 @@ function rrEmailHtml_(a, now, fmt) {
     h += `<h3 style="margin:20px 0 6px;color:#4b5160">Closed right now (${a.closed.length} of ${(a.counts.NYPL || 0) + (a.counts.BPL || 0) + (a.counts.QPL || 0)})</h3>`;
     h += `<ul style="color:#4b5160">${a.closed.map((c) => `<li>${rrEsc_(c.name)} (${rrEsc_(RR_SHORT[c.system] || c.system)})${c.note ? ` \u2014 ${rrEsc_(c.note)}` : ""}</li>`).join("")}</ul>`;
   }
-  h += `<p style="color:#8a8f9c;font-size:12px">Your Mac updates Shape Up and all libraries at 8:00 AM (when it's on); GitHub updates NYPL and Queens at 8:00 AM (it sometimes runs a few hours late). Each update republishes the site.<br><a href="${RR.SITE}/libraries/">Libraries</a> \u00b7 <a href="${RR.SITE}/shape-up-nyc/">Shape Up NYC</a> \u00b7 <a href="https://github.com/TewanPothibutt/NYCFreeGuide/actions">GitHub runs</a> \u00b7 <a href="https://vercel.com/tewan-pothibutts-projects/nycfreeguide/deployments">Vercel deployments</a></p></div>`;
+  h += `<p style="color:#8a8f9c;font-size:12px">GitHub updates NYPL, Queens and Shape Up NYC at 8:00 AM (it sometimes runs a few hours late); your Mac updates all libraries, including Brooklyn, at 8:00 AM (when it's on). Each update republishes the site.<br><a href="${RR.SITE}/libraries/">Libraries</a> \u00b7 <a href="${RR.SITE}/shape-up-nyc/">Shape Up NYC</a> \u00b7 <a href="https://github.com/TewanPothibutt/NYCFreeGuide/actions">GitHub runs</a> \u00b7 <a href="https://vercel.com/tewan-pothibutts-projects/nycfreeguide/deployments">Vercel deployments</a></p></div>`;
   return h;
 }
 

@@ -61,8 +61,9 @@ export default async function ShapeUpPage() {
           <div><b>3. Check before you go</b><p className="muted">Schedules change. Open the class on NYC Parks before heading out to confirm it&apos;s still on, especially in bad weather or on holidays.</p></div>
         </div>
         <p className="disclaimer" style={{ marginTop: 20 }}>
-          Class listings come from <a href={data.source} target="_blank" rel="noopener noreferrer">NYC Parks&apos; Shape Up NYC events page</a>, last
-          refreshed {new Date(data.generatedAt).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York" })}.
+          Class listings for the next 14 days come from NYC Parks&apos; official{" "}
+          <a href="https://data.cityofnewyork.us/d/w3wp-dpdi" target="_blank" rel="noopener noreferrer">public events feed on NYC Open Data</a>
+          {" "}(see the <a href={data.source} target="_blank" rel="noopener noreferrer">full schedule on NYC Parks</a>), last refreshed {new Date(data.generatedAt).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York" })}.
           NYCFreeGuide is not affiliated with NYC Parks.
         </p>
       </section>
