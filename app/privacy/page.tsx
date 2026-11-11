@@ -18,8 +18,8 @@ export default function Privacy() {
 
       <h2>Newsletter</h2>
       <p>
-        If you subscribe to our weekly email, your email address is stored by our newsletter provider, Beehiiv, and used only to send you the newsletter.
-        Every email has an unsubscribe link. We don&apos;t sell or share your address. See Beehiiv&apos;s privacy policy for how they handle data.
+        If you subscribe to our weekly email, your email address is stored by our newsletter provider, Kit (kit.com), and used only to send you the newsletter.
+        Every email has an unsubscribe link. We don&apos;t sell or share your address. See Kit&apos;s privacy policy for how they handle data.
       </p>
 
       <h2>Saved museums and location</h2>

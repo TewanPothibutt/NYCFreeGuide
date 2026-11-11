@@ -228,3 +228,7 @@ Publishing your own edits now: upload them to GitHub (`git push`), not `vercel d
 - `notices`: a banner on that system's pages (all-libraries page, borough page, each branch page). It shows **only while the daily refresh can't read that system's website**, so it disappears by itself once the site is back. `{lastChecked}` becomes the date of the last good read. Delete the entry when it's no longer needed.
 
 Nov 10: Queens Public Library's website went down after a ransomware attack (queenslibrary.org redirects to connect.queenslibrary.org). The refresh keeps Queens' last good data (Oct 28) until the site returns. Backup tag `backup-2026-11-10-before-queens-outage`.
+
+## Weekly newsletter: Kit (updated Nov 10)
+
+Beehiiv's signup now offers only a paid plan or a 14-day trial, so the newsletter uses **Kit's free plan** (kit.com, account "NYC Free Guide", up to 10,000 subscribers; no automations). The signup box (homepage list after card 6, and the footer) is our own form in `components/Newsletter.tsx` that posts to Kit form **10173687** (`KIT_FORM_ID` in `lib/site.ts`). Kit uses double opt-in: subscribers must click the confirmation email. Subscribers appear in Kit → Subscribers. To send an issue: Kit → Broadcasts → New broadcast. (The Beehiiv steps above are obsolete.) Backup tag `backup-2026-11-10-before-kit-newsletter`.

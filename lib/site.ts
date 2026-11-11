@@ -1,7 +1,8 @@
 export const SITE_NAME = "NYCFreeGuide";
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://nycfreeguide.com").replace(/\/$/, "");
 export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@nycfreeguide.com";
-export const BEEHIIV_FORM_ID = process.env.NEXT_PUBLIC_BEEHIIV_FORM_ID || "";
+/** Kit (kit.com) signup form for the weekly email. Public ID, safe to commit. */
+export const KIT_FORM_ID = "10173687";
 
 export const BOROUGHS = [
   { name: "Manhattan", slug: "manhattan" },
