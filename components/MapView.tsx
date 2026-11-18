@@ -3,6 +3,7 @@ import "leaflet/dist/leaflet.css";
 import { useEffect, useRef } from "react";
 import type { Map as LMap, Marker, LatLngBounds } from "leaflet";
 import type { Museum } from "@/lib/types";
+import { TILE_OPTIONS, TILE_URL } from "@/lib/map-tiles";
 
 /** Anything with a place on the map. Museums use the defaults; libraries pass their own pin kind, subtitle and link. */
 export type MapItem = Pick<Museum, "slug" | "name" | "lat" | "lng" | "borough" | "neighborhood"> & { admissionType?: string };
@@ -63,10 +64,7 @@ export default function MapView({ museums, highlighted, onSelect, onBoundsChange
       L.current = leaflet;
       const m = leaflet.map(el.current, { center: NYC_CENTER, zoom: zoom ?? 11, scrollWheelZoom: true, zoomControl: true });
       leaflet
-        .tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-          maxZoom: 19,
-          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-        })
+        .tileLayer(TILE_URL, TILE_OPTIONS)
         .addTo(m);
       m.on("moveend", () => cb.current.onBoundsChange?.(m.getBounds()));
       map.current = m;

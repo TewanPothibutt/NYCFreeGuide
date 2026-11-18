@@ -2,6 +2,7 @@
 import "leaflet/dist/leaflet.css";
 import { useEffect, useRef } from "react";
 import type { Map as LMap, Marker } from "leaflet";
+import { TILE_OPTIONS, TILE_URL } from "@/lib/map-tiles";
 
 /** One venue on the map. n > 0 when its classes are on screen in the list (the pin shows that number). */
 export type ClassPlace = {
@@ -38,10 +39,7 @@ export default function ShapeUpMap({ places, selected, highlighted, onSelect, fi
       if (cancelled || !el.current || map.current) return;
       L.current = leaflet;
       const m = leaflet.map(el.current, { center: NYC_CENTER, zoom: 11, scrollWheelZoom: false });
-      leaflet.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        maxZoom: 19,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-      }).addTo(m);
+      leaflet.tileLayer(TILE_URL, TILE_OPTIONS).addTo(m);
       m.on("focus", () => m.scrollWheelZoom.enable());
       m.on("blur", () => m.scrollWheelZoom.disable());
       map.current = m;

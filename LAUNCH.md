@@ -240,3 +240,7 @@ Beehiiv's signup now offers only a paid plan or a 14-day trial, so the newslette
 - `apps-script/weekly-digest.gs`: every Thursday ~10 AM it emails you that page as "Ready to send: ...". Paste into the same Apps Script project, run `digestSetup` once. Then each Thursday: open the email-in-browser link, Cmd+A, Cmd+C, Kit -> Broadcasts -> New -> paste subject + body -> Preview -> Send. Nothing goes to subscribers until you click Send in Kit.
 - `/subscribed/`: thank-you page. In Kit, set the form's "after confirming" redirect to https://nycfreeguide.com/subscribed/.
 Backup tag `backup-2026-11-11-before-weekend-digest`.
+
+## Map tiles (Nov 17)
+
+All maps take their base tiles from one place: `lib/map-tiles.ts` (`TILE_URL`, `TILE_OPTIONS`). Today that's OpenStreetMap's volunteer servers (`tile.openstreetmap.org`, fine for light traffic). Before heavy traffic or commercial use, switch to self-hosted Protomaps (ideally together with a move to Cloudflare) or a paid provider by editing only that file. Backup tag `backup-2026-11-17-before-map-tiles`.
