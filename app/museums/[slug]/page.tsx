@@ -7,6 +7,8 @@ import { SITE_URL, boroughSlug } from "@/lib/site";
 import type { Museum } from "@/lib/types";
 import OpenTag from "@/components/OpenTag";
 import Subway from "@/components/Subway";
+import Pills from "@/components/Pills";
+import ShareButton from "@/components/ShareButton";
 import { CardGrid, HoursTable, MiniMap, SaveHeart } from "@/components/MuseumClient";
 import { admissionLine, badgeClass, directionsUrl, photoFor, place } from "@/components/museum-helpers";
 
@@ -33,7 +35,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title: `${title} | NYCFreeGuide`, description, url, images: m.photoUrl ? [{ url: m.photoUrl }] : undefined },
+    openGraph: { title: `${title} | NYCFreeGuide`, description, url },
+    // No twitter:image, so X uses the generated og:image (opengraph-image.tsx) instead of the site-wide one.
+    twitter: { card: "summary_large_image" },
   };
 }
 
@@ -98,10 +102,12 @@ export default async function MuseumPage({ params }: Params) {
             <span className="tag">{m.category}</span>
             <OpenTag hours={m.hours} />
           </div>
+          <Pills pills={m.pills} />
           <p className="lede">{m.description}</p>
           <div className="actions">
             <a className="btn" href={directionsUrl(m)} target="_blank" rel="noopener noreferrer">Directions</a>
             <a className="btn ghost" href={m.website} target="_blank" rel="noopener noreferrer">Official site</a>
+            <ShareButton className="btn ghost" path={`/museums/${m.slug}/`} title={m.name} text={`${m.name}: ${m.admissionType.toLowerCase()} in ${m.neighborhood || m.borough}`} kind="museum" id={m.slug} />
           </div>
         </div>
       </div>

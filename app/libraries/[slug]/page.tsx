@@ -8,6 +8,8 @@ import { SYSTEM_NAMES, libDirections, libPlace } from "@/lib/library-status";
 import { SITE_URL, boroughSlug } from "@/lib/site";
 import type { Library } from "@/lib/types";
 import Subway from "@/components/Subway";
+import Pills from "@/components/Pills";
+import ShareButton from "@/components/ShareButton";
 import { LibraryGrid, LibraryHours, LibraryMiniMap, LibraryStatusBanner } from "@/components/LibraryClient";
 
 type Params = { params: Promise<{ slug: string }> };
@@ -28,7 +30,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const description = l.status === "closed"
     ? `${l.name} in ${where} is temporarily closed. ${l.statusNote.slice(0, 90)} Nearby open branches, address and subway.`
     : `${l.name} in ${where}: today's hours, full weekly schedule, address, subway lines and upcoming closures. Part of the ${SYSTEM_NAMES[l.system]}.`;
-  return { title, description, alternates: { canonical: `/libraries/${l.slug}/` }, openGraph: { title: `${title} | NYCFreeGuide`, description, url: `/libraries/${l.slug}/` } };
+  return { title, description, alternates: { canonical: `/libraries/${l.slug}/` }, openGraph: { title: `${title} | NYCFreeGuide`, description, url: `/libraries/${l.slug}/` }, twitter: { card: "summary_large_image" } };
 }
 
 const fmtDate = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
@@ -81,10 +83,12 @@ export default async function LibraryPage({ params }: Params) {
           <p className="muted" style={{ fontSize: 15 }}>{libPlace(l)}{l.type !== "Branch library" ? ` · ${l.type}` : ""}</p>
           <LibraryStatusBanner l={l} />
           <SystemNotice notices={await getSystemNotices(l.system)} />
+          {l.status !== "closed" && <Pills pills={["No Ticket Needed"]} />}
           <p className="lede">Free to visit for everyone. Borrowing, Wi-Fi, computers, printing and programs for kids, teens and adults. A library card is free for New York State residents, workers and students.</p>
           <div className="actions">
             <a className="btn" href={libDirections(l)} target="_blank" rel="noopener noreferrer">Directions</a>
             <a className="btn ghost" href={l.website} target="_blank" rel="noopener noreferrer">Branch page</a>
+            <ShareButton className="btn ghost" path={`/libraries/${l.slug}/`} title={l.name} text={`${l.name} (${l.system}), ${libPlace(l)}`} kind="library" id={l.slug} />
             {l.phone && <a className="btn ghost" href={`tel:${l.phone.replace(/\D/g, "")}`}>Call {l.phone}</a>}
           </div>
         </div>

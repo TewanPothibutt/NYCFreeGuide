@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import Papa from "papaparse";
+import { derivePills, parsePills } from "./pills";
 import type { AdmissionType, Museum } from "./types";
 
 type Row = Record<string, string>;
@@ -22,7 +23,7 @@ function toMuseum(r: Row): Museum | null {
   const lng = parseFloat(r.longitude);
   if (!r.slug || Number.isNaN(lat) || Number.isNaN(lng)) return null;
   const admissionType: AdmissionType = r.admission_type === "Pay What You Wish" ? "Pay What You Wish" : "Always Free";
-  return {
+  const m: Omit<Museum, "pills"> = {
     id: r.id,
     slug: r.slug.trim(),
     name: r.name.trim(),
@@ -44,6 +45,7 @@ function toMuseum(r: Row): Museum | null {
     featured: r.featured.trim().toLowerCase() === "yes",
     lastVerified: r.last_verified.trim(),
   };
+  return { ...m, pills: parsePills(r.pills) ?? derivePills(m) };
 }
 
 /** Rows shown on the site: show_on_site = Yes AND last_verified filled (PRD verification rule). */

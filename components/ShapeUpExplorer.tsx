@@ -5,6 +5,10 @@ import type { ClassCategory, FitnessClass, ShapeUpData } from "@/lib/shapeup-typ
 import { classFavKey } from "@/lib/shapeup-types";
 import { BOROUGHS } from "@/lib/site";
 import { useFavorites } from "./useFavorites";
+import CalendarButtons from "./CalendarButtons";
+import ShareButton from "./ShareButton";
+import { SITE_URL } from "@/lib/site";
+import type { CalEvent } from "@/lib/calendar";
 import type { ClassPlace } from "./ShapeUpMap";
 
 const ShapeUpMap = dynamic(() => import("./ShapeUpMap"), { ssr: false, loading: () => <div className="map" /> });
@@ -34,6 +38,18 @@ function timeRange(c: FitnessClass) {
   return a.ap === b.ap ? `${a.t}–${b.t} ${b.ap} ET` : `${a.t} ${a.ap}–${b.t} ${b.ap} ET`;
 }
 const placeKey = (c: FitnessClass) => (c.lat == null ? "" : `${c.lat.toFixed(5)},${c.lng!.toFixed(5)}`);
+/** Calendar entry for one class: the free window, what to bring, address and a link back (no subway directions). */
+function classEvent(c: FitnessClass, desc: string): CalEvent {
+  const where = [c.park, c.room !== c.park ? c.room : "", c.address, c.borough, "NY"].filter(Boolean).join(", ");
+  const details = [
+    `Free Shape Up NYC class (NYC Parks), ${timeRange(c)}. Check the class page for age limits or sign-up rules.`,
+    desc,
+    `Address: ${where}`,
+    `Class page: ${c.url}`,
+    `Find more free classes: ${SITE_URL}/shape-up-nyc/`,
+  ].join("\n\n");
+  return { uid: `shapeup-${c.id}`, title: `${c.title} (free, Shape Up NYC)`, start: c.start, end: c.end, location: where, details, url: c.url };
+}
 const shortDate = (key: string) => `${MONTHS[Number(key.slice(5, 7)) - 1].slice(0, 3)} ${Number(key.slice(8, 10))}`;
 
 export default function ShapeUpExplorer({ data }: { data: ShapeUpData }) {
@@ -253,6 +269,8 @@ export default function ShapeUpExplorer({ data }: { data: ShapeUpData }) {
                           {c.canceled ? <span className="su-maplink muted-inline">Canceled by NYC Parks</span> : c.lat != null ? (
                             <button className="su-maplink" onClick={() => showOnMap(c)}>↗ Show on map{n ? <span className="su-num">{n}</span> : null}</button>
                           ) : <span className="su-maplink muted-inline">Online class</span>}
+                          {!c.canceled && <CalendarButtons event={classEvent(c, data.descriptions[c.d])} kind="class" />}
+                          <ShareButton className="su-save" path="/shape-up-nyc/" title={`${c.title}: free class`} text={`Free ${c.title} class, ${DAYS[weekday(dayKey(c.start))]} ${shortDate(dayKey(c.start))} ${timeRange(c)} at ${c.park}`} kind="class" id={c.id} />
                           <button className="su-save" aria-pressed={saved} onClick={() => fav.toggle(classFavKey(c.id))}
                             aria-label={saved ? `Remove ${c.title} from saved` : `Save ${c.title}`}>
                             <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3 1.6-1.8 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" /></svg>

@@ -1,3 +1,5 @@
+import type { Pill } from "./pills";
+
 export type AdmissionType = "Always Free" | "Pay What You Wish";
 
 export type Museum = {
@@ -21,6 +23,8 @@ export type Museum = {
   photoCredit: string;
   featured: boolean;
   lastVerified: string;
+  /** Info pills: from the sheet's `pills` column, or worked out from the admission fields when blank (lib/pills.ts). */
+  pills: Pill[];
 };
 
 export type LibrarySystem = "NYPL" | "BPL" | "QPL";

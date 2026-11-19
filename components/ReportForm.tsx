@@ -2,6 +2,7 @@
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { CONTACT_EMAIL } from "@/lib/site";
+import { trackEvent } from "@/lib/analytics";
 
 const PROBLEMS = ["Hours are wrong", "Admission / price is wrong", "Address or map pin is wrong", "Museum or library is closed", "Photo problem", "Something else", "Featured listing or sponsorship inquiry"];
 
@@ -18,6 +19,7 @@ export default function ReportForm({ museums }: { museums: { slug: string; name:
     e.preventDefault();
     const subject = `[NYCFreeGuide] ${problem}: ${name}`;
     const body = `Place: ${name}${picked ? ` (${picked.path})` : ""}\nProblem: ${problem}\n\nDetails:\n${details}\n`;
+    trackEvent("flag", { kind: museum.startsWith("lib-") ? "library" : museum ? "museum" : "general", id: museum || "general", problem });
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setSent(true);
   }

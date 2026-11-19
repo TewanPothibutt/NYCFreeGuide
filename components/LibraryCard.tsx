@@ -4,6 +4,8 @@ import type { Library } from "@/lib/types";
 import { libAccessNote, libBlurb, libDirections, libFavKey, libPlace } from "@/lib/library-status";
 import { Heart } from "./MuseumCard";
 import LibraryStatus from "./LibraryStatus";
+import Pills from "./Pills";
+import ShareButton from "./ShareButton";
 import { useFavorites } from "./useFavorites";
 
 type Props = { l: Library; highlighted?: boolean; onHover?: (slug: string | null) => void; miles?: number | null; eager?: boolean };
@@ -37,6 +39,7 @@ export default function LibraryCard({ l, highlighted, onHover, miles, eager }: P
           <span className="tag">{l.type === "Branch library" ? "Library" : l.type}</span>
           <LibraryStatus l={l} />
         </div>
+        {!closed && <Pills pills={["No Ticket Needed"]} />}
         <div className="note"><span className="clamp3">{libAccessNote(l)}</span></div>
         <p className="addr">{l.address}</p>
         <p className="desc clamp">{libBlurb(l)}</p>
@@ -48,6 +51,7 @@ export default function LibraryCard({ l, highlighted, onHover, miles, eager }: P
         <div className="card-links">
           <a href={libDirections(l)} target="_blank" rel="noopener noreferrer">Directions</a>
           <a href={l.website} target="_blank" rel="noopener noreferrer">Official site</a>
+          <ShareButton path={href} title={l.name} text={`${l.name} (${l.system}), ${libPlace(l)}`} kind="library" id={l.slug} />
           <Link href={href} className="details">Details →</Link>
         </div>
       </div>

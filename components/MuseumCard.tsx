@@ -2,6 +2,8 @@
 import Link from "next/link";
 import type { Museum } from "@/lib/types";
 import OpenTag from "./OpenTag";
+import Pills from "./Pills";
+import ShareButton from "./ShareButton";
 import Subway from "./Subway";
 import { admissionLine, badgeClass, directionsUrl, photoFor, place } from "./museum-helpers";
 
@@ -63,6 +65,7 @@ export default function MuseumCard({ m, saved, onToggleSave, highlighted, onHove
           <span className="tag">{m.category}</span>
           {when ? <span className="tag open">{when}</span> : <OpenTag hours={m.hours} />}
         </div>
+        <Pills pills={m.pills} />
         <div className="note">{admissionLine(m)}</div>
         <p className="addr">{m.address}</p>
         <p className="desc">{m.description}</p>
@@ -74,6 +77,7 @@ export default function MuseumCard({ m, saved, onToggleSave, highlighted, onHove
           <a href={m.website} target="_blank" rel="noopener noreferrer">
             Official site
           </a>
+          <ShareButton path={href} title={m.name} text={`${m.name}: ${m.admissionType.toLowerCase()} in ${m.neighborhood || m.borough}`} kind="museum" id={m.slug} />
         </div>
       </div>
     </article>
