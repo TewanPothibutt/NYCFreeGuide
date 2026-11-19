@@ -35,9 +35,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title: `${title} | NYCFreeGuide`, description, url },
-    // No twitter:image, so X uses the generated og:image (opengraph-image.tsx) instead of the site-wide one.
-    twitter: { card: "summary_large_image" },
+    // Preview image made at build time by app/og/museums/[file]/route.tsx.
+    openGraph: { title: `${title} | NYCFreeGuide`, description, url, images: [{ url: `/og/museums/${m.slug}.png`, width: 1200, height: 630, alt: `${m.name}: ${m.admissionType}` }] },
+    twitter: { card: "summary_large_image", images: [`/og/museums/${m.slug}.png`] },
   };
 }
 

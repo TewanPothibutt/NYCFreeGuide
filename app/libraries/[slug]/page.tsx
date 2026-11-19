@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const description = l.status === "closed"
     ? `${l.name} in ${where} is temporarily closed. ${l.statusNote.slice(0, 90)} Nearby open branches, address and subway.`
     : `${l.name} in ${where}: today's hours, full weekly schedule, address, subway lines and upcoming closures. Part of the ${SYSTEM_NAMES[l.system]}.`;
-  return { title, description, alternates: { canonical: `/libraries/${l.slug}/` }, openGraph: { title: `${title} | NYCFreeGuide`, description, url: `/libraries/${l.slug}/` }, twitter: { card: "summary_large_image" } };
+  return { title, description, alternates: { canonical: `/libraries/${l.slug}/` }, openGraph: { title: `${title} | NYCFreeGuide`, description, url: `/libraries/${l.slug}/`, images: [{ url: `/og/libraries/${l.slug}.png`, width: 1200, height: 630, alt: l.name }] }, twitter: { card: "summary_large_image", images: [`/og/libraries/${l.slug}.png`] } };
 }
 
 const fmtDate = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });

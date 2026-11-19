@@ -1,18 +1,17 @@
 import { getLibraries } from "@/lib/libraries";
-import { OG_SIZE, ogCard } from "@/lib/og";
+import { ogCard } from "@/lib/og";
 
+// Served at /og/libraries/<slug>.png (see app/og/museums/[file]/route.tsx).
 export const dynamic = "force-static";
-export const size = OG_SIZE;
-export const contentType = "image/png";
-export const alt = "NYCFreeGuide listing";
 
 export async function generateStaticParams() {
-  return (await getLibraries()).map((l) => ({ slug: l.slug }));
+  return (await getLibraries()).map((l) => ({ file: `${l.slug}.png` }));
 }
 
-export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params;
-  const l = (await getLibraries()).find((x) => x.slug === slug)!;
+export async function GET(_req: Request, { params }: { params: Promise<{ file: string }> }) {
+  const slug = (await params).file.replace(/\.png$/, "");
+  const l = (await getLibraries()).find((x) => x.slug === slug);
+  if (!l) return new Response("Not found", { status: 404 });
   const closed = l.status === "closed";
   return ogCard({
     kicker: "Free public libraries",
