@@ -244,3 +244,11 @@ Backup tag `backup-2026-11-11-before-weekend-digest`.
 ## Map tiles (Nov 17)
 
 All maps take their base tiles from one place: `lib/map-tiles.ts` (`TILE_URL`, `TILE_OPTIONS`). Today that's OpenStreetMap's volunteer servers (`tile.openstreetmap.org`, fine for light traffic). Before heavy traffic or commercial use, switch to self-hosted Protomaps (ideally together with a move to Cloudflare) or a paid provider by editing only that file. Backup tag `backup-2026-11-17-before-map-tiles`.
+
+## Listing pills, Share, Remind me, link previews, events (Nov 18)
+
+- **Info pills** (No Ticket Needed · NY ID Required · Timed Entry · Library Card Pass) show on museum cards and pages. They come from a new **`pills`** column in `data/museums.csv` (add the same column to the Google Sheet): e.g. `Timed Entry; NY ID Required`, or `none` for no pills. **When the cell is blank, pills are worked out from who qualifies and the admission note** (`lib/pills.ts`), so new listings get them automatically. Today 64 of 80 museums get pills that way; the other 16 (mostly suggested-donation places) need the column filled by hand. Open library branches show "No Ticket Needed".
+- **Share** on every museum, library and class card and on museum/library pages: the phone share sheet on phones, copy link on computers.
+- **Remind me (.ics) + Google Calendar** on every Shape Up NYC class: time, address, the class description, the NYC Parks link and a link back to the site (no subway directions). Museums have no dated free windows in the data yet, so they don't have it.
+- **Link previews:** every museum and library page has its own 1200×630 preview image, made at build time (`app/*/[slug]/opengraph-image.tsx`, design in `lib/og.tsx`). `vercel.json` serves them as PNG.
+- **Analytics events** (`lib/analytics.ts`): `share`, `calendar_add` (ics or google), `flag` (Report-an-error form sent), `route_view` (reserved for the walking routes). They show in Vercel → Analytics → **Events**. Vercel only records custom events on the **Pro** plan; on Hobby the calls are harmless but not recorded.

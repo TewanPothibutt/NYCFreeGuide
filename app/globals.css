@@ -401,7 +401,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .su-meta > span[aria-hidden] { color: var(--ink-3); font-size: 11px; margin-right: 4px; }
 .su-acc { color: var(--ink-3); }
 .su-desc { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.su-card-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; }
+.su-card-actions { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin-top: 10px; }
+.su-card-actions > .su-maplink:first-child { margin-right: auto; }
 .su-maplink { background: none; border: 0; padding: 0; font-size: 12px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; display: inline-flex; align-items: center; gap: 6px; color: var(--ink); }
 .su-maplink.muted-inline { text-decoration: none; cursor: default; }
 .su-num { display: inline-grid; place-items: center; min-width: 18px; height: 18px; border-radius: 9px; background: var(--ink); color: #fff; font-size: 10px; font-weight: 700; padding: 0 4px; text-decoration: none; }
@@ -489,3 +490,19 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .wk-tag { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--surface); color: var(--ink-2); }
 .wk-day h3 { margin: 20px 0 0; font-size: 16px; }
 .wk .newsletter { margin-top: 40px; }
+
+/* ---------- info pills, share, calendar (Nov 18) ---------- */
+.pills { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.pill { font-size: 11.5px; font-weight: 600; border-radius: 999px; padding: 3px 9px; line-height: 1.3; background: var(--surface); color: var(--ink); cursor: help; }
+.pill-walkin { background: var(--free-bg); color: var(--free-ink); }
+.pill-id { background: #e8eefb; color: #1d3f8f; }
+.pill-timed { background: var(--temp-bg); color: var(--temp-ink); }
+.pill-pass { background: #f1ebfb; color: #5b2d9e; }
+.museum-head .pills { margin: 4px 0 12px; }
+.share-btn, .cal-btn { background: none; border: 0; padding: 0; font: inherit; font-size: 13px; font-weight: 600; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: 5px; text-decoration: none; }
+.share-btn:hover, .cal-btn:hover { text-decoration: underline; text-underline-offset: 3px; }
+.card-links .share-btn { margin-left: auto; }
+.card-links a.cal-btn::after { content: none; }
+.cal-btns { display: inline-flex; gap: 12px; flex-wrap: wrap; }
+.su-card-actions .cal-btn { font-size: 12px; }
+.btn.ghost svg { margin-right: 6px; }

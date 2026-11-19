@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from base_rows import ROWS
 from enrich import DATA, V
 
-COLS = "id,show_on_site,review_reason,name,slug,borough,neighborhood,admission_type,dcla_label,who_qualifies,admission_note,category,website,address,latitude,longitude,subway_lines,hours,description,photo_url,photo_credit,featured,last_verified,source".split(",")
+COLS = "id,show_on_site,review_reason,name,slug,borough,neighborhood,admission_type,dcla_label,who_qualifies,admission_note,category,website,address,latitude,longitude,subway_lines,hours,description,photo_url,photo_credit,featured,last_verified,source,pills".split(",")
 CACHE = "data/geocode_cache.json"
 cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
 photos = json.load(open("data/photos.json")) if os.path.exists("data/photos.json") else {}
