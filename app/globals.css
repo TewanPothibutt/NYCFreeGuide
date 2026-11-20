@@ -518,3 +518,5 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .nav .support-pill { text-decoration: none; gap: 6px; align-items: center; border: 1px solid #f1dcb4; background: #fffaf0; color: #7c2d12; }
 .nav .support-pill:hover { background: #fff1db; color: #7c2d12; }
 @media (max-width: 640px) { .nav .support-pill { display: none; } }
+.support-kicker { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9a3412; margin-bottom: 2px; }
+.su-day .support-card { margin: 12px 0; }

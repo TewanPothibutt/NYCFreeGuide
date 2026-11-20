@@ -1,12 +1,13 @@
 "use client";
 import dynamic from "next/dynamic";
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import type { ClassCategory, FitnessClass, ShapeUpData } from "@/lib/shapeup-types";
 import { classFavKey } from "@/lib/shapeup-types";
 import { BOROUGHS } from "@/lib/site";
 import { useFavorites } from "./useFavorites";
 import CalendarButtons from "./CalendarButtons";
 import ShareButton from "./ShareButton";
+import { SupportCard } from "./Support";
 import { SITE_URL } from "@/lib/site";
 import type { CalEvent } from "@/lib/calendar";
 import type { ClassPlace } from "./ShapeUpMap";
@@ -146,6 +147,11 @@ export default function ShapeUpExplorer({ data }: { data: ShapeUpData }) {
     }
     return [...byKey.values()];
   }, [visible, filtered]);
+  // Ko-fi card goes after the 5th class shown (or the last one, if at least 3 are shown).
+  const supportAfter = useMemo(() => {
+    const all = groups.flatMap((g) => g.items);
+    return all.length >= 3 ? all[Math.min(4, all.length - 1)].id : null;
+  }, [groups]);
   const numberOf = useMemo(() => new Map(places.map((p) => [p.key, p.n])), [places]);
 
   const active = !!(q || borough || day || time || date || cat);
@@ -244,11 +250,13 @@ export default function ShapeUpExplorer({ data }: { data: ShapeUpData }) {
               <div key={g.key} className="su-day">
                 <h3 className="su-day-head">{longDay(g.key)}</h3>
                 {g.items.map((c) => {
+                  const support = c.id === supportAfter;
                   const tile = TILE[c.category];
                   const n = numberOf.get(placeKey(c));
                   const saved = fav.has(classFavKey(c.id));
                   return (
-                    <article key={c.id} className={`su-card${hl && hl === placeKey(c) ? " hl" : ""}${c.canceled ? " canceled" : ""}`}
+                    <Fragment key={c.id}>
+                    <article className={`su-card${hl && hl === placeKey(c) ? " hl" : ""}${c.canceled ? " canceled" : ""}`}
                       onMouseEnter={() => setHl(placeKey(c))} onMouseLeave={() => setHl(null)}>
                       <div className={`su-tile ${tile.cls}`} aria-hidden="true">
                         <span className="su-tile-kicker">Shape Up NYC</span>
@@ -279,6 +287,11 @@ export default function ShapeUpExplorer({ data }: { data: ShapeUpData }) {
                         </div>
                       </div>
                     </article>
+                    {support && (
+                      <SupportCard kicker="Community supported" title="Free fitness across NYC. No membership fees."
+                        text="NYCFreeGuide has no ads and no paywalls. If this helped you find a free yoga, Zumba or strength class this week, consider buying the guide a boba." />
+                    )}
+                    </Fragment>
                   );
                 })}
               </div>
