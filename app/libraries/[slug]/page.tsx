@@ -11,6 +11,7 @@ import Subway from "@/components/Subway";
 import Pills from "@/components/Pills";
 import ShareButton from "@/components/ShareButton";
 import { LibraryGrid, LibraryHours, LibraryMiniMap, LibraryStatusBanner } from "@/components/LibraryClient";
+import { SupportCard } from "@/components/Support";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -125,6 +126,8 @@ export default async function LibraryPage({ params }: Params) {
           </p>
         </div>
       </div>
+
+      <SupportCard />
 
       <h2 className="section-title">{l.status === "closed" ? "Open libraries nearby" : "More libraries nearby"}</h2>
       <LibraryGrid libraries={nearby(all, l)} />

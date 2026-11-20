@@ -11,6 +11,7 @@ import Pills from "@/components/Pills";
 import ShareButton from "@/components/ShareButton";
 import { CardGrid, HoursTable, MiniMap, SaveHeart } from "@/components/MuseumClient";
 import { admissionLine, badgeClass, directionsUrl, photoFor, place } from "@/components/museum-helpers";
+import { SupportCard } from "@/components/Support";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -148,6 +149,8 @@ export default async function MuseumPage({ params }: Params) {
           </p>
         </div>
       </div>
+
+      <SupportCard />
 
       <h2 className="section-title">More free museums nearby</h2>
       <CardGrid museums={nearby(all, m)} />

@@ -4,6 +4,9 @@ export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@nyc
 /** Kit (kit.com) signup form for the weekly email. Public ID, safe to commit. */
 export const KIT_FORM_ID = "10173687";
 
+/** Ko-fi "buy me a boba" page (price per item set on Ko-fi: $7). */
+export const KOFI_URL = "https://ko-fi.com/buymebbtea";
+
 export const BOROUGHS = [
   { name: "Manhattan", slug: "manhattan" },
   { name: "Brooklyn", slug: "brooklyn" },

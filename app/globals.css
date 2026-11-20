@@ -506,3 +506,15 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .cal-btns { display: inline-flex; gap: 12px; flex-wrap: wrap; }
 .su-card-actions .cal-btn { font-size: 12px; }
 .btn.ghost svg { margin-right: 6px; }
+
+/* Ko-fi support (components/Support.tsx) */
+.support-card { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 36px 0 8px; padding: 18px 20px; border: 1px solid #f1dcb4; border-radius: var(--radius); background: linear-gradient(135deg, #fffaf0, #fff6ec); }
+.support-emoji { font-size: 26px; line-height: 1; }
+.support-text { flex: 1 1 260px; }
+.support-text b { font-size: 15px; }
+.support-text p { margin: 2px 0 0; font-size: 14px; color: var(--ink-2); line-height: 1.5; }
+.support-btn { text-decoration: none; display: inline-flex; align-items: center; height: 38px; padding: 0 16px; border-radius: 999px; background: #c2410c; color: #fff; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.support-btn:hover { background: #9a3412; color: #fff; }
+.nav .support-pill { text-decoration: none; gap: 6px; align-items: center; border: 1px solid #f1dcb4; background: #fffaf0; color: #7c2d12; }
+.nav .support-pill:hover { background: #fff1db; color: #7c2d12; }
+@media (max-width: 640px) { .nav .support-pill { display: none; } }
