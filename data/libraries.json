@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-20T08:01",
+ "generatedAt": "2026-11-20T20:50",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -139,6 +139,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -432,8 +433,8 @@
    "accessibility": "Fully accessible",
    "hours": "Mon 10:00-18:00; Tue 10:00-18:00; Wed 10:00-18:00; Thu 10:00-18:00; Fri 10:00-18:00; Sat 10:00-17:00; Sun Closed",
    "status": "closed",
-   "statusNote": "Please note that Aguilar Library is temporarily closed for building improvements.",
-   "closedUntil": "",
+   "statusNote": "Aguilar Library will reopen on Monday, November 30, after a temporary closure to facilitate building improvements.",
+   "closedUntil": "2026-11-30",
    "closures": [],
    "notices": [],
    "subwayLines": [
@@ -1835,7 +1836,7 @@
    "website": "https://www.nypl.org/locations/clasons-point",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 10:00-19:00; Tue 10:00-19:00; Wed 10:00-19:00; Thu 10:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 14:00-19:00; Tue 10:00-19:00; Wed 10:00-19:00; Thu 10:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -3157,8 +3158,8 @@
    "accessibility": "Fully accessible",
    "hours": "Mon 10:00-20:00; Tue 10:00-19:00; Wed 10:00-20:00; Thu 10:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun 13:00-17:00",
    "status": "closed",
-   "statusNote": "Please note that Grand Concourse Library will temporarily close beginning Monday, November 9, for building maintenance. The branch is expected to reopen in late November.",
-   "closedUntil": "2026-12-01",
+   "statusNote": "Grand Concourse Library is temporarily closed for building maintenance. The branch will reopen on Monday, November 23.",
+   "closedUntil": "2026-11-23",
    "closures": [],
    "notices": [],
    "subwayLines": [
@@ -4035,7 +4036,13 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [],
+   "notices": [
+    {
+     "start": "2026-11-23",
+     "end": "2026-11-23",
+     "note": "The Jerome Park Library will have a delayed opening on Monday, November 23rd, 2026. We will be open from 2 p.m. to 7 p.m."
+    }
+   ],
    "subwayLines": [
     "4",
     "B",
@@ -5051,7 +5058,13 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [],
+   "notices": [
+    {
+     "start": "2026-11-23",
+     "end": "2026-11-23",
+     "note": "The Morris Park Library will have a delayed opening Monday, November 23 for 2 PM. We will be open from 2 PM - 7 PM."
+    }
+   ],
    "subwayLines": [],
    "description": "The Morris Park branch became the neighborhood’s first library when it opened July 21, 2006. The 6,600-square-foot, two-level branch houses a collection of 25,000 adult, young adult and children books, audio recordings, and resources in English, Italian, Albanian, and Chinese.",
    "amenities": [
@@ -5131,7 +5144,13 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [],
+   "notices": [
+    {
+     "start": "2026-11-23",
+     "end": "2026-11-23",
+     "note": "Mosholu Library will have a delayed opening on Monday, November 23rd. The branch will open at 2PM."
+    }
+   ],
    "subwayLines": [
     "D"
    ],
@@ -6698,7 +6717,13 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [],
+   "notices": [
+    {
+     "start": "2026-11-23",
+     "end": "2026-11-23",
+     "note": "Sedgwick Library will have a delayed opening on Monday, November 23. The library will open at 2 PM."
+    }
+   ],
    "subwayLines": [
     "4"
    ],
@@ -7034,7 +7059,13 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [],
+   "notices": [
+    {
+     "start": "2026-11-23",
+     "end": "2026-11-23",
+     "note": "Spuyten Duyvil Library will have a delayed opening on Monday, November 23rd. The branch will open at 2PM."
+    }
+   ],
    "subwayLines": [],
    "description": "The Spuyten Duyvil Branch of The New York Public Library is located in the Riverdale section of the Bronx, one block west of the Henry Hudson Parkway. The branch's name comes from the Dutch Spuit den Duyvil, loosely translated as the \"Devil's Spate,\" which was the name 17th-century Dutch settlers gave to a now extinct waterway separating the northern tip of Manhattan from the Bronx mainland.",
    "amenities": [
@@ -8320,7 +8351,13 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [],
+   "notices": [
+    {
+     "start": "2026-11-23",
+     "end": "2026-11-23",
+     "note": "Woodlawn Heights Library will have a delayed opening on Monday, November 23rd. The branch will open at 2PM."
+    }
+   ],
    "subwayLines": [],
    "description": "The Woodlawn Heights Branch of The New York Public Library is a cozy one-floor branch. It houses materials for adults, young adults, and children.",
    "amenities": [
@@ -8459,8 +8496,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-11-20T08:01-05:00",
-   "by": "mac"
+   "at": "2026-11-20T20:50+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-11-20T08:01-05:00",
@@ -8472,13 +8509,38 @@
   }
  },
  "lastRun": {
-  "at": "2026-11-20T08:01-05:00",
-  "by": "mac",
+  "at": "2026-11-20T20:50+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
  "changeLog": [
+  {
+   "at": "2026-11-20T20:50+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Aguilar Library",
+   "slug": "aguilar-library",
+   "text": "Closure notice changed: Aguilar Library will reopen on Monday, November 30, after a temporary closure to facilitate building improvements."
+  },
+  {
+   "at": "2026-11-20T20:50+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Clason's Point Library",
+   "slug": "clasons-point-library",
+   "text": "Hours changed: Mon 10:00-19:00 -> 14:00-19:00"
+  },
+  {
+   "at": "2026-11-20T20:50+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Grand Concourse Library",
+   "slug": "grand-concourse-library",
+   "text": "Closure notice changed: Grand Concourse Library is temporarily closed for building maintenance. The branch will reopen on Monday, November 23."
+  },
   {
    "at": "2026-11-19T09:11-05:00",
    "by": "mac",
