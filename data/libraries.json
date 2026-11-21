@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-21T09:00",
+ "generatedAt": "2026-11-21T19:52",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -139,6 +139,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -989,7 +990,13 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [],
+   "notices": [
+    {
+     "start": "2026-11-23",
+     "end": "2026-11-23",
+     "note": "Belmont Library and Enrico Fermi Cultural Center will have a delayed opening on Monday, November 23. We will reopen at 2PM."
+    }
+   ],
    "subwayLines": [],
    "description": "The Belmont Branch of The New York Public Library, located in the heart of the Little Italy of the Bronx, has been serving the public since 1981. Also known as The Enrico Fermi Cultural Center, the three-floor branch was built as a result of the local community's strong desire and tireless efforts to create a facility dedicated to Italian-American heritage.",
    "amenities": [
@@ -8495,8 +8502,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-11-21T09:00-05:00",
-   "by": "mac"
+   "at": "2026-11-21T19:52+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-11-21T09:00-05:00",
@@ -8508,9 +8515,10 @@
   }
  },
  "lastRun": {
-  "at": "2026-11-21T09:00-05:00",
-  "by": "mac",
+  "at": "2026-11-21T19:52+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
