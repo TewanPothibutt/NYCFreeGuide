@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-23T08:01",
+ "generatedAt": "2026-11-24T00:29",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -139,6 +139,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -184,7 +185,7 @@
    "slug": "125th-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-125th-street",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -236,7 +237,7 @@
    "slug": "53rd-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-53rd-street",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -290,7 +291,7 @@
    "slug": "58th-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-58th-street",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -337,7 +338,7 @@
    "slug": "67th-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-67th-street",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -379,7 +380,7 @@
    "slug": "96th-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-96th-street",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -450,7 +451,7 @@
    "slug": "aguilar-library",
    "unconfirmedDays": [],
    "id": "NYPL-aguilar",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -494,7 +495,7 @@
    "slug": "allerton-library",
    "unconfirmedDays": [],
    "id": "NYPL-allerton",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -550,7 +551,7 @@
    "slug": "andrew-heiskell-braille-and-talking-book-library",
    "unconfirmedDays": [],
    "id": "NYPL-heiskell",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -758,7 +759,7 @@
    "slug": "battery-park-city-library",
    "unconfirmedDays": [],
    "id": "NYPL-battery-park-city",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -863,7 +864,7 @@
    "slug": "baychester-library",
    "unconfirmedDays": [],
    "id": "NYPL-baychester",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -989,13 +990,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-23",
-     "end": "2026-11-23",
-     "note": "Belmont Library and Enrico Fermi Cultural Center will have a delayed opening on Monday, November 23. We will reopen at 2PM."
-    }
-   ],
+   "notices": [],
    "subwayLines": [],
    "description": "The Belmont Branch of The New York Public Library, located in the heart of the Little Italy of the Bronx, has been serving the public since 1981. Also known as The Enrico Fermi Cultural Center, the three-floor branch was built as a result of the local community's strong desire and tireless efforts to create a facility dedicated to Italian-American heritage.",
    "amenities": [
@@ -1009,7 +1004,7 @@
    "slug": "belmont-library-and-enrico-fermi-cultural-center",
    "unconfirmedDays": [],
    "id": "NYPL-belmont",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -1057,7 +1052,7 @@
    "slug": "bloomingdale-library",
    "unconfirmedDays": [],
    "id": "NYPL-bloomingdale",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -1303,7 +1298,7 @@
    "slug": "bronx-library-center",
    "unconfirmedDays": [],
    "id": "NYPL-bronx-library-center",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -1585,7 +1580,7 @@
    "slug": "castle-hill-library",
    "unconfirmedDays": [],
    "id": "NYPL-castle-hill",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -1699,7 +1694,7 @@
    "slug": "charleston-library",
    "unconfirmedDays": [],
    "id": "NYPL-charleston",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -1750,7 +1745,7 @@
    "slug": "chatham-square-library",
    "unconfirmedDays": [],
    "id": "NYPL-chatham-square",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -1791,7 +1786,7 @@
    "slug": "city-island-library",
    "unconfirmedDays": [],
    "id": "NYPL-city-island",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -1841,7 +1836,7 @@
    "website": "https://www.nypl.org/locations/clasons-point",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 14:00-19:00; Tue 10:00-19:00; Wed 10:00-19:00; Thu 10:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 10:00-19:00; Tue 10:00-19:00; Wed 10:00-19:00; Thu 10:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -1868,7 +1863,7 @@
    "slug": "clasons-point-library",
    "unconfirmedDays": [],
    "id": "NYPL-clasons-point",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -1946,7 +1941,7 @@
    "slug": "columbus-library",
    "unconfirmedDays": [],
    "id": "NYPL-columbus",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -2097,7 +2092,7 @@
    "slug": "countee-cullen-library",
    "unconfirmedDays": [],
    "id": "NYPL-countee-cullen",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -2285,7 +2280,7 @@
    "slug": "dongan-hills-library",
    "unconfirmedDays": [],
    "id": "NYPL-dongan-hills",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -2491,7 +2486,7 @@
    "slug": "eastchester-library",
    "unconfirmedDays": [],
    "id": "NYPL-eastchester",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -2564,7 +2559,7 @@
    "slug": "edenwald-library",
    "unconfirmedDays": [],
    "id": "NYPL-edenwald",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -2646,7 +2641,7 @@
    "slug": "epiphany-library",
    "unconfirmedDays": [],
    "id": "NYPL-epiphany",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -2929,7 +2924,7 @@
    "slug": "fort-washington-library",
    "unconfirmedDays": [],
    "id": "NYPL-fort-washington",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -2971,7 +2966,7 @@
    "slug": "francis-martin-library",
    "unconfirmedDays": [],
    "id": "NYPL-francis-martin",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -3048,7 +3043,7 @@
    "slug": "george-bruce-library",
    "unconfirmedDays": [],
    "id": "NYPL-george-bruce",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -3188,7 +3183,7 @@
    "slug": "grand-concourse-library",
    "unconfirmedDays": [],
    "id": "NYPL-grand-concourse",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -3264,7 +3259,7 @@
    "slug": "great-kills-library",
    "unconfirmedDays": [],
    "id": "NYPL-great-kills",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -3341,7 +3336,7 @@
    "slug": "hamilton-fish-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-hamilton-fish-park",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -3388,7 +3383,7 @@
    "slug": "hamilton-grange-library",
    "unconfirmedDays": [],
    "id": "NYPL-hamilton-grange",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -3434,7 +3429,7 @@
    "slug": "harlem-library",
    "unconfirmedDays": [],
    "id": "NYPL-harlem",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -3477,7 +3472,7 @@
    "slug": "harry-belafonte-115th-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-115th-street",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -3517,7 +3512,7 @@
    "slug": "high-bridge-library",
    "unconfirmedDays": [],
    "id": "NYPL-high-bridge",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -3731,7 +3726,7 @@
    "slug": "hudson-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-hudson-park",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -3771,7 +3766,7 @@
    "slug": "huguenot-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-huguenot-park",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -3852,7 +3847,7 @@
    "slug": "hunts-point-library",
    "unconfirmedDays": [],
    "id": "NYPL-hunts-point",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -3895,7 +3890,7 @@
    "slug": "inwood-library-joseph-and-sheila-rosenblatt-building",
    "unconfirmedDays": [],
    "id": "NYPL-inwood",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -4021,7 +4016,7 @@
    "slug": "jefferson-market-library",
    "unconfirmedDays": [],
    "id": "NYPL-jefferson-market",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -4047,13 +4042,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-23",
-     "end": "2026-11-23",
-     "note": "The Jerome Park Library will have a delayed opening on Monday, November 23rd, 2026. We will be open from 2 p.m. to 7 p.m."
-    }
-   ],
+   "notices": [],
    "subwayLines": [
     "4",
     "B",
@@ -4071,7 +4060,7 @@
    "slug": "jerome-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-jerome-park",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -4234,13 +4223,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-23",
-     "end": "2026-11-23",
-     "note": "Kingsbridge library will have a delayed opening Today, Monday, November 23rd. The branch will open at 2PM ."
-    }
-   ],
+   "notices": [],
    "subwayLines": [
     "1"
    ],
@@ -4257,7 +4240,7 @@
    "slug": "kingsbridge-library",
    "unconfirmedDays": [],
    "id": "NYPL-kingsbridge",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -4300,7 +4283,7 @@
    "slug": "kips-bay-library",
    "unconfirmedDays": [],
    "id": "NYPL-kips-bay",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -4588,7 +4571,7 @@
    "slug": "macombs-bridge-library",
    "unconfirmedDays": [],
    "id": "NYPL-macombs-bridge",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -4734,7 +4717,7 @@
    "slug": "mariners-harbor-library",
    "unconfirmedDays": [],
    "id": "NYPL-mariners-harbor",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -4874,7 +4857,7 @@
    "slug": "melrose-library",
    "unconfirmedDays": [],
    "id": "NYPL-melrose",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -5049,7 +5032,7 @@
    "slug": "morningside-heights-library",
    "unconfirmedDays": [],
    "id": "NYPL-morningside-heights",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -5075,13 +5058,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-23",
-     "end": "2026-11-23",
-     "note": "The Morris Park Library will have a delayed opening Monday, November 23 for 2 PM. We will be open from 2 PM - 7 PM."
-    }
-   ],
+   "notices": [],
    "subwayLines": [],
    "description": "The Morris Park branch became the neighborhood’s first library when it opened July 21, 2006. The 6,600-square-foot, two-level branch houses a collection of 25,000 adult, young adult and children books, audio recordings, and resources in English, Italian, Albanian, and Chinese.",
    "amenities": [
@@ -5096,7 +5073,7 @@
    "slug": "morris-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-morris-park",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -5135,7 +5112,7 @@
    "slug": "morrisania-library",
    "unconfirmedDays": [],
    "id": "NYPL-morrisania",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -5161,13 +5138,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-23",
-     "end": "2026-11-23",
-     "note": "Mosholu Library will have a delayed opening on Monday, November 23rd. The branch will open at 2PM."
-    }
-   ],
+   "notices": [],
    "subwayLines": [
     "D"
    ],
@@ -5182,7 +5153,7 @@
    "slug": "mosholu-library",
    "unconfirmedDays": [],
    "id": "NYPL-mosholu",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -5227,7 +5198,7 @@
    "slug": "mott-haven-library",
    "unconfirmedDays": [],
    "id": "NYPL-mott-haven",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -5277,7 +5248,7 @@
    "slug": "muhlenberg-library",
    "unconfirmedDays": [],
    "id": "NYPL-muhlenberg",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -5331,7 +5302,7 @@
    "slug": "mulberry-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-mulberry-street",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -5384,7 +5355,7 @@
    "slug": "new-amsterdam-library",
    "unconfirmedDays": [],
    "id": "NYPL-new-amsterdam",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -5426,7 +5397,7 @@
    "slug": "new-dorp-library",
    "unconfirmedDays": [],
    "id": "NYPL-new-dorp",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -5604,7 +5575,7 @@
    "slug": "ottendorfer-library",
    "unconfirmedDays": [],
    "id": "NYPL-ottendorfer",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -5796,7 +5767,7 @@
    "slug": "parkchester-library",
    "unconfirmedDays": [],
    "id": "NYPL-parkchester",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -5840,7 +5811,7 @@
    "slug": "pelham-bay-library",
    "unconfirmedDays": [],
    "id": "NYPL-pelham-bay",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -5884,7 +5855,7 @@
    "slug": "pelham-parkway-van-nest-library",
    "unconfirmedDays": [],
    "id": "NYPL-pelham-parkway-van-nest",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -6022,7 +5993,7 @@
    "slug": "port-richmond-library",
    "unconfirmedDays": [],
    "id": "NYPL-port-richmond",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -6290,7 +6261,7 @@
    "slug": "richmondtown-library",
    "unconfirmedDays": [],
    "id": "NYPL-richmondtown",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -6363,7 +6334,7 @@
    "slug": "riverdale-library",
    "unconfirmedDays": [],
    "id": "NYPL-riverdale",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -6412,7 +6383,7 @@
    "slug": "riverside-library",
    "unconfirmedDays": [],
    "id": "NYPL-riverside",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -6482,7 +6453,7 @@
    "slug": "roosevelt-island-library",
    "unconfirmedDays": [],
    "id": "NYPL-roosevelt-island",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -6668,7 +6639,7 @@
    "slug": "schomburg-center-for-research-in-black-culture",
    "unconfirmedDays": [],
    "id": "NYPL-schomburg",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -6729,13 +6700,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-23",
-     "end": "2026-11-23",
-     "note": "Sedgwick Library will have a delayed opening on Monday, November 23. The library will open at 2 PM."
-    }
-   ],
+   "notices": [],
    "subwayLines": [
     "4"
    ],
@@ -6751,7 +6716,7 @@
    "slug": "sedgwick-library",
    "unconfirmedDays": [],
    "id": "NYPL-sedgwick",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -6799,7 +6764,7 @@
    "slug": "seward-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-seward-park",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -6875,7 +6840,7 @@
    "slug": "soundview-library",
    "unconfirmedDays": [],
    "id": "NYPL-soundview",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -6916,7 +6881,7 @@
    "slug": "south-beach-library",
    "unconfirmedDays": [],
    "id": "NYPL-south-beach",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -7071,13 +7036,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-23",
-     "end": "2026-11-23",
-     "note": "Spuyten Duyvil Library will have a delayed opening on Monday, November 23rd. The branch will open at 2PM."
-    }
-   ],
+   "notices": [],
    "subwayLines": [],
    "description": "The Spuyten Duyvil Branch of The New York Public Library is located in the Riverdale section of the Bronx, one block west of the Henry Hudson Parkway. The branch's name comes from the Dutch Spuit den Duyvil, loosely translated as the \"Devil's Spate,\" which was the name 17th-century Dutch settlers gave to a now extinct waterway separating the northern tip of Manhattan from the Bronx mainland.",
    "amenities": [
@@ -7093,7 +7052,7 @@
    "slug": "spuyten-duyvil-library",
    "unconfirmedDays": [],
    "id": "NYPL-spuyten-duyvil",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7135,7 +7094,7 @@
    "slug": "st-agnes-library",
    "unconfirmedDays": [],
    "id": "NYPL-st-agnes",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7176,7 +7135,7 @@
    "slug": "st-george-library-center",
    "unconfirmedDays": [],
    "id": "NYPL-st-george-library-center",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7217,7 +7176,7 @@
    "slug": "stapleton-library",
    "unconfirmedDays": [],
    "id": "NYPL-stapleton",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7274,7 +7233,7 @@
    "slug": "stavros-niarchos-foundation-library-snfl",
    "unconfirmedDays": [],
    "id": "NYPL-snfl",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -7366,7 +7325,7 @@
    "slug": "stephen-a-schwarzman-building",
    "unconfirmedDays": [],
    "id": "NYPL-schwarzman",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -7513,7 +7472,7 @@
    "slug": "terence-cardinal-cooke-cathedral-library",
    "unconfirmedDays": [],
    "id": "NYPL-cathedral",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7563,7 +7522,7 @@
    "slug": "the-new-york-public-library-for-the-performing-arts",
    "unconfirmedDays": [],
    "id": "NYPL-lpa",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7603,7 +7562,7 @@
    "slug": "throgs-neck-library",
    "unconfirmedDays": [],
    "id": "NYPL-throgs-neck",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7643,7 +7602,7 @@
    "slug": "todt-hill-westerleigh-library",
    "unconfirmedDays": [],
    "id": "NYPL-todt-hill-westerleigh",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7684,7 +7643,7 @@
    "slug": "tompkins-square-library",
    "unconfirmedDays": [],
    "id": "NYPL-tompkins-square",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7724,7 +7683,7 @@
    "slug": "tottenville-library",
    "unconfirmedDays": [],
    "id": "NYPL-tottenville",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7765,7 +7724,7 @@
    "slug": "tremont-library",
    "unconfirmedDays": [],
    "id": "NYPL-tremont",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -7841,7 +7800,7 @@
    "slug": "van-cortlandt-library-arline-schwarzman-building",
    "unconfirmedDays": [],
    "id": "NYPL-van-cortlandt",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7878,7 +7837,7 @@
    "slug": "wakefield-library",
    "unconfirmedDays": [],
    "id": "NYPL-wakefield",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -7963,7 +7922,7 @@
    "slug": "washington-heights-library",
    "unconfirmedDays": [],
    "id": "NYPL-washington-heights",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -8042,7 +8001,7 @@
    "slug": "webster-library",
    "unconfirmedDays": [],
    "id": "NYPL-webster",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -8085,7 +8044,7 @@
    "slug": "west-farms-library",
    "unconfirmedDays": [],
    "id": "NYPL-west-farms",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -8125,7 +8084,7 @@
    "slug": "west-new-brighton-library",
    "unconfirmedDays": [],
    "id": "NYPL-west-new-brighton",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -8169,7 +8128,7 @@
    "slug": "westchester-square-library",
    "unconfirmedDays": [],
    "id": "NYPL-westchester-square",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -8363,13 +8322,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-23",
-     "end": "2026-11-23",
-     "note": "Woodlawn Heights Library will have a delayed opening on Monday, November 23rd. The branch will open at 2PM."
-    }
-   ],
+   "notices": [],
    "subwayLines": [],
    "description": "The Woodlawn Heights Branch of The New York Public Library is a cozy one-floor branch. It houses materials for adults, young adults, and children.",
    "amenities": [
@@ -8382,7 +8335,7 @@
    "slug": "woodlawn-heights-library",
    "unconfirmedDays": [],
    "id": "NYPL-woodlawn-heights",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -8441,13 +8394,7 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [
-    {
-     "start": "2026-11-23",
-     "end": "2026-11-23",
-     "note": "The Woodstock Library will be open from 2 pm to 6 pm on November 23, 2026. Sorry for the inconvenience."
-    }
-   ],
+   "notices": [],
    "subwayLines": [
     "2",
     "5"
@@ -8464,7 +8411,7 @@
    "slug": "woodstock-library",
    "unconfirmedDays": [],
    "id": "NYPL-woodstock",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -8509,13 +8456,13 @@
    "slug": "yorkville-library",
    "unconfirmedDays": [],
    "id": "NYPL-yorkville",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   }
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-11-23T08:01-05:00",
-   "by": "mac"
+   "at": "2026-11-24T00:29+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-11-23T08:01-05:00",
@@ -8527,13 +8474,22 @@
   }
  },
  "lastRun": {
-  "at": "2026-11-23T08:01-05:00",
-  "by": "mac",
+  "at": "2026-11-24T00:29+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
  "changeLog": [
+  {
+   "at": "2026-11-24T00:29+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Clason's Point Library",
+   "slug": "clasons-point-library",
+   "text": "Hours changed: Mon 14:00-19:00 -> 10:00-19:00"
+  },
   {
    "at": "2026-11-23T08:01-05:00",
    "by": "mac",
