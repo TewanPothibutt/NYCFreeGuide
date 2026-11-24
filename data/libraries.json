@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-24T00:29",
+ "generatedAt": "2026-11-24T08:02",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -139,7 +139,6 @@
   "QPL": ""
  },
  "staleSystems": [
-  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -416,7 +415,7 @@
    "slug": "adams-street-library",
    "unconfirmedDays": [],
    "id": "BPL-adams-street",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -584,7 +583,7 @@
    "slug": "arlington-library",
    "unconfirmedDays": [],
    "id": "BPL-arlington",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -793,7 +792,7 @@
    "slug": "bay-ridge-library",
    "unconfirmedDays": [],
    "id": "BPL-bay-ridge",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -932,7 +931,7 @@
    "slug": "bedford-library",
    "unconfirmedDays": [],
    "id": "BPL-bedford",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -1086,7 +1085,7 @@
    "slug": "borough-park-library",
    "unconfirmedDays": [],
    "id": "BPL-borough-park",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -1185,7 +1184,7 @@
    "slug": "brighton-beach-library",
    "unconfirmedDays": [],
    "id": "BPL-brighton-beach",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -1340,7 +1339,7 @@
    "slug": "brooklyn-heights-library",
    "unconfirmedDays": [],
    "id": "BPL-brooklyn-heights",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -1376,7 +1375,7 @@
    "slug": "brower-park-library",
    "unconfirmedDays": [],
    "id": "BPL-brower-park",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -1413,7 +1412,7 @@
    "slug": "brownsville-library",
    "unconfirmedDays": [],
    "id": "BPL-brownsville",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -1450,7 +1449,7 @@
    "slug": "bushwick-library",
    "unconfirmedDays": [],
    "id": "BPL-bushwick",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -1517,7 +1516,7 @@
    "slug": "canarsie-library",
    "unconfirmedDays": [],
    "id": "BPL-canarsie",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -1548,7 +1547,7 @@
    "slug": "carroll-gardens-library",
    "unconfirmedDays": [],
    "id": "BPL-carroll-gardens",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -1614,7 +1613,7 @@
    "slug": "center-for-brooklyn-history",
    "unconfirmedDays": [],
    "id": "BPL-center-for-brooklyn-history",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -1650,7 +1649,7 @@
    "slug": "central-library",
    "unconfirmedDays": [],
    "id": "BPL-central",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -1821,7 +1820,7 @@
    "slug": "clarendon-library",
    "unconfirmedDays": [],
    "id": "BPL-clarendon",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -1898,7 +1897,7 @@
    "slug": "clinton-hill-library",
    "unconfirmedDays": [],
    "id": "BPL-clinton-hill",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -1977,7 +1976,7 @@
    "slug": "coney-island-library",
    "unconfirmedDays": [],
    "id": "BPL-coney-island",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -2045,7 +2044,7 @@
    "slug": "cortelyou-library",
    "unconfirmedDays": [],
    "id": "BPL-cortelyou",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -2164,7 +2163,7 @@
    "slug": "crown-heights-library",
    "unconfirmedDays": [],
    "id": "BPL-crown-heights",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -2201,7 +2200,7 @@
    "slug": "cypress-hills-library",
    "unconfirmedDays": [],
    "id": "BPL-cypress-hills",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -2238,7 +2237,7 @@
    "slug": "dekalb-library",
    "unconfirmedDays": [],
    "id": "BPL-dekalb",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -2343,7 +2342,7 @@
    "slug": "dyker-library",
    "unconfirmedDays": [],
    "id": "BPL-dyker",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -2409,7 +2408,7 @@
    "slug": "east-flatbush-library",
    "unconfirmedDays": [],
    "id": "BPL-east-flatbush",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -2520,7 +2519,7 @@
    "slug": "eastern-parkway-library",
    "unconfirmedDays": [],
    "id": "BPL-eastern-parkway",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -2745,7 +2744,7 @@
    "slug": "flatbush-library",
    "unconfirmedDays": [],
    "id": "BPL-flatbush",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -2777,7 +2776,7 @@
    "slug": "flatlands-library",
    "unconfirmedDays": [],
    "id": "BPL-flatlands",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -2883,7 +2882,7 @@
    "slug": "fort-hamilton-library",
    "unconfirmedDays": [],
    "id": "BPL-fort-hamilton",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -3079,7 +3078,7 @@
    "slug": "gerritsen-beach-library",
    "unconfirmedDays": [],
    "id": "BPL-gerritsen-beach",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -3217,7 +3216,7 @@
    "slug": "gravesend-library",
    "unconfirmedDays": [],
    "id": "BPL-gravesend",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -3294,7 +3293,7 @@
    "slug": "greenpoint-library-and-environmental-education-center",
    "unconfirmedDays": [],
    "id": "BPL-greenpoint",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -3549,7 +3548,7 @@
    "slug": "highlawn-library",
    "unconfirmedDays": [],
    "id": "BPL-highlawn",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -3643,7 +3642,7 @@
    "slug": "homecrest-library",
    "unconfirmedDays": [],
    "id": "BPL-homecrest",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -3960,7 +3959,7 @@
    "slug": "jamaica-bay-library",
    "unconfirmedDays": [],
    "id": "BPL-jamaica-bay",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -4094,7 +4093,7 @@
    "slug": "kensington-library",
    "unconfirmedDays": [],
    "id": "BPL-kensington",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -4162,7 +4161,7 @@
    "slug": "kings-bay-library",
    "unconfirmedDays": [],
    "id": "BPL-kings-bay",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -4197,7 +4196,7 @@
    "slug": "kings-highway-library",
    "unconfirmedDays": [],
    "id": "BPL-kings-highway",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -4447,7 +4446,7 @@
    "slug": "leonard-library",
    "unconfirmedDays": [],
    "id": "BPL-leonard",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -4490,7 +4489,7 @@
    "slug": "library-for-arts-and-culture",
    "unconfirmedDays": [],
    "id": "BPL-library-for-arts-and-culture",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -4607,7 +4606,7 @@
    "slug": "macon-library",
    "unconfirmedDays": [],
    "id": "BPL-macon",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -4641,7 +4640,7 @@
    "slug": "mapleton-library",
    "unconfirmedDays": [],
    "id": "BPL-mapleton",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -4675,7 +4674,7 @@
    "slug": "marcy-library",
    "unconfirmedDays": [],
    "id": "BPL-marcy",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -4814,7 +4813,7 @@
    "slug": "mckinley-park-library",
    "unconfirmedDays": [],
    "id": "BPL-mckinley-park",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -4923,7 +4922,7 @@
    "slug": "midwood-library",
    "unconfirmedDays": [],
    "id": "BPL-midwood",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -4958,7 +4957,7 @@
    "slug": "mill-basin-library",
    "unconfirmedDays": [],
    "id": "BPL-mill-basin",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -5431,7 +5430,7 @@
    "slug": "new-lots-interim-library",
    "unconfirmedDays": [],
    "id": "BPL-new-lots",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -5465,7 +5464,7 @@
    "slug": "new-utrecht-library",
    "unconfirmedDays": [],
    "id": "BPL-new-utrecht",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -5652,7 +5651,7 @@
    "slug": "pacific-library",
    "unconfirmedDays": [],
    "id": "BPL-pacific",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -5688,7 +5687,7 @@
    "slug": "paerdegat-library",
    "unconfirmedDays": [],
    "id": "BPL-paerdegat",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -5723,7 +5722,7 @@
    "slug": "park-slope-library",
    "unconfirmedDays": [],
    "id": "BPL-park-slope",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -5832,8 +5831,13 @@
    "closedUntil": "",
    "closures": [
     {
-     "start": "2026-11-23",
+     "start": "2026-11-24",
      "end": "2026-11-28",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-11-30",
+     "end": "2026-11-30",
      "note": "Holiday or special closing"
     }
    ],
@@ -6524,7 +6528,7 @@
    "slug": "rugby-library",
    "unconfirmedDays": [],
    "id": "BPL-rugby",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -6559,7 +6563,7 @@
    "slug": "ryder-library",
    "unconfirmedDays": [],
    "id": "BPL-ryder",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "BPL",
@@ -6594,7 +6598,7 @@
    "slug": "saratoga-library",
    "unconfirmedDays": [],
    "id": "BPL-saratoga",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -6799,7 +6803,7 @@
    "slug": "sheepshead-bay-library",
    "unconfirmedDays": [],
    "id": "BPL-sheepshead-bay",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7010,7 +7014,7 @@
    "slug": "spring-creek-library",
    "unconfirmedDays": [],
    "id": "BPL-spring-creek",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7361,7 +7365,7 @@
    "slug": "stone-avenue-library",
    "unconfirmedDays": [],
    "id": "BPL-stone-avenue",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -7430,7 +7434,7 @@
    "slug": "sunset-park-library",
    "unconfirmedDays": [],
    "id": "BPL-sunset-park",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7757,7 +7761,7 @@
    "slug": "ulmer-park-library",
    "unconfirmedDays": [],
    "id": "BPL-ulmer-park",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7877,7 +7881,7 @@
    "slug": "walt-whitman-library",
    "unconfirmedDays": [],
    "id": "BPL-walt-whitman",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -7959,7 +7963,7 @@
    "slug": "washington-irving-library",
    "unconfirmedDays": [],
    "id": "BPL-washington-irving",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "NYPL",
@@ -8196,7 +8200,7 @@
    "slug": "williamsburgh-library",
    "unconfirmedDays": [],
    "id": "BPL-williamsburgh",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -8262,7 +8266,7 @@
    "slug": "windsor-terrace-library",
    "unconfirmedDays": [],
    "id": "BPL-windsor-terrace",
-   "lastChecked": "2026-11-23"
+   "lastChecked": "2026-11-24"
   },
   {
    "system": "QPL",
@@ -8461,11 +8465,11 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-11-24T00:29+00:00",
-   "by": "github"
+   "at": "2026-11-24T08:02-05:00",
+   "by": "mac"
   },
   "BPL": {
-   "at": "2026-11-23T08:01-05:00",
+   "at": "2026-11-24T08:02-05:00",
    "by": "mac"
   },
   "QPL": {
@@ -8474,10 +8478,9 @@
   }
  },
  "lastRun": {
-  "at": "2026-11-24T00:29+00:00",
-  "by": "github",
+  "at": "2026-11-24T08:02-05:00",
+  "by": "mac",
   "stale": [
-   "BPL",
    "QPL"
   ]
  },
