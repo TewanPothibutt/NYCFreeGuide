@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T08:02",
+ "generatedAt": "2026-11-28T20:39",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -139,6 +139,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -2419,7 +2420,13 @@
    "statusNote": "",
    "closedUntil": "",
    "closures": [],
-   "notices": [],
+   "notices": [
+    {
+     "start": "2026-12-02",
+     "end": "2026-12-02",
+     "note": "Please note that this location will open at 2:00 PM on 12/02/2026."
+    }
+   ],
    "subwayLines": [],
    "description": "The Edenwald Branch of The New York Public Library is a medium-sized library located on East 233rd Street and DeReimer Avenue near Seton Falls Park in the Bronx. Located in a multiethnic community, the branch serves a predominantly African-American and Caribbean community.",
    "amenities": [
@@ -7949,8 +7956,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-11-28T08:02-05:00",
-   "by": "mac"
+   "at": "2026-11-28T20:39+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-11-28T08:02-05:00",
@@ -7962,9 +7969,10 @@
   }
  },
  "lastRun": {
-  "at": "2026-11-28T08:02-05:00",
-  "by": "mac",
+  "at": "2026-11-28T20:39+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },

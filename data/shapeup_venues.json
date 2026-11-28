@@ -22,6 +22,13 @@
   "parkUrl": "",
   "accessibleRooms": []
  },
+ "40.591983,-74.139472": {
+  "park": "Blood Root Valley",
+  "address": "",
+  "borough": "Staten Island",
+  "parkUrl": "https://www.nycgovparks.org/parks/R129",
+  "accessibleRooms": []
+ },
  "40.592904,-73.988698": {
   "park": "Brooklyn Public Library - Ulmer Park",
   "address": "2602 Bath Avenue, Brooklyn, NY 11214",
@@ -257,6 +264,13 @@
   "parkUrl": "https://www.nycgovparks.org/parks/m391",
   "accessibleRooms": []
  },
+ "40.719799,-73.981796": {
+  "park": "Hamilton Fish Park",
+  "address": "",
+  "borough": "Manhattan",
+  "parkUrl": "https://www.nycgovparks.org/parks/M033",
+  "accessibleRooms": []
+ },
  "40.720100,-73.949997": {
   "park": "McCarren Play Center",
   "address": "776 Lorimer Street",
@@ -410,6 +424,13 @@
   "parkUrl": "",
   "accessibleRooms": []
  },
+ "40.764906,-73.959141": {
+  "park": "NYPL - 67th Street Library",
+  "address": "",
+  "borough": "Manhattan",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
  "40.771500,-73.988502": {
   "park": "Gertrude Ederle Recreation Center",
   "address": "232 W. 60th St.",
@@ -454,6 +475,13 @@
   "address": "158 E 115th st New York, New York United States, 10029",
   "borough": "Manhattan",
   "parkUrl": "",
+  "accessibleRooms": []
+ },
+ "40.800692,-73.973306": {
+  "park": "Riverside Park",
+  "address": "",
+  "borough": "Manhattan",
+  "parkUrl": "https://www.nycgovparks.org/parks/M072",
   "accessibleRooms": []
  },
  "40.805023,-73.944984": {
