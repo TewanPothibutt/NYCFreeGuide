@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T08:02",
+ "generatedAt": "2026-12-04T21:17",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -139,6 +139,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -440,13 +441,7 @@
    "statusNote": "",
    "closedUntil": "",
    "closures": [],
-   "notices": [
-    {
-     "start": "2026-12-04",
-     "end": "2026-12-04",
-     "note": "Please note: Allerton Library will open at 12:30pm on Friday, December 4, 2026."
-    }
-   ],
+   "notices": [],
    "subwayLines": [
     "2",
     "5"
@@ -1214,13 +1209,7 @@
    "statusNote": "",
    "closedUntil": "",
    "closures": [],
-   "notices": [
-    {
-     "start": "2026-12-04",
-     "end": "2026-12-04",
-     "note": "The Bronx Library Center will have a delayed opening of 12:30 PM on 12/04/26."
-    }
-   ],
+   "notices": [],
    "subwayLines": [
     "4",
     "B",
@@ -7972,8 +7961,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-12-04T08:02-05:00",
-   "by": "mac"
+   "at": "2026-12-04T21:17+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-12-04T08:02-05:00",
@@ -7985,9 +7974,10 @@
   }
  },
  "lastRun": {
-  "at": "2026-12-04T08:02-05:00",
-  "by": "mac",
+  "at": "2026-12-04T21:17+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
