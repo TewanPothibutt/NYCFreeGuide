@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T08:02",
+ "generatedAt": "2026-12-08T23:51",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -139,6 +139,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -6078,7 +6079,7 @@
    "website": "https://www.nypl.org/locations/roosevelt-island",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 10:00-20:00; Tue 10:00-18:00; Wed 10:00-20:00; Thu 10:00-18:00; Fri 12:30-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 10:00-20:00; Tue 10:00-18:00; Wed 10:00-20:00; Thu 10:00-18:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -7951,8 +7952,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-12-08T08:02-05:00",
-   "by": "mac"
+   "at": "2026-12-08T23:51+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-12-08T08:02-05:00",
@@ -7964,13 +7965,22 @@
   }
  },
  "lastRun": {
-  "at": "2026-12-08T08:02-05:00",
-  "by": "mac",
+  "at": "2026-12-08T23:51+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
  "changeLog": [
+  {
+   "at": "2026-12-08T23:51+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Roosevelt Island Library",
+   "slug": "roosevelt-island-library",
+   "text": "Hours changed: Fri 12:30-17:00 -> 10:00-17:00"
+  },
   {
    "at": "2026-12-08T02:42+00:00",
    "by": "github",
