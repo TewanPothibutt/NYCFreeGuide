@@ -288,6 +288,13 @@
   "parkUrl": "",
   "accessibleRooms": []
  },
+ "40.731847,-73.865631": {
+  "park": "Lost Battalion Hall Recreation Center",
+  "address": "",
+  "borough": "Queens",
+  "parkUrl": "https://www.nycgovparks.org/parks/Q401",
+  "accessibleRooms": []
+ },
  "40.736099,-73.975700": {
   "park": "Asser Levy Recreation Center",
   "address": "392 Asser Levy Place",
