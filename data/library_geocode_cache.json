@@ -2738,6 +2738,57 @@
 "type": "Feature"
 }
 ],
+"reverse?point.lat=40.67042&point.lon=-73.92378&size=1": [
+{
+"geometry": {
+"coordinates": [
+-73.92378,
+40.670416
+],
+"type": "Point"
+},
+"properties": {
+"accuracy": "point",
+"addendum": {
+"pad": {
+"bbl": "3013810062",
+"bin": "3389801",
+"version": "26d"
+}
+},
+"borough": "Brooklyn",
+"borough_gid": "whosonfirst:borough:421205765",
+"confidence": 1,
+"country": "United States",
+"country_a": "USA",
+"country_code": "US",
+"country_gid": "whosonfirst:country:85633793",
+"county": "Kings County",
+"county_a": "BK",
+"county_gid": "whosonfirst:county:102082361",
+"distance": 0,
+"gid": "nycpad:venue:870683",
+"housenumber": "1615",
+"id": "870683",
+"label": "1615 ST JOHNS PLACE, Brooklyn, NY, USA",
+"layer": "venue",
+"locality": "New York",
+"locality_a": "NYC",
+"locality_gid": "whosonfirst:locality:85977539",
+"name": "1615 ST JOHNS PLACE",
+"neighbourhood": "Crown Heights",
+"neighbourhood_gid": "whosonfirst:neighbourhood:85867069",
+"postalcode": "11233",
+"region": "New York",
+"region_a": "NY",
+"region_gid": "whosonfirst:region:85688543",
+"source": "nycpad",
+"source_id": "870683",
+"street": "ST JOHNS PLACE"
+},
+"type": "Feature"
+}
+],
 "reverse?point.lat=40.67154&point.lon=-73.9086&size=1": [
 {
 "geometry": {
@@ -8563,6 +8614,57 @@
 }
 ],
 "search?text=160+E.+5th+St.+at+Ft.+Hamilton+Pkwy.%2C+Brooklyn%2C+NY+11218&size=1": [],
+"search?text=1615+St.+Johns+Place%2C+Brooklyn%2C+NY+11213&size=1": [
+{
+"geometry": {
+"coordinates": [
+-73.92378,
+40.670416
+],
+"type": "Point"
+},
+"properties": {
+"accuracy": "point",
+"addendum": {
+"pad": {
+"bbl": "3013810062",
+"bin": "3389801",
+"version": "26d"
+}
+},
+"borough": "Brooklyn",
+"borough_gid": "whosonfirst:borough:421205765",
+"confidence": 0.8,
+"country": "United States",
+"country_a": "USA",
+"country_code": "US",
+"country_gid": "whosonfirst:country:85633793",
+"county": "Kings County",
+"county_a": "BK",
+"county_gid": "whosonfirst:county:102082361",
+"gid": "nycpad:venue:870683",
+"housenumber": "1615",
+"id": "870683",
+"label": "1615 ST JOHNS PLACE, Brooklyn, NY, USA",
+"layer": "venue",
+"locality": "New York",
+"locality_a": "NYC",
+"locality_gid": "whosonfirst:locality:85977539",
+"match_type": "fallback",
+"name": "1615 ST JOHNS PLACE",
+"neighbourhood": "Crown Heights",
+"neighbourhood_gid": "whosonfirst:neighbourhood:85867069",
+"postalcode": "11233",
+"region": "New York",
+"region_a": "NY",
+"region_gid": "whosonfirst:region:85688543",
+"source": "nycpad",
+"source_id": "870683",
+"street": "ST JOHNS PLACE"
+},
+"type": "Feature"
+}
+],
 "search?text=1664+W.+13th+St.%2C+Brooklyn%2C+NY+11223&size=1": [
 {
 "geometry": {
