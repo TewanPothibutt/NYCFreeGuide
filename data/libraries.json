@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T09:06",
+ "generatedAt": "2026-12-17T18:08",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -139,6 +139,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -7952,8 +7953,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-12-17T09:06-05:00",
-   "by": "mac"
+   "at": "2026-12-17T18:08+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-12-17T09:06-05:00",
@@ -7965,9 +7966,10 @@
   }
  },
  "lastRun": {
-  "at": "2026-12-17T09:06-05:00",
-  "by": "mac",
+  "at": "2026-12-17T18:08+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
