@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T08:02",
+ "generatedAt": "2026-12-23T19:24",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -83,6 +83,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -99,7 +100,7 @@
    "website": "https://www.nypl.org/locations/125th-street",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 11:00-19:00; Tue 10:00-18:00; Wed 10:00-18:00; Thu 11:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 11:00-19:00; Tue 10:00-18:00; Wed 10:00-18:00; Thu 10:00-13:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -143,7 +144,7 @@
    "website": "https://www.nypl.org/locations/53rd-street",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 11:00-18:00; Tue 11:00-18:00; Wed 11:00-18:00; Thu 11:00-18:00; Fri 11:00-18:00; Sat 11:00-18:00; Sun Closed",
+   "hours": "Mon 11:00-18:00; Tue 11:00-18:00; Wed 11:00-18:00; Thu 10:00-13:00; Fri 11:00-18:00; Sat 11:00-18:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -249,7 +250,7 @@
    "website": "https://www.nypl.org/locations/67th-street",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 11:00-19:00; Tue 11:00-19:00; Wed 11:00-19:00; Thu 11:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 11:00-19:00; Tue 11:00-19:00; Wed 11:00-19:00; Thu 10:00-13:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -2011,7 +2012,7 @@
    "website": "https://www.nypl.org/locations/countee-cullen",
    "type": "Branch library",
    "accessibility": "Partially accessible",
-   "hours": "Mon 11:00-19:00; Tue 11:00-19:00; Wed 11:00-19:00; Thu 11:00-19:00; Fri 11:00-17:00; Sat 11:00-17:00; Sun Closed",
+   "hours": "Mon 11:00-19:00; Tue 11:00-19:00; Wed 11:00-19:00; Thu 10:00-19:00; Fri 11:00-17:00; Sat 11:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -7769,10 +7770,10 @@
    "phone": "718-652-4663",
    "website": "https://www.nypl.org/locations/wakefield",
    "type": "Branch library",
-   "accessibility": "Fully accessible",
+   "accessibility": "Partially accessible",
    "hours": "Mon 10:00-19:00; Tue 10:00-19:00; Wed 10:00-19:00; Thu 10:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "closed",
-   "statusNote": "Please note that Wakefield Library is temporarily closed to prepare for building renovations. The branch is expected to reopen in early 2027.",
+   "statusNote": "Wakefield Library will reopen on Monday, January 4.",
    "closedUntil": "2027-01-04",
    "closures": [],
    "notices": [],
@@ -8417,8 +8418,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-12-23T08:02-05:00",
-   "by": "mac"
+   "at": "2026-12-23T19:24+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-12-23T08:02-05:00",
@@ -8430,13 +8431,54 @@
   }
  },
  "lastRun": {
-  "at": "2026-12-23T08:02-05:00",
-  "by": "mac",
+  "at": "2026-12-23T19:24+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
  "changeLog": [
+  {
+   "at": "2026-12-23T19:24+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "125th Street Library",
+   "slug": "125th-street-library",
+   "text": "Hours changed: Thu 11:00-19:00 -> 10:00-13:00"
+  },
+  {
+   "at": "2026-12-23T19:24+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "53rd Street Library",
+   "slug": "53rd-street-library",
+   "text": "Hours changed: Thu 11:00-18:00 -> 10:00-13:00"
+  },
+  {
+   "at": "2026-12-23T19:24+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "67th Street Library",
+   "slug": "67th-street-library",
+   "text": "Hours changed: Thu 11:00-19:00 -> 10:00-13:00"
+  },
+  {
+   "at": "2026-12-23T19:24+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Countee Cullen Library",
+   "slug": "countee-cullen-library",
+   "text": "Hours changed: Thu 11:00-19:00 -> 10:00-19:00"
+  },
+  {
+   "at": "2026-12-23T19:24+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Wakefield Library",
+   "slug": "wakefield-library",
+   "text": "Closure notice changed: Wakefield Library will reopen on Monday, January 4."
+  },
   {
    "at": "2026-12-21T08:02-05:00",
    "by": "mac",
