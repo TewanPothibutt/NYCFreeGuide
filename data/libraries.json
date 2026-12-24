@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T08:02",
+ "generatedAt": "2026-12-24T19:19",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -83,6 +83,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -673,7 +674,7 @@
    "website": "https://www.nypl.org/locations/battery-park-city",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 10:00-18:00; Tue 11:00-19:00; Wed 10:00-18:00; Thu 11:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 10:00-18:00; Tue 11:00-19:00; Wed 10:00-18:00; Thu 10:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -969,16 +970,10 @@
    "type": "Branch library",
    "accessibility": "Fully accessible",
    "hours": "Mon 10:00-19:00; Tue 10:00-19:00; Wed 11:00-19:00; Thu 10:00-13:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
-   "status": "open",
-   "statusNote": "",
+   "status": "closed",
+   "statusNote": "The Bloomingdale Library will be closed today Thursday, December 24, 2027 due to staff shortage.",
    "closedUntil": "",
-   "closures": [
-    {
-     "start": "2026-12-25",
-     "end": "2026-12-25",
-     "note": "Holiday or special closing"
-    }
-   ],
+   "closures": [],
    "notices": [],
    "subwayLines": [
     "1",
@@ -2891,7 +2886,7 @@
    "website": "https://www.nypl.org/locations/francis-martin",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 11:00-19:00; Tue 11:00-19:00; Wed 11:00-19:00; Thu 11:00-19:00; Fri 10:00-18:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 11:00-19:00; Tue 11:00-19:00; Wed 11:00-19:00; Thu 10:00-19:00; Fri 10:00-18:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -2902,7 +2897,13 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [],
+   "notices": [
+    {
+     "start": "2026-12-24",
+     "end": "2026-12-24",
+     "note": "Please note that this location will be open from 10 AM–1 PM on Thursday, December 24."
+    }
+   ],
    "subwayLines": [
     "4"
    ],
@@ -3261,7 +3262,7 @@
    "website": "https://www.nypl.org/locations/hamilton-fish-park",
    "type": "Branch library",
    "accessibility": "Partially accessible",
-   "hours": "Mon 11:00-19:00; Tue 11:00-18:00; Wed 11:00-19:00; Thu 11:00-18:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 11:00-19:00; Tue 11:00-18:00; Wed 11:00-19:00; Thu 10:00-18:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -5079,7 +5080,7 @@
    "website": "https://www.nypl.org/locations/mosholu",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 11:00-19:00; Tue 11:00-19:00; Wed 11:00-19:00; Thu 11:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 11:00-19:00; Tue 11:00-19:00; Wed 11:00-19:00; Thu 10:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -5090,7 +5091,13 @@
      "note": "Holiday or special closing"
     }
    ],
-   "notices": [],
+   "notices": [
+    {
+     "start": "2026-12-24",
+     "end": "2026-12-24",
+     "note": "Please note that this location will be open from 10 AM–1 PM on Thursday, December 24."
+    }
+   ],
    "subwayLines": [
     "D"
    ],
@@ -5492,7 +5499,7 @@
    "website": "https://www.nypl.org/locations/ottendorfer",
    "type": "Branch library",
    "accessibility": "Not accessible",
-   "hours": "Mon 11:00-19:00; Tue 11:00-19:00; Wed 11:00-19:00; Thu 11:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 11:00-19:00; Tue 11:00-19:00; Wed 11:00-19:00; Thu 10:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -8417,8 +8424,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-12-24T08:02-05:00",
-   "by": "mac"
+   "at": "2026-12-24T19:19+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-12-24T08:02-05:00",
@@ -8430,13 +8437,62 @@
   }
  },
  "lastRun": {
-  "at": "2026-12-24T08:02-05:00",
-  "by": "mac",
+  "at": "2026-12-24T19:19+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
  "changeLog": [
+  {
+   "at": "2026-12-24T19:19+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Battery Park City Library",
+   "slug": "battery-park-city-library",
+   "text": "Hours changed: Thu 11:00-19:00 -> 10:00-19:00"
+  },
+  {
+   "at": "2026-12-24T19:19+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Bloomingdale Library",
+   "slug": "bloomingdale-library",
+   "text": "Now temporarily closed: The Bloomingdale Library will be closed today Thursday, December 24, 2027 due to staff shortage."
+  },
+  {
+   "at": "2026-12-24T19:19+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Francis Martin Library",
+   "slug": "francis-martin-library",
+   "text": "Hours changed: Thu 11:00-19:00 -> 10:00-19:00"
+  },
+  {
+   "at": "2026-12-24T19:19+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Hamilton Fish Park Library",
+   "slug": "hamilton-fish-park-library",
+   "text": "Hours changed: Thu 11:00-18:00 -> 10:00-18:00"
+  },
+  {
+   "at": "2026-12-24T19:19+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Mosholu Library",
+   "slug": "mosholu-library",
+   "text": "Hours changed: Thu 11:00-19:00 -> 10:00-19:00"
+  },
+  {
+   "at": "2026-12-24T19:19+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Ottendorfer Library",
+   "slug": "ottendorfer-library",
+   "text": "Hours changed: Thu 11:00-19:00 -> 10:00-19:00"
+  },
   {
    "at": "2026-12-24T08:02-05:00",
    "by": "mac",

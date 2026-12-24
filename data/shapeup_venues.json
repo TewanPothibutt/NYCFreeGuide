@@ -264,6 +264,13 @@
   "parkUrl": "https://www.nycgovparks.org/parks/m391",
   "accessibleRooms": []
  },
+ "40.713432,-73.996498": {
+  "park": "NYPL - Chatham Square Library",
+  "address": "",
+  "borough": "Manhattan",
+  "parkUrl": "",
+  "accessibleRooms": []
+ },
  "40.719799,-73.981796": {
   "park": "Hamilton Fish Park",
   "address": "",
