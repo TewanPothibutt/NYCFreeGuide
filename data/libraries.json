@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:19",
+ "generatedAt": "2026-12-25T08:02",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -83,7 +83,6 @@
   "QPL": ""
  },
  "staleSystems": [
-  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -109,6 +108,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -129,7 +133,7 @@
    "slug": "125th-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-125th-street",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -152,6 +156,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -181,7 +190,7 @@
    "slug": "53rd-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-53rd-street",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -204,6 +213,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -235,7 +249,7 @@
    "slug": "58th-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-58th-street",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -258,6 +272,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -282,7 +301,7 @@
    "slug": "67th-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-67th-street",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -306,6 +325,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -324,7 +348,7 @@
    "slug": "96th-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-96th-street",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -360,7 +384,7 @@
    "slug": "adams-street-library",
    "unconfirmedDays": [],
    "id": "BPL-adams-street",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -384,6 +408,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -401,7 +430,7 @@
    "slug": "aguilar-library",
    "unconfirmedDays": [],
    "id": "NYPL-aguilar",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -425,6 +454,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -445,7 +479,7 @@
    "slug": "allerton-library",
    "unconfirmedDays": [],
    "id": "NYPL-allerton",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -468,6 +502,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -501,7 +540,7 @@
    "slug": "andrew-heiskell-braille-and-talking-book-library",
    "unconfirmedDays": [],
    "id": "NYPL-heiskell",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -534,7 +573,7 @@
    "slug": "arlington-library",
    "unconfirmedDays": [],
    "id": "BPL-arlington",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -683,6 +722,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -709,7 +753,7 @@
    "slug": "battery-park-city-library",
    "unconfirmedDays": [],
    "id": "NYPL-battery-park-city",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -743,7 +787,7 @@
    "slug": "bay-ridge-library",
    "unconfirmedDays": [],
    "id": "BPL-bay-ridge",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -799,6 +843,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -814,7 +863,7 @@
    "slug": "baychester-library",
    "unconfirmedDays": [],
    "id": "NYPL-baychester",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -882,7 +931,7 @@
    "slug": "bedford-library",
    "unconfirmedDays": [],
    "id": "BPL-bedford",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -938,6 +987,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -954,7 +1008,7 @@
    "slug": "belmont-library-and-enrico-fermi-cultural-center",
    "unconfirmedDays": [],
    "id": "NYPL-belmont",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -970,10 +1024,21 @@
    "type": "Branch library",
    "accessibility": "Fully accessible",
    "hours": "Mon 10:00-19:00; Tue 10:00-19:00; Wed 11:00-19:00; Thu 10:00-13:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
-   "status": "closed",
-   "statusNote": "The Bloomingdale Library will be closed today Thursday, December 24, 2027 due to staff shortage.",
+   "status": "open",
+   "statusNote": "",
    "closedUntil": "",
-   "closures": [],
+   "closures": [
+    {
+     "start": "2026-12-25",
+     "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
+    }
+   ],
    "notices": [],
    "subwayLines": [
     "1",
@@ -996,7 +1061,7 @@
    "slug": "bloomingdale-library",
    "unconfirmedDays": [],
    "id": "NYPL-bloomingdale",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -1030,7 +1095,7 @@
    "slug": "borough-park-library",
    "unconfirmedDays": [],
    "id": "BPL-borough-park",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -1129,7 +1194,7 @@
    "slug": "brighton-beach-library",
    "unconfirmedDays": [],
    "id": "BPL-brighton-beach",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -1223,6 +1288,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -1242,7 +1312,7 @@
    "slug": "bronx-library-center",
    "unconfirmedDays": [],
    "id": "NYPL-bronx-library-center",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -1284,7 +1354,7 @@
    "slug": "brooklyn-heights-library",
    "unconfirmedDays": [],
    "id": "BPL-brooklyn-heights",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -1320,7 +1390,7 @@
    "slug": "brower-park-library",
    "unconfirmedDays": [],
    "id": "BPL-brower-park",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -1357,7 +1427,7 @@
    "slug": "brownsville-library",
    "unconfirmedDays": [],
    "id": "BPL-brownsville",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -1394,7 +1464,7 @@
    "slug": "bushwick-library",
    "unconfirmedDays": [],
    "id": "BPL-bushwick",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -1461,7 +1531,7 @@
    "slug": "canarsie-library",
    "unconfirmedDays": [],
    "id": "BPL-canarsie",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -1494,7 +1564,7 @@
    "slug": "carroll-gardens-library",
    "unconfirmedDays": [],
    "id": "BPL-carroll-gardens",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -1526,7 +1596,7 @@
    "slug": "castle-hill-library",
    "unconfirmedDays": [],
    "id": "NYPL-castle-hill",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -1560,7 +1630,7 @@
    "slug": "center-for-brooklyn-history",
    "unconfirmedDays": [],
    "id": "BPL-center-for-brooklyn-history",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -1596,7 +1666,7 @@
    "slug": "central-library",
    "unconfirmedDays": [],
    "id": "BPL-central",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -1620,6 +1690,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -1640,7 +1715,7 @@
    "slug": "charleston-library",
    "unconfirmedDays": [],
    "id": "NYPL-charleston",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -1663,6 +1738,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -1691,7 +1771,7 @@
    "slug": "chatham-square-library",
    "unconfirmedDays": [],
    "id": "NYPL-chatham-square",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -1715,6 +1795,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -1732,7 +1817,7 @@
    "slug": "city-island-library",
    "unconfirmedDays": [],
    "id": "NYPL-city-island",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -1767,7 +1852,7 @@
    "slug": "clarendon-library",
    "unconfirmedDays": [],
    "id": "BPL-clarendon",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -1791,6 +1876,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -1809,7 +1899,7 @@
    "slug": "clasons-point-library",
    "unconfirmedDays": [],
    "id": "NYPL-clasons-point",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -1844,7 +1934,7 @@
    "slug": "clinton-hill-library",
    "unconfirmedDays": [],
    "id": "BPL-clinton-hill",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -1868,6 +1958,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -1887,7 +1982,7 @@
    "slug": "columbus-library",
    "unconfirmedDays": [],
    "id": "NYPL-columbus",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -1923,7 +2018,7 @@
    "slug": "coney-island-library",
    "unconfirmedDays": [],
    "id": "BPL-coney-island",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -1991,7 +2086,7 @@
    "slug": "cortelyou-library",
    "unconfirmedDays": [],
    "id": "BPL-cortelyou",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -2014,6 +2109,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -2038,7 +2138,7 @@
    "slug": "countee-cullen-library",
    "unconfirmedDays": [],
    "id": "NYPL-countee-cullen",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -2110,7 +2210,7 @@
    "slug": "crown-heights-library",
    "unconfirmedDays": [],
    "id": "BPL-crown-heights",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -2147,7 +2247,7 @@
    "slug": "cypress-hills-library",
    "unconfirmedDays": [],
    "id": "BPL-cypress-hills",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -2184,7 +2284,7 @@
    "slug": "dekalb-library",
    "unconfirmedDays": [],
    "id": "BPL-dekalb",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -2208,6 +2308,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -2226,7 +2331,7 @@
    "slug": "dongan-hills-library",
    "unconfirmedDays": [],
    "id": "NYPL-dongan-hills",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -2289,7 +2394,7 @@
    "slug": "dyker-library",
    "unconfirmedDays": [],
    "id": "BPL-dyker",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -2355,7 +2460,7 @@
    "slug": "east-flatbush-library",
    "unconfirmedDays": [],
    "id": "BPL-east-flatbush",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -2413,6 +2518,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -2432,7 +2542,7 @@
    "slug": "eastchester-library",
    "unconfirmedDays": [],
    "id": "NYPL-eastchester",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -2466,7 +2576,7 @@
    "slug": "eastern-parkway-pop-up-library",
    "unconfirmedDays": [],
    "id": "BPL-eastern-parkway",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -2490,6 +2600,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -2505,7 +2620,7 @@
    "slug": "edenwald-library",
    "unconfirmedDays": [],
    "id": "NYPL-edenwald",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -2565,6 +2680,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -2587,7 +2707,7 @@
    "slug": "epiphany-library",
    "unconfirmedDays": [],
    "id": "NYPL-epiphany",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -2692,7 +2812,7 @@
    "slug": "flatbush-library",
    "unconfirmedDays": [],
    "id": "BPL-flatbush",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -2724,7 +2844,7 @@
    "slug": "flatlands-library",
    "unconfirmedDays": [],
    "id": "BPL-flatlands",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -2830,7 +2950,7 @@
    "slug": "fort-hamilton-library",
    "unconfirmedDays": [],
    "id": "BPL-fort-hamilton",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -2854,6 +2974,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -2871,7 +2996,7 @@
    "slug": "fort-washington-library",
    "unconfirmedDays": [],
    "id": "NYPL-fort-washington",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -2895,15 +3020,14 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
-    }
-   ],
-   "notices": [
+    },
     {
-     "start": "2026-12-24",
-     "end": "2026-12-24",
-     "note": "Please note that this location will be open from 10 AM–1 PM on Thursday, December 24."
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
+   "notices": [],
    "subwayLines": [
     "4"
    ],
@@ -2919,7 +3043,7 @@
    "slug": "francis-martin-library",
    "unconfirmedDays": [],
    "id": "NYPL-francis-martin",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -2975,6 +3099,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -2996,7 +3125,7 @@
    "slug": "george-bruce-library",
    "unconfirmedDays": [],
    "id": "NYPL-george-bruce",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -3032,7 +3161,7 @@
    "slug": "gerritsen-beach-library",
    "unconfirmedDays": [],
    "id": "BPL-gerritsen-beach",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -3118,6 +3247,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -3136,7 +3270,7 @@
    "slug": "grand-concourse-library",
    "unconfirmedDays": [],
    "id": "NYPL-grand-concourse",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -3170,7 +3304,7 @@
    "slug": "gravesend-library",
    "unconfirmedDays": [],
    "id": "BPL-gravesend",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -3194,6 +3328,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -3212,7 +3351,7 @@
    "slug": "great-kills-library",
    "unconfirmedDays": [],
    "id": "NYPL-great-kills",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -3247,7 +3386,7 @@
    "slug": "greenpoint-library-and-environmental-education-center",
    "unconfirmedDays": [],
    "id": "BPL-greenpoint",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -3271,6 +3410,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -3289,7 +3433,7 @@
    "slug": "hamilton-fish-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-hamilton-fish-park",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -3312,6 +3456,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -3336,7 +3485,7 @@
    "slug": "hamilton-grange-library",
    "unconfirmedDays": [],
    "id": "NYPL-hamilton-grange",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -3360,6 +3509,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -3382,7 +3536,7 @@
    "slug": "harlem-library",
    "unconfirmedDays": [],
    "id": "NYPL-harlem",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -3406,6 +3560,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -3425,7 +3584,7 @@
    "slug": "harry-belafonte-115th-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-115th-street",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -3449,6 +3608,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -3465,7 +3629,7 @@
    "slug": "high-bridge-library",
    "unconfirmedDays": [],
    "id": "NYPL-high-bridge",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -3502,7 +3666,7 @@
    "slug": "highlawn-library",
    "unconfirmedDays": [],
    "id": "BPL-highlawn",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -3596,7 +3760,7 @@
    "slug": "homecrest-library",
    "unconfirmedDays": [],
    "id": "BPL-homecrest",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -3654,6 +3818,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -3679,7 +3848,7 @@
    "slug": "hudson-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-hudson-park",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -3703,6 +3872,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -3719,7 +3893,7 @@
    "slug": "huguenot-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-huguenot-park",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -3779,6 +3953,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -3800,7 +3979,7 @@
    "slug": "hunts-point-library",
    "unconfirmedDays": [],
    "id": "NYPL-hunts-point",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -3824,6 +4003,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -3843,7 +4027,7 @@
    "slug": "inwood-library-joseph-and-sheila-rosenblatt-building",
    "unconfirmedDays": [],
    "id": "NYPL-inwood",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -3913,7 +4097,7 @@
    "slug": "jamaica-bay-library",
    "unconfirmedDays": [],
    "id": "BPL-jamaica-bay",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -3936,6 +4120,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -3969,7 +4158,7 @@
    "slug": "jefferson-market-library",
    "unconfirmedDays": [],
    "id": "NYPL-jefferson-market",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -3993,6 +4182,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -4013,7 +4207,7 @@
    "slug": "jerome-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-jerome-park",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -4047,7 +4241,7 @@
    "slug": "kensington-library",
    "unconfirmedDays": [],
    "id": "BPL-kensington",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -4115,7 +4309,7 @@
    "slug": "kings-bay-library",
    "unconfirmedDays": [],
    "id": "BPL-kings-bay",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -4150,7 +4344,7 @@
    "slug": "kings-highway-library",
    "unconfirmedDays": [],
    "id": "BPL-kings-highway",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -4174,6 +4368,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -4193,7 +4392,7 @@
    "slug": "kingsbridge-library",
    "unconfirmedDays": [],
    "id": "NYPL-kingsbridge",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -4217,6 +4416,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -4236,7 +4440,7 @@
    "slug": "kips-bay-library",
    "unconfirmedDays": [],
    "id": "NYPL-kips-bay",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -4400,7 +4604,7 @@
    "slug": "leonard-library",
    "unconfirmedDays": [],
    "id": "BPL-leonard",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -4443,7 +4647,7 @@
    "slug": "library-for-arts-and-culture",
    "unconfirmedDays": [],
    "id": "BPL-library-for-arts-and-culture",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -4503,6 +4707,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -4524,7 +4733,7 @@
    "slug": "macombs-bridge-library",
    "unconfirmedDays": [],
    "id": "NYPL-macombs-bridge",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -4560,7 +4769,7 @@
    "slug": "macon-library",
    "unconfirmedDays": [],
    "id": "BPL-macon",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -4594,7 +4803,7 @@
    "slug": "mapleton-library",
    "unconfirmedDays": [],
    "id": "BPL-mapleton",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -4628,7 +4837,7 @@
    "slug": "marcy-library",
    "unconfirmedDays": [],
    "id": "BPL-marcy",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -4652,6 +4861,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -4670,7 +4884,7 @@
    "slug": "mariners-harbor-library",
    "unconfirmedDays": [],
    "id": "NYPL-mariners-harbor",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -4767,7 +4981,7 @@
    "slug": "mckinley-park-library",
    "unconfirmedDays": [],
    "id": "BPL-mckinley-park",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -4791,6 +5005,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -4810,7 +5029,7 @@
    "slug": "melrose-library",
    "unconfirmedDays": [],
    "id": "NYPL-melrose",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -4876,7 +5095,7 @@
    "slug": "midwood-library",
    "unconfirmedDays": [],
    "id": "BPL-midwood",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -4911,7 +5130,7 @@
    "slug": "mill-basin-library",
    "unconfirmedDays": [],
    "id": "BPL-mill-basin",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -4966,6 +5185,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -4985,7 +5209,7 @@
    "slug": "morningside-heights-library",
    "unconfirmedDays": [],
    "id": "NYPL-morningside-heights",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -5009,6 +5233,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -5026,7 +5255,7 @@
    "slug": "morris-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-morris-park",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -5050,6 +5279,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -5065,7 +5299,7 @@
    "slug": "morrisania-library",
    "unconfirmedDays": [],
    "id": "NYPL-morrisania",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -5089,15 +5323,14 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
-    }
-   ],
-   "notices": [
+    },
     {
-     "start": "2026-12-24",
-     "end": "2026-12-24",
-     "note": "Please note that this location will be open from 10 AM–1 PM on Thursday, December 24."
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
+   "notices": [],
    "subwayLines": [
     "D"
    ],
@@ -5112,7 +5345,7 @@
    "slug": "mosholu-library",
    "unconfirmedDays": [],
    "id": "NYPL-mosholu",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -5136,6 +5369,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -5157,7 +5395,7 @@
    "slug": "mott-haven-library",
    "unconfirmedDays": [],
    "id": "NYPL-mott-haven",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -5180,6 +5418,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -5207,7 +5450,7 @@
    "slug": "muhlenberg-library",
    "unconfirmedDays": [],
    "id": "NYPL-muhlenberg",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -5230,6 +5473,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -5261,7 +5509,7 @@
    "slug": "mulberry-street-library",
    "unconfirmedDays": [],
    "id": "NYPL-mulberry-street",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -5284,6 +5532,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -5314,7 +5567,7 @@
    "slug": "new-amsterdam-library",
    "unconfirmedDays": [],
    "id": "NYPL-new-amsterdam",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -5338,6 +5591,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -5356,7 +5614,7 @@
    "slug": "new-dorp-library",
    "unconfirmedDays": [],
    "id": "NYPL-new-dorp",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -5388,7 +5646,7 @@
    "slug": "new-lots-interim-library",
    "unconfirmedDays": [],
    "id": "BPL-new-lots",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -5422,7 +5680,7 @@
    "slug": "new-utrecht-library",
    "unconfirmedDays": [],
    "id": "BPL-new-utrecht",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -5508,6 +5766,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -5532,7 +5795,7 @@
    "slug": "ottendorfer-library",
    "unconfirmedDays": [],
    "id": "NYPL-ottendorfer",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -5609,7 +5872,7 @@
    "slug": "pacific-library",
    "unconfirmedDays": [],
    "id": "BPL-pacific",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -5645,7 +5908,7 @@
    "slug": "paerdegat-library",
    "unconfirmedDays": [],
    "id": "BPL-paerdegat",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -5680,7 +5943,7 @@
    "slug": "park-slope-library",
    "unconfirmedDays": [],
    "id": "BPL-park-slope",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -5704,6 +5967,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -5724,7 +5992,7 @@
    "slug": "parkchester-library",
    "unconfirmedDays": [],
    "id": "NYPL-parkchester",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -5748,6 +6016,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -5768,7 +6041,7 @@
    "slug": "pelham-bay-library",
    "unconfirmedDays": [],
    "id": "NYPL-pelham-bay",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -5789,13 +6062,13 @@
    "closedUntil": "",
    "closures": [
     {
-     "start": "2026-12-24",
+     "start": "2026-12-25",
      "end": "2026-12-26",
      "note": "Holiday or special closing"
     },
     {
      "start": "2026-12-28",
-     "end": "2026-12-30",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -5817,7 +6090,7 @@
    "slug": "pelham-parkway-van-nest-library",
    "unconfirmedDays": [],
    "id": "NYPL-pelham-parkway-van-nest",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -5939,6 +6212,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -5955,7 +6233,7 @@
    "slug": "port-richmond-library",
    "unconfirmedDays": [],
    "id": "NYPL-port-richmond",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -6207,6 +6485,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -6223,7 +6506,7 @@
    "slug": "richmondtown-library",
    "unconfirmedDays": [],
    "id": "NYPL-richmondtown",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -6281,6 +6564,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -6296,7 +6584,7 @@
    "slug": "riverdale-library",
    "unconfirmedDays": [],
    "id": "NYPL-riverdale",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -6319,6 +6607,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -6345,7 +6638,7 @@
    "slug": "riverside-library",
    "unconfirmedDays": [],
    "id": "NYPL-riverside",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -6397,6 +6690,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -6415,7 +6713,7 @@
    "slug": "roosevelt-island-library",
    "unconfirmedDays": [],
    "id": "NYPL-roosevelt-island",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -6486,7 +6784,7 @@
    "slug": "rugby-library",
    "unconfirmedDays": [],
    "id": "BPL-rugby",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -6521,7 +6819,7 @@
    "slug": "ryder-library",
    "unconfirmedDays": [],
    "id": "BPL-ryder",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -6556,7 +6854,7 @@
    "slug": "saratoga-library",
    "unconfirmedDays": [],
    "id": "BPL-saratoga",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -6580,6 +6878,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -6601,7 +6904,7 @@
    "slug": "schomburg-center-for-research-in-black-culture",
    "unconfirmedDays": [],
    "id": "NYPL-schomburg",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -6660,6 +6963,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -6678,7 +6986,7 @@
    "slug": "sedgwick-library",
    "unconfirmedDays": [],
    "id": "NYPL-sedgwick",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -6701,6 +7009,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -6726,7 +7039,7 @@
    "slug": "seward-park-library",
    "unconfirmedDays": [],
    "id": "NYPL-seward-park",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -6761,7 +7074,7 @@
    "slug": "sheepshead-bay-library",
    "unconfirmedDays": [],
    "id": "BPL-sheepshead-bay",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -6785,6 +7098,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -6802,7 +7120,7 @@
    "slug": "soundview-library",
    "unconfirmedDays": [],
    "id": "NYPL-soundview",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -6826,6 +7144,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -6843,7 +7166,7 @@
    "slug": "south-beach-library",
    "unconfirmedDays": [],
    "id": "NYPL-south-beach",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -6972,7 +7295,7 @@
    "slug": "spring-creek-library",
    "unconfirmedDays": [],
    "id": "BPL-spring-creek",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -6996,6 +7319,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7014,7 +7342,7 @@
    "slug": "spuyten-duyvil-library",
    "unconfirmedDays": [],
    "id": "NYPL-spuyten-duyvil",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7038,6 +7366,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7056,7 +7389,7 @@
    "slug": "st-agnes-library",
    "unconfirmedDays": [],
    "id": "NYPL-st-agnes",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7080,6 +7413,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7097,7 +7435,7 @@
    "slug": "st-george-library-center",
    "unconfirmedDays": [],
    "id": "NYPL-st-george-library-center",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7121,6 +7459,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7138,7 +7481,7 @@
    "slug": "stapleton-library",
    "unconfirmedDays": [],
    "id": "NYPL-stapleton",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7161,6 +7504,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -7195,7 +7543,7 @@
    "slug": "stavros-niarchos-foundation-library-snfl",
    "unconfirmedDays": [],
    "id": "NYPL-snfl",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -7254,6 +7602,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7287,7 +7640,7 @@
    "slug": "stephen-a-schwarzman-building",
    "unconfirmedDays": [],
    "id": "NYPL-schwarzman",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -7302,9 +7655,9 @@
    "website": "https://www.bklynlibrary.org/locations/stone-avenue",
    "type": "Branch library",
    "accessibility": "Partially accessible",
-   "hours": "Mon 10:00-18:00; Tue 13:00-20:00; Wed 10:00-18:00; Thu 10:00-20:00; Fri 10:00-18:00; Sat 10:00-17:00; Sun Closed",
-   "status": "open",
-   "statusNote": "",
+   "hours": "Mon Closed; Tue Closed; Wed Closed; Thu Closed; Fri Closed; Sat Closed; Sun Closed",
+   "status": "closed",
+   "statusNote": "Temporarily closed.",
    "closedUntil": "",
    "closures": [],
    "notices": [],
@@ -7323,7 +7676,7 @@
    "slug": "stone-avenue-library",
    "unconfirmedDays": [],
    "id": "BPL-stone-avenue",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -7392,7 +7745,7 @@
    "slug": "sunset-park-library",
    "unconfirmedDays": [],
    "id": "BPL-sunset-park",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7434,7 +7787,7 @@
    "slug": "terence-cardinal-cooke-cathedral-library",
    "unconfirmedDays": [],
    "id": "NYPL-cathedral",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7457,6 +7810,11 @@
     {
      "start": "2026-12-25",
      "end": "2026-12-25",
+     "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "note": "Holiday or special closing"
     }
    ],
@@ -7484,7 +7842,7 @@
    "slug": "the-new-york-public-library-for-the-performing-arts",
    "unconfirmedDays": [],
    "id": "NYPL-lpa",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7508,6 +7866,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7524,7 +7887,7 @@
    "slug": "throgs-neck-library",
    "unconfirmedDays": [],
    "id": "NYPL-throgs-neck",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7548,6 +7911,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7564,7 +7932,7 @@
    "slug": "todt-hill-westerleigh-library",
    "unconfirmedDays": [],
    "id": "NYPL-todt-hill-westerleigh",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7588,6 +7956,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7605,7 +7978,7 @@
    "slug": "tompkins-square-library",
    "unconfirmedDays": [],
    "id": "NYPL-tompkins-square",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7629,6 +8002,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7645,7 +8023,7 @@
    "slug": "tottenville-library",
    "unconfirmedDays": [],
    "id": "NYPL-tottenville",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7669,6 +8047,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7686,7 +8069,7 @@
    "slug": "tremont-library",
    "unconfirmedDays": [],
    "id": "NYPL-tremont",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -7719,7 +8102,7 @@
    "slug": "ulmer-park-library",
    "unconfirmedDays": [],
    "id": "BPL-ulmer-park",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7743,6 +8126,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7762,7 +8150,7 @@
    "slug": "van-cortlandt-library-arline-schwarzman-building",
    "unconfirmedDays": [],
    "id": "NYPL-van-cortlandt",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7799,7 +8187,7 @@
    "slug": "wakefield-library",
    "unconfirmedDays": [],
    "id": "NYPL-wakefield",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -7840,7 +8228,7 @@
    "slug": "walt-whitman-library",
    "unconfirmedDays": [],
    "id": "BPL-walt-whitman",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7864,6 +8252,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7885,7 +8278,7 @@
    "slug": "washington-heights-library",
    "unconfirmedDays": [],
    "id": "NYPL-washington-heights",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "BPL",
@@ -7922,7 +8315,7 @@
    "slug": "washington-irving-library",
    "unconfirmedDays": [],
    "id": "BPL-washington-irving",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7946,6 +8339,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -7964,7 +8362,7 @@
    "slug": "webster-library",
    "unconfirmedDays": [],
    "id": "NYPL-webster",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -7988,6 +8386,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -8007,7 +8410,7 @@
    "slug": "west-farms-library",
    "unconfirmedDays": [],
    "id": "NYPL-west-farms",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -8031,6 +8434,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -8047,7 +8455,7 @@
    "slug": "west-new-brighton-library",
    "unconfirmedDays": [],
    "id": "NYPL-west-new-brighton",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -8071,6 +8479,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -8091,7 +8504,7 @@
    "slug": "westchester-square-library",
    "unconfirmedDays": [],
    "id": "NYPL-westchester-square",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -8159,7 +8572,7 @@
    "slug": "williamsburgh-library",
    "unconfirmedDays": [],
    "id": "BPL-williamsburgh",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -8225,7 +8638,7 @@
    "slug": "windsor-terrace-library",
    "unconfirmedDays": [],
    "id": "BPL-windsor-terrace",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -8283,6 +8696,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -8298,7 +8716,7 @@
    "slug": "woodlawn-heights-library",
    "unconfirmedDays": [],
    "id": "NYPL-woodlawn-heights",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "QPL",
@@ -8355,6 +8773,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -8374,7 +8797,7 @@
    "slug": "woodstock-library",
    "unconfirmedDays": [],
    "id": "NYPL-woodstock",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   },
   {
    "system": "NYPL",
@@ -8398,6 +8821,11 @@
      "start": "2026-12-25",
      "end": "2026-12-25",
      "note": "Holiday or special closing"
+    },
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "note": "Holiday or special closing"
     }
    ],
    "notices": [],
@@ -8419,16 +8847,16 @@
    "slug": "yorkville-library",
    "unconfirmedDays": [],
    "id": "NYPL-yorkville",
-   "lastChecked": "2026-12-24"
+   "lastChecked": "2026-12-25"
   }
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-12-24T19:19+00:00",
-   "by": "github"
+   "at": "2026-12-25T08:02-05:00",
+   "by": "mac"
   },
   "BPL": {
-   "at": "2026-12-24T08:02-05:00",
+   "at": "2026-12-25T08:02-05:00",
    "by": "mac"
   },
   "QPL": {
@@ -8437,14 +8865,29 @@
   }
  },
  "lastRun": {
-  "at": "2026-12-24T19:19+00:00",
-  "by": "github",
+  "at": "2026-12-25T08:02-05:00",
+  "by": "mac",
   "stale": [
-   "BPL",
    "QPL"
   ]
  },
  "changeLog": [
+  {
+   "at": "2026-12-25T08:02-05:00",
+   "by": "mac",
+   "system": "NYPL",
+   "name": "Bloomingdale Library",
+   "slug": "bloomingdale-library",
+   "text": "Reopened"
+  },
+  {
+   "at": "2026-12-25T08:02-05:00",
+   "by": "mac",
+   "system": "BPL",
+   "name": "Stone Avenue Library",
+   "slug": "stone-avenue-library",
+   "text": "Now temporarily closed: Temporarily closed."
+  },
   {
    "at": "2026-12-24T19:19+00:00",
    "by": "github",
