@@ -574,6 +574,13 @@
    "Gymnasium"
   ]
  },
+ "40.864431,-73.898718": {
+  "park": "St. James Park",
+  "address": "",
+  "borough": "Bronx",
+  "parkUrl": "https://www.nycgovparks.org/parks/X044",
+  "accessibleRooms": []
+ },
  "40.864771,-73.899219": {
   "park": "St. James Recreation Center",
   "address": "2530 Jerome Ave, Bronx, NY 10468",
