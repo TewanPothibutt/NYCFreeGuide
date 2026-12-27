@@ -514,6 +514,13 @@
   "parkUrl": "",
   "accessibleRooms": []
  },
+ "40.811408,-73.914221": {
+  "park": "St. Mary's Park",
+  "address": "",
+  "borough": "Bronx",
+  "parkUrl": "https://www.nycgovparks.org/parks/X045",
+  "accessibleRooms": []
+ },
  "40.812663,-73.914628": {
   "park": "Al Oerter Recreation Center",
   "address": "131-40 Fowler Ave.",
