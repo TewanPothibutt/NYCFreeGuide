@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T08:02",
+ "generatedAt": "2026-12-29T20:33",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -83,6 +83,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -2562,16 +2563,10 @@
    "type": "Branch library",
    "accessibility": "Fully accessible",
    "hours": "Mon 12:00-19:00; Tue 10:00-18:00; Wed 12:00-19:00; Thu 10:00-18:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
-   "status": "open",
-   "statusNote": "",
+   "status": "closed",
+   "statusNote": "Please note that this location is closed on 12/29.",
    "closedUntil": "",
-   "closures": [
-    {
-     "start": "2027-01-01",
-     "end": "2027-01-01",
-     "note": "Holiday or special closing"
-    }
-   ],
+   "closures": [],
    "notices": [],
    "subwayLines": [
     "6",
@@ -6394,16 +6389,10 @@
    "type": "Branch library",
    "accessibility": "Fully accessible",
    "hours": "Mon 10:00-20:00; Tue 10:00-18:00; Wed 10:00-20:00; Thu 10:00-18:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
-   "status": "open",
-   "statusNote": "",
-   "closedUntil": "",
-   "closures": [
-    {
-     "start": "2027-01-01",
-     "end": "2027-01-01",
-     "note": "Holiday or special closing"
-    }
-   ],
+   "status": "closed",
+   "statusNote": "The Roosevelt Island library will be closed through Saturday, January 2nd due to facilities needs. We expect to reopen on Monday, January 4, 2027.",
+   "closedUntil": "2027-01-02",
+   "closures": [],
    "notices": [],
    "subwayLines": [
     "M"
@@ -8429,8 +8418,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-12-29T08:02-05:00",
-   "by": "mac"
+   "at": "2026-12-29T20:33+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-12-29T08:02-05:00",
@@ -8442,13 +8431,30 @@
   }
  },
  "lastRun": {
-  "at": "2026-12-29T08:02-05:00",
-  "by": "mac",
+  "at": "2026-12-29T20:33+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
  "changeLog": [
+  {
+   "at": "2026-12-29T20:33+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Epiphany Library",
+   "slug": "epiphany-library",
+   "text": "Now temporarily closed: Please note that this location is closed on 12/29."
+  },
+  {
+   "at": "2026-12-29T20:33+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Roosevelt Island Library",
+   "slug": "roosevelt-island-library",
+   "text": "Now temporarily closed: The Roosevelt Island library will be closed through Saturday, January 2nd due to facilities needs. We expect to reopen on Monday, January 4, 2027."
+  },
   {
    "at": "2026-12-26T17:53+00:00",
    "by": "github",
