@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T08:02",
+ "generatedAt": "2026-12-30T23:51",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -83,6 +83,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -968,7 +969,7 @@
    "website": "https://www.nypl.org/locations/bloomingdale",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 10:00-19:00; Tue 10:00-19:00; Wed 11:00-19:00; Thu 11:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 10:00-19:00; Tue 10:00-19:00; Wed 11:00-19:00; Thu 10:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -3261,7 +3262,7 @@
    "website": "https://www.nypl.org/locations/hamilton-fish-park",
    "type": "Branch library",
    "accessibility": "Partially accessible",
-   "hours": "Mon 11:00-19:00; Tue 11:00-18:00; Wed 11:00-19:00; Thu 10:00-18:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 11:00-19:00; Tue 11:00-18:00; Wed 11:00-19:00; Thu 10:00-13:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -4498,7 +4499,7 @@
    "website": "https://www.nypl.org/locations/macombs-bridge",
    "type": "Branch library",
    "accessibility": "Fully accessible",
-   "hours": "Mon 10:00-18:00; Tue 10:00-18:00; Wed 11:00-19:00; Thu 11:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 10:00-18:00; Tue 10:00-18:00; Wed 11:00-19:00; Thu 10:00-19:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -8423,8 +8424,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-12-30T08:02-05:00",
-   "by": "mac"
+   "at": "2026-12-30T23:51+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-12-30T08:02-05:00",
@@ -8436,13 +8437,38 @@
   }
  },
  "lastRun": {
-  "at": "2026-12-30T08:02-05:00",
-  "by": "mac",
+  "at": "2026-12-30T23:51+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
  "changeLog": [
+  {
+   "at": "2026-12-30T23:51+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Bloomingdale Library",
+   "slug": "bloomingdale-library",
+   "text": "Hours changed: Thu 11:00-19:00 -> 10:00-19:00"
+  },
+  {
+   "at": "2026-12-30T23:51+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Hamilton Fish Park Library",
+   "slug": "hamilton-fish-park-library",
+   "text": "Hours changed: Thu 10:00-18:00 -> 10:00-13:00"
+  },
+  {
+   "at": "2026-12-30T23:51+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Macomb's Bridge Library",
+   "slug": "macombs-bridge-library",
+   "text": "Hours changed: Thu 11:00-19:00 -> 10:00-19:00"
+  },
   {
    "at": "2026-12-30T08:02-05:00",
    "by": "mac",
