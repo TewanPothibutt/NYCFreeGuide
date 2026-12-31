@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:41",
+ "generatedAt": "2026-12-31T20:18",
  "systems": {
   "NYPL": {
    "name": "New York Public Library",
@@ -83,6 +83,7 @@
   "QPL": ""
  },
  "staleSystems": [
+  "BPL",
   "QPL"
  ],
  "libraries": [
@@ -3255,7 +3256,7 @@
    "website": "https://www.nypl.org/locations/hamilton-fish-park",
    "type": "Branch library",
    "accessibility": "Partially accessible",
-   "hours": "Mon 11:00-19:00; Tue 11:00-18:00; Wed 11:00-19:00; Thu 10:00-13:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
+   "hours": "Mon 11:00-19:00; Tue 11:00-18:00; Wed 11:00-19:00; Thu 11:00-18:00; Fri 10:00-17:00; Sat 10:00-17:00; Sun Closed",
    "status": "open",
    "statusNote": "",
    "closedUntil": "",
@@ -8417,8 +8418,8 @@
  ],
  "systemsChecked": {
   "NYPL": {
-   "at": "2026-12-31T09:41-05:00",
-   "by": "mac"
+   "at": "2026-12-31T20:18+00:00",
+   "by": "github"
   },
   "BPL": {
    "at": "2026-12-31T09:41-05:00",
@@ -8430,13 +8431,22 @@
   }
  },
  "lastRun": {
-  "at": "2026-12-31T09:41-05:00",
-  "by": "mac",
+  "at": "2026-12-31T20:18+00:00",
+  "by": "github",
   "stale": [
+   "BPL",
    "QPL"
   ]
  },
  "changeLog": [
+  {
+   "at": "2026-12-31T20:18+00:00",
+   "by": "github",
+   "system": "NYPL",
+   "name": "Hamilton Fish Park Library",
+   "slug": "hamilton-fish-park-library",
+   "text": "Hours changed: Thu 10:00-13:00 -> 11:00-18:00"
+  },
   {
    "at": "2026-12-31T09:41-05:00",
    "by": "mac",
